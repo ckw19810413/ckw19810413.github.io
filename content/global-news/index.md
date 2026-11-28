@@ -1,62 +1,62 @@
 ---
-title: "陸股國家隊飆漲7.2%、歐盟峰會破局、法國衰退｜全球大事件晨報 2026-11-28"
+title: "標普降法國展望、美GDP上修4.3%、OPEC+今日開會｜全球大事件晨報 2026-11-29"
 url: "/global-news/"
-date: 2026-11-28T05:30:00+08:00
+date: 2026-11-29T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-11-28 全球晨報：美股寫下近年最佳單週、OpenAI 反訴蘋果竊密、中國國常會點名國家隊穩市引爆深證狂飆 7.24%、歐盟 2028–2034 預算峰會破局、法國 Q3 GDP 萎縮陷入技術性衰退、布蘭特原油週漲 3%、委內瑞拉擬廢反對派禁令與蘇丹 38.3 萬人逃離潮，及前十大經濟體最新動向。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "美股", "陸股", "歐盟預算", "法國衰退", "OpenAI"]
+description: "2026-11-29 全球晨報：標普將法國 A+ 主權信評展望降至負向、美國 Q3 GDP 上修至 4.3% 併核心 PCE 3.3% 推升 12 月升息預期、中國擬推 650 億消費刺激與動用 5,500 億閒置債券額度、OPEC+ 週日會議料維持 Q1 產量不變、英國退休金部證實遭網攻、阿根廷福克蘭鑽油案敗訴與丹格特煉油廠 470 億美元 IPO，及前十大經濟體最新動向。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "法國信評", "美債", "OPEC+", "中國刺激", "丹格特IPO"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-11-28/"
+  - "/global-news/2026-11-29/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/ovRNgL1x65k" title="2026-11-28 全球大事件晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/WNRK2MBf_PI" title="2026-11-29 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 美股感恩節後縮短交易日續漲收紅，寫下 2022–2025 年以來最佳單週表現，同日 OpenAI 反訴蘋果竊取商業機密；中國國務院常務會議罕見點名「國家隊」中央匯金穩市，引爆深證成指單日狂飆 **7.24%**；反觀歐洲，歐盟 2028–2034 預算特別峰會提前破局，法國下修 Q2/Q3 GDP 正式陷入**技術性衰退**，布蘭特原油雖週五微回仍收出三週來首見週線紅盤（週漲 **3%**）。
+> **一句話看今天：** 標普全球（S&P）維持法國 **A+** 主權信評但將展望調降至**負向**，與法國國民議會否決 2027 預算首部形成財政雙重警訊；美國 Q3 實質 GDP 大幅上修至 **4.3%** 且核心 PCE 升至 **3.3%**，10 年期美債殖利率逼近 **4.94%** 令期貨定價 12 月升息一碼；北京當局同步規劃 **650 億元人民幣**消費刺激並動用 **5,500 億元**閒置債券額度保五，市場今晚緊盯週日 **OPEC+** 會議（13:00 GMT）產量決議。
 
 ## 今日六大焦點（各大洲）
 
-![北美與亞太：美股最佳單週、OpenAI 反訴蘋果與中國國家隊救市](s02.png)
+![北美與亞太：美國 Q3 GDP 4.3% 重燃升息預期與中國 6,150 億財政工具](s02.png)
 
-### ① 北美｜美股創近年最佳單週、OpenAI 反訴蘋果竊密；加高院維持魁北克世俗法
-美股週五於感恩節後縮短交易日（美東時間下午 1 點收盤）延續強彈走勢：道瓊工業指數上漲 **591.99 點**（**+1.18%**）收 **50,774.94 點**（單週漲 **5.5%**，創 2022 年 10 月以來最佳單週）、標普 500 上漲 **1.60%** 收 **7,297.49 點**（單週漲 **5.6%**，創 2025 年 4 月以來最佳）、那斯達克綜合指數大漲 **2.31%** 收 **24,129.50 點**（單週漲 **6.7%**），科技權值 Meta 漲逾 3%、Amazon 與 Broadcom 漲約 4%、Anthropic 飆近 11%。AI 產業戰火再起，**OpenAI** 週五於加州聯邦法院對蘋果提起反訴，指控蘋果竊取商業機密、阻撓硬體供應商合作並以僱傭條款「困住」人才（回應蘋果 7 月起訴案）。加拿大方面，聯邦最高法院以 **4 比 3** 裁定魁北克限制公職人員佩戴宗教標誌的《Bill 21》基本合憲（僅不適用於民選國民議會議員），S&P/TSX 指數則收漲 **1.20%** 報 **34,839.87 點**。
+### ① 北美｜美 Q3 GDP 上修 4.3% 重燃升息定價；CENTCOM 駁斥伊朗說法、加國向 WTO 告美
+美國第三季實質 GDP 年化季增率由初值 3.4% 大幅上修 **0.9 個百分點至 4.3%**（創 2020 年以來最大初二估上修幅度），同時 10 月核心 PCE 通膨升至 **3.3%**（三年新高），帶動 10 年期美債殖利率逼近 **4.94%**，聯邦基金利率期貨已定價聯準會於 12 月升息 1 碼。安全局勢方面，美國中央司令部（CENTCOM）週六（11/28）正式駁斥伊朗海軍聲稱「奪回兩艘油輪」、「開戰首日擊中林肯號（USS Abraham Lincoln）」及「美方在荷莫茲海峽收取數百萬美元過路費」之說法，並指林肯號打擊群已安全返美。美加貿易摩擦持續升溫：加拿大週六正式就美國「系統性貿易救濟措施」向世界貿易組織（**WTO**）提出諮商請求；同日美國國際貿易委員會（USITC）投票決定繼續推進對加拿大軟木產品的反傾銷與反補貼調查。
 
-來源：[AP News](https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2)、[CNBC Markets](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html)、[Al Jazeera OpenAI/Apple](https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up)、[CBC Bill 21](https://www.cbc.ca/news/politics/supreme-court-decison-bill-21-9.7437512)、[MarketVeo](https://marketveo.com/indices/)
+來源：[Macro Soup](https://macrosoup.com/weekly-macro-roundup-2026-11-28/)、[CNBC Hormuz](https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html)、[InsideTrade WTO](https://insidetrade.com/content/canada-requests-wto-consultations-us-over-systemic-trade-remedy-measures)、[InsideTrade Softwood](https://insidetrade.com/content/itc-votes-continue-investigations-canadian-softwood-lumber-products)
 
-### ② 亞太與大洋洲｜中國國常會點名「國家隊」穩市引爆陸股；日韓台續揚、印度逆勢收跌
-中國國務院總理李強週五主持國務院常務會議，新聞稿首度明確點名支持「國家隊」（主權基金**中央匯金**發揮類「平準基金」功能）在市場波動時提供充足流動性，並強調防範外部「輸入性風險」。強硬訊號引爆陸港股創兩年來最大單日漲勢：**深證成指狂飆 7.24%** 收 **10,814.02 點**、創業板飆 **11.61%**、**滬深 300 漲 4.17%** 收 **4,063.06 點**、**上證綜指漲 3.73%** 收 **3,606.49 點**、香港恆生科技指數大漲 **6.45%**（恆指漲 **2.11%** 收 **22,694.77 點**）。其餘亞太市場多數跟漲：南韓 KOSPI 漲 **4.34%**（4,915.68）、日本日經 225 漲 **2.11%**（58,711.11，受東京核心 CPI 創 16 個月新高強化日銀升息預期）、台灣加權指數漲 **0.40%** 收 **39,308.08 點**（週漲 **9.09%** 居追蹤指數之冠）、澳洲 ASX 200 漲 **0.80%**（8,833.60）。唯獨**印度**市場獲利了結逆勢收低，BSE Sensex 下跌 **1.17%**（-989.33 點）收 **83,339.26 點**，Nifty 50 跌 **1.07%** 收 **25,607.20 點**。
+### ② 亞太與大洋洲｜中國推 650 億消費刺激＋5,500 億債額度；日食品漲價、緬空襲數十死
+面對外部關稅壓力與內需偏弱，北京當局擬推出 **650 億元人民幣**消費刺激方案，中國發改委（NDRC）並宣布動用 **5,500 億元人民幣**先前未動用債券額度，全力支撐 **5%** 經濟成長目標；統計局數據顯示 1–10 月工業利潤年增 **16.0%**，主要由電子與晶片製造業帶動。**日本**方面，共同社 11/28 報導多家食品製造商已公布明年 1 至 3 月調漲售價計畫（部分品項漲幅逾 **10%**），反映原物料與中東局勢成本壓力，恐實質抵銷政府原定明年 4 月起將食品消費稅從 **8% 降至 1%** 的減稅效益。**南韓**央行本週已升息 25 基點至 **3.25%** 因應晶片出口暴衝；**印度**財政部 11 月經濟月報示警聖嬰現象與西亞衝突恐推升通膨，商工部長戈亞爾則透露印美貿易協議已接近拍板。地緣安全上，**緬甸**軍政府週六（11/28）空襲撣邦 Moe Bye 村婚禮現場（至少 21 死 35 傷）及若開邦 Mrauk-U 住宅區（逾 10 死），連同週四馬圭省學校空襲釀逾 20 死，數日內已造成數十名平民喪生。紐澳方面，紐西蘭財經界關注澳洲經濟放緩恐拖累紐國復甦動能。
 
-來源：[Investing.com/Reuters China](https://www.investing.com/news/economy-news/china-to-strengthen-defense-against-imported-risks-in-capital-markets-5053016)、[The Edge Asia Wrap](https://edgeconsultancykw.com/asia-market-wrap-27-november-2026/)、[SquawkNews](https://squawknews.com/news/988077-european-briefing-27-11-2026-china-s-industrial-profits-jump-at-fastest-pace-in-5-mths)、[Kyodo News](https://english.kyodonews.net/articles/-/92765)、[Hindu BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-27-november-2026/article71746210.ece)
+來源：[Beijing Post Stimulus](https://beijingpost.com/china-plans-65-billion-yuan-stimulus-to-support-weak-domestic-consumption)、[Beijing Post Debt](https://beijingpost.com/china-mobilises-550-billion-yuan-in-unused-debt-quotas-to-support-5-growth-target)、[Kyodo News](https://english.kyodonews.net/articles/-/92879)、[Indian Express](https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/)、[BBC Myanmar](https://www.bbc.co.uk/news/articles/cm752q30q5leo)、[The Post NZ](https://www.thepost.co.nz/business/361123336/australias-economic-woes-may-put-dampener-nzs-recovery)
 
-![歐洲與中東：歐盟預算破局、法國技術衰退與油價週線轉漲](s03.png)
+![歐洲與中東：標普降法國展望、英國 DWP 網攻與 OPEC+ 週日會議](s03.png)
 
-### ③ 歐洲｜歐盟預算峰會不歡而散、法國陷技術性衰退；烏提黑海停火、俄核潛艦成軍
-歐盟領袖針對 **2028–2034 年七年長期預算**召開的布魯塞爾特別峰會週四晚間提前破局、週五未續開議程。德國總理梅爾茨率「精明七國」（德、荷、丹、瑞、比、奧、芬）要求再刪數千億歐元支出，並堅持必須全體通過 **450 億歐元（約 490 億美元）援烏貸款**才肯簽署預算；但遭法、義為首的 17 國「凝聚之友」及匈、捷、保、斯等 4 國反對。宏觀方面，法國統計局 INSEE 週五終值將 Q2 GDP 下修至 **-0.02%**、Q3 GDP 萎縮 **0.2%**，確認**法國正式陷入技術性衰退**（11 月調和通膨放緩至 **3.2%**）。地緣安全上，烏克蘭外長西比哈宣布已向盟友提交**黑海糧食停火方案**並靜候俄方回應（前日俄軍襲擊奧德薩附近兩艘載逾 10 萬噸糧食外籍貨輪）；澤倫斯基受 BBC 專訪批川普稱普丁「朋友」很奇怪；俄羅斯總統普丁則於北德文斯克主持搭載「鋯石」極音速飛彈的「彼爾姆號（Perm）」核動力潛艦成軍典禮，並稱 2030 年前再增 5 艘核潛艦。受美歐科技與礦業股反彈支撐，歐股全線收紅（Stoxx 600 **+1.08%** 收 **643.85**）。
+### ③ 歐洲｜標普將法國展望降至負向；英國 DWP 證實遭網攻、烏克蘭限制俄襲災情報導
+信評機構**標普全球（S&P Global）**週六維持法國 **A+** 主權信用評級，但將評級展望由「穩定」調降至**「負向」**。法國經濟部長萊斯屈爾（Roland Lescure）坦言這是一個明確「警告」，呼籲朝野在國民議會否決 2027 年預算法案第一部分後盡速回到正軌，並強調政府仍堅持 2027 年赤字降至 **5%** 的目標（法案已轉送參議院審議）。宏觀層面上，德法兩國 PMI 分歧擴大至六年最大，但受五年期通膨預期升至歷史高點 **2.5%** 影響，市場仍預期歐洲央行（ECB）將於 12 月 17 日自 **2.50%** 存款利率啟動升息。**英國**方面，就業與退休金部（DWP）週六證實週四晚間系統遭遇蓄意網路攻擊，導致國家退休金、Universal Credit 與 PIP 等多個線上服務下線搶修（補助金發放不受影響，暫無個資外洩證據）；同時市場定價英國央行 12 月 17 日升息（現行 **4.00%**）機率達 **80%**，總裁貝利強調最終仍取決於能源價格走勢。俄烏戰場方面，**烏克蘭**週六宣布限制媒體報導俄軍對關鍵基礎設施打擊的具體影響細節，避免俄方藉此校準打擊成效。
 
-來源：[DW EU Summit](https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599)、[Investing.com/Reuters France GDP](https://www.investing.com/news/economy-news/french-economy-contracts-more-than-expected-in-third-quarter-5053113)、[France 24 Ukraine](https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response)、[Al Jazeera Putin Sub](https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons)、[Anadolu Agency](https://www.aa.com.tr/en/europe/european-stocks-rise-at-weekly-close-as-tech-shares-rebound-on-both-sides-of-atlantic/4140837)
+來源：[Euronews France S&P](https://www.euronews.com/2026/11/28/frances-sp-outlook-cut-to-negative-economy-minister-calls-it-warning)、[DW UK Cyberattack](https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224)、[France 24 Ukraine](https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes)、[Macro Soup](https://macrosoup.com/weekly-macro-roundup-2026-11-28/)
 
-### ④ 中東｜荷莫茲與沙國油廠遇襲餘波推升布蘭特週漲 3%；UN 譴責科威特無人機襲擊
-雖然油價在週日 **OPEC+** 會議前夕略作回檔——布蘭特原油週五收跌 **1.2%** 至 **95.44 美元/桶**、WTI 原油收跌近 **1%** 至 **83.08 美元/桶**——但布蘭特全週仍上漲 **3%**，終結連三週跌勢。市場持續反映沙烏地阿美吉贊（Jazan）煉油廠週四遭襲部分停產、荷莫茲海峽油輪受襲以及伊朗革命衛隊放話荷莫茲海峽不會重開的供應風險。消息人士透露，OPEC+ 週日料維持 **2027 年第一季產量目標不變**，伊拉克油長則表示正與 OPEC 協商提高產能上限；路透另引述消息指美方今年曾鼓動委內瑞拉與伊拉克考慮退出 OPEC。安全面向，聯合國秘書長古特瑞斯週五強烈譴責週四針對**科威特**的無人機襲擊（造成 2 名義大利公民喪生及科威特與巴基斯坦籍傷者），呼籲各方克制重回外交對話。
+### ④ 中東｜OPEC+ 週日會議料維持 Q1 產量不變；沙國調整願景 2030 支出、以政局掀輪任談判
+石油輸出國組織與盟友（**OPEC+**）將於今日（週日 11/29 13:00 GMT）舉行部長級系列會議。多位知情人士透露，由於美伊衝突持續干擾中東原油出口、且伊拉克與哈薩克仍對首次獨立產能審查結果存有異議，OPEC+ 預料將維持現行產量目標至 **2027 年第一季**，把重大配額調整延至明年再議；Rystad Energy 估計明年全球油市日均供給過剩恐達 **500 萬桶**（約占全球需求 5%）。**沙烏地阿拉伯**經濟部長阿利卜拉欣（Faisal Alibrahim）則向 CNBC 表示，沙國「願景 2030」已從「不計代價支出與交付」轉為「以正確成本精準交付」，除了縮減部分旗艦巨型專案，也將於 2027 年 1 月起對跨國企業課徵 **15% 最低有效稅率**，同時全力因應胡塞武裝對能源及國內設施的襲擊壓力。以色列政局方面，總理納坦雅胡週六提議與反對派領袖艾森科特（Gadi Eisenkot）採「輪替總理」模式展開組閣談判；法國與其他七個國家同日共同呼籲巴勒斯坦於 **2027 年初**舉行選舉。
 
-來源：[CNBC Oil](https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html)、[UN News](https://news.un.org/en/story/2026/11/1168893)、[SquawkNews](https://squawknews.com/news/990329-us-market-wrap-27-11-2026-irgc-threatens-us-with-air-and-sea-action-russia-adds-new-nu)
+來源：[DrillTape OPEC+](https://drilltape.com/commodities/opec-plus-rollover-preview-q1-2027/)、[CNBC Saudi Vision 2030](https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html)、[DW Israel](https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422)、[France 24 Palestine](https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027)
 
-![拉美與非洲：委國擬廢禁令、巴西里爾強彈與蘇丹 38 萬人逃離潮](s04.png)
+![拉美與非洲：阿根廷福克蘭鑽油案敗訴與丹格特煉油 470 億美元 IPO](s04.png)
 
-### ⑤ 拉丁美洲｜委內瑞拉擬廢禁止反對派參政法；巴西駁斥馬克宏「施藥肉品」說
-委內瑞拉國民議會議長豪爾赫·羅德里格斯（Jorge Rodríguez）週五宣布，預期下週將通過廢除禁止反對派人士擔任公職的《西蒙·玻利瓦爾法（Simón Bolívar Law）》，作為臨時政府（代總統德爾茜·羅德里格斯）與反對派推動「民主路線圖」的一環，外界關注反對派領袖馬查多（María Corina Machado）未來是否投入選舉。在**巴西**，政府週五公開駁斥法國總統馬克宏稱巴西輸歐肉品「doped（施藥）」的說法，強調巴西出口全球 177 個市場（2025 年對歐牛肉出口 **18.4 億美元**）且具嚴格衛生稽核，敦促法方回歸科學證據。金融市場方面，受前 Bradesco 執行長特拉布科（Trabuco）出掌財長的消息帶動，美元兌巴西里爾週五再跌 **4%** 收 **R$ 5.51**（單週美元貶 7%，創 2008 年 10 月以來里爾最大週漲幅）；Ibovespa 盤中衝破 183,000 點（最高漲 3.86%）後獲利了結微跌 **0.13%** 收 **176,573.35 點**（全週仍漲約 6%）。
+### ⑤ 拉丁美洲｜UN 法庭駁回阿根廷福克蘭鑽油案；巴拉圭前財長涉銀行倒閉被捕
+國際海洋法法庭（ITLOS）週六以 **18 比 3** 裁定該庭無權審理領土主權爭議，正式駁回阿根廷要求叫停福克蘭群島外海 **Sea Lion** 石油探勘開發案的聲請。英國方面稱此判決為重大勝利，阿根廷總統米雷伊（Javier Milei）則強硬聲明「這並非最終定論，福克蘭群島屬於阿根廷」。在**巴拉圭**，震盪政壇的 **Ueno Bank** 倒閉案出現新進展，前經濟部長費爾南德斯（Carlos Fernandez Valdovinos）已於週五向警方投案並因涉嫌金融犯罪被捕（先前總統貝尼亞已被彈劾並遭拘捕）。在**巴西**，面對南方共同市場（Mercosur）成員國推動放寬雙邊貿易談判規則的內部分歧，魯拉政府表明若規則鬆綁巴西也將爭取彈性對外談判；同時美洲開發銀行旗下 BID Invest 宣布向巴西合作金融機構 Sicoob 提供 **7,000 萬美元**貸款，擴大亞馬遜地區永續農業與能源融資。
 
-來源：[BBC Venezuela](https://www.bbc.com/news/articles/c58j4pw9xjrlo)、[BBC Brazil/Macron](https://www.bbc.com/news/articles/c6rrg28npvzeo)、[Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/27/em-sessao-volatil-petroleo-encerra-em-queda-antes-de-reuniao-da-opep.ghtml)、[MarketVeo](https://marketveo.com/indices/)
+來源：[BBC Falklands](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno)、[DW Falklands](https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936)、[Al Jazeera Paraguay](https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure)、[Valor Econômico](https://valor.globo.com/brasil/noticia/2026/11/28/divergncias-emperram-acordos-do-mercosul.ghtml)、[Sicoob/BID Invest](https://www.sicoob.com.br/web/sicoobcredija/noticias/-/asset_publisher/xAioIawpOI5S/content/id/277863728)
 
-### ⑥ 非洲與聯合國｜蘇丹科爾多凡一年逾 38.3 萬人逃離；UN 示警全球 16 大飢荒熱點
-聯合國國際移民組織（IOM）最新數據顯示，蘇丹政府軍與快速支援部隊（RSF）戰火延燒下，過去一年已有超過 **38.3 萬人**逃離科爾多凡（Kordofan）地區，單是 11 月又新增 1.5 萬人流離失所；聯合國另指出無人機襲擊占蘇丹今年已確認平民戰爭死亡近四分之三。同日，聯合國糧農組織（FAO）與世界糧食計畫署（WFP）發布《飢荒熱點》報告，警告在武裝衝突與聖嬰現象加劇雙重衝擊下，未來六個月**全球 16 個熱點**（以蘇丹、南蘇丹、索馬利亞、奈及利亞北部、葉門與新增的查德最嚴峻）急性糧食不安全將明顯惡化，北達佛與南科爾多凡多達 13 區恐在 2027 年 1 月前陷入飢荒。非洲產經方面，世界銀行報告指出撒哈拉以南非洲 **83%** 正式中小微企業面臨信貸限制（全球最高）；**剛果民主共和國**宣布自 **11 月 30 日**起暫停鈷出口以支撐國際鈷價；**肯亞**選定美資主導的 Frontier Minerals Consortium 開發 Mrima Hill 稀土與鈮礦。
+### ⑥ 非洲｜丹格特煉油廠 12/1 掛牌估值 470 億美元；阿爾及利亞地方選舉投票率超車國會
+非洲首富丹格特（Aliko Dangote）創辦的**丹格特石油煉油與石化公司**將於 **12 月 1 日**正式在奈及利亞拉各斯掛牌交易，成為非洲市值最大上市公司。CNBC 引述路透估算，該次少數股權 IPO 隱含企業估值高達 **470 億美元**，吸引全球 **120 個國家**與非洲全數 **54 國**投資人超額認購。非洲選舉與治理動態方面，**阿爾及利亞**週六舉行地方及省級議會選舉，截至下午 4 點全國投票率達 **21.90%**，已超越今年 7 月國會選舉最終投票率（21.24%）；**南蘇丹**國家選委會宣布將選民登記期限展延一週至 12 月 5 日；**奈及利亞**獨立全國選舉委員會（INEC）則於全國 8,838 個選區同步展開 BVAS 電子投票機模擬測試，為 2027 年大選備戰。
 
-來源：[UN News](https://news.un.org/en/story/2026/11/1168893)、[Africa in Brief](https://theafricabrief.beehiiv.com/p/africa-in-brief-november-27-2026)
+來源：[CNBC Dangote IPO](https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html)、[Daily News Egypt Africa](https://africa.dailynewsegypt.com/africa-news-today-algeria-south-sudan/)
 
 ## 前十大經濟體總覽
 
@@ -65,26 +65,26 @@ aliases:
 
 | # | 經濟體 | 今日焦點 | 訊號 |
 |---|---|---|---|
-| 1 | 美國 | 道瓊 **50,774.94**（+1.18%）、標普 **7,297.49**（+1.60%）、那指 **24,129.50**（+2.31%），全週創 2022–2025 來最佳；OpenAI 反訴蘋果竊取商業機密；NY Fed Q4 GDP Nowcast 升至 **2.99%** | ▲ +1.18% |
-| 2 | 中國 | 上證 **3,606.49**（+3.73%）、深證 **10,814.02**（+7.24%）、滬深 300 **4,063.06**（+4.17%）；李強主持國常會首提「國家隊」中央匯金穩市；10 月工業利潤創 5 個月最快增速 | ▲ +3.73% |
-| 3 | 德國 | DAX **25,441.24**（+0.90%）；總理梅爾茨率「精明七國」促砍歐盟 2028–34 預算並以 450 億歐元援烏貸款為簽署條件；SAP 爆資安事件並擬裁員至少 1 萬人；工會協議允延長工時換車廠投資 | ▲ +0.90% |
-| 4 | 日本 | 日經 225 **58,711.11**（+2.11%）、TOPIX +1.73%、日圓約 **159.50**；東京核心 CPI 創 16 個月新高強化日銀升息預期；豐田 10 月全球產量年減 **8.1%** 連四降；參院 124:120 否決文部大臣不信任案 | ▲ +2.11% |
-| 5 | 印度 | BSE Sensex **83,339.26**（-1.17%）、Nifty 50 **25,607.20**（-1.07%），亞股唯一收跌，受 IT 股（-1.88%）與汽車股獲利了結、油價上漲及盧比走弱壓力拖累 | ▼ -1.17% |
-| 6 | 英國 | FTSE 100 **10,698.81**（+0.84%），全週漲 **3.41%** 領漲歐股；英國央行擬下調專注本土放貸銀行之資本要求；英國將為參與歐盟新協議支付「參與費」並獲「瑞士式」協商權 | ▲ +0.84% |
-| 7 | 法國 | CAC 40 **8,156.09**（+0.58%）；INSEE 終值確認 Q3 GDP 萎縮 **0.2%**（Q2 下修至 -0.02%）正式陷入**技術性衰退**；11 月調和 CPI 放緩至 **3.2%**（國內 CPI 2.9%）；財長堅守明年赤字 5% 目標 | ▲ +0.58% |
-| 8 | 義大利 | FTSE MIB **49,275.60**（+1.89% 領漲歐股，UniCredit 大漲 4.27%）；歐盟 11 月經濟信心指數義大利大跌 3.1 點居歐盟之最；兩名義籍人員在科威特無人機襲擊中喪生 | ▲ +1.89% |
-| 9 | 加拿大 | S&P/TSX **34,839.87**（+1.20%）；最高法院 4-3 裁定魁北克《Bill 21》宗教服飾禁令基本合憲；加拿大統計局發布 Q3 國際收支數據 | ▲ +1.20% |
-| 10 | 巴西 | Ibovespa **176,573.35**（-0.13%，盤中一度突破 183k，全週漲約 6%）；傳 Trabuco 掌財長帶動美元兌里爾週五跌 4% 至 **R$ 5.51**（週貶 7%）；巴西政府反擊馬克宏批巴西肉品言論 | ▼ -0.13% |
+| 1 | 美國 | Q3 實質 GDP 上修至 **4.3%**、10 月核心 PCE **3.3%**（三年新高）、10 年美債近 **4.94%**，市場定價 12 月升息 1 碼；CENTCOM 駁斥伊朗關於林肯號與荷莫茲海峽過路費之指控 | 偏鷹 |
+| 2 | 中國 | 北京擬推 **650 億**人民幣消費刺激方案，發改委宣布動用 **5,500 億**人民幣閒置債券額度力保 **5%** 成長目標；1–10 月工業利潤年增 **16.0%**（晶片與電子業領漲） | 政策托底 |
+| 3 | 德國 | 聯邦議院通過 **2027 年 5,560 億歐元**聯邦預算案；總理梅爾茨要求歐盟削減長期預算支出；德法 PMI 分歧創六年最大，仍受歐洲央行 12 月升息預期牽動 | 財政分歧 |
+| 4 | 日本 | 共同社 11/28 報導多家食品大廠明年 1–3 月調漲價格（部分漲幅逾 **10%**），恐抵銷政府 4 月起將食品消費稅由 **8% 降至 1%** 的減稅效益；東京核心 CPI 續推升銀升息預期 | 物價承壓 |
+| 5 | 印度 | 財政部 11 月經濟月報示警**聖嬰現象**與西亞地緣衝突恐推升通膨；商工部長戈亞爾表示印美貿易協議已接近拍板（Sensex 週五收 83,339.26，-1.17%） | 穩健承壓 |
+| 6 | 英國 | 就業與退休金部（DWP）週六證實週四晚間遭**蓄意網攻**、多個線上福利與退休金服務下線搶修；市場定價 BoE 12/17 升息（現行 **4.00%**）機率達 **80%** | 警戒 |
+| 7 | 法國 | **標普（S&P）維持法國 A+ 評級但將展望調降至負向**；國民議會否決 2027 預算法案第一部分後送參院審議，財長萊斯屈爾堅守 **5%** 赤字目標 | 負向展望 |
+| 8 | 義大利 | **聯合聖保羅銀行（Intesa Sanpaolo）**股東會通過增資發股計畫，推進以 **412 億美元**收購西雅那銀行（Monte dei Paschi）；政府預算案縮減修正案並避免對銀行加徵新稅 | 整併推進 |
+| 9 | 加拿大 | 週六（11/28）正式就美國「系統性貿易救濟措施」向 **WTO** 提出諮商請求；同日美國 USITC 投票決定繼續對加拿大軟木產品推進反傾銷/補貼調查 | 貿易摩擦 |
+| 10 | 巴西 | 魯拉政府應對南方共同市場（Mercosur）雙邊談判規則分歧；BID Invest 批出 **7,000 萬美元**貸款支持亞馬遜永續農能，本週里爾大漲 7% 至 **R$ 5.51** | 匯率走強 |
 
-來源：[AP News](https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2)、[MarketVeo](https://marketveo.com/indices/)、[The Edge Europe](https://edgeconsultancykw.com/europe-market-wrap-27-november-2026/)、[The Edge Asia](https://edgeconsultancykw.com/asia-market-wrap-27-november-2026/)、[Investing.com China](https://www.investing.com/news/economy-news/china-to-strengthen-defense-against-imported-risks-in-capital-markets-5053016)、[Investing.com France GDP](https://www.investing.com/news/economy-news/french-economy-contracts-more-than-expected-in-third-quarter-5053113)、[Investing.com France CPI](https://www.investing.com/news/economy-news/french-preliminary-inflation-at-32-in-november-5053065)、[Kyodo News](https://english.kyodonews.net/articles/-/92765)、[Hindu BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-27-november-2026/article71746210.ece)、[SquawkNews](https://squawknews.com/news/988077-european-briefing-27-11-2026-china-s-industrial-profits-jump-at-fastest-pace-in-5-mths)、[CBC](https://www.cbc.ca/news/politics/supreme-court-decison-bill-21-9.7437512)、[Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/27/em-sessao-volatil-petroleo-encerra-em-queda-antes-de-reuniao-da-opep.ghtml)
+來源：[Macro Soup](https://macrosoup.com/weekly-macro-roundup-2026-11-28/)、[Beijing Post](https://beijingpost.com/china-mobilises-550-billion-yuan-in-unused-debt-quotas-to-support-5-growth-target)、[Süddeutsche Zeitung](https://www.sueddeutsche.de/politik/news-rentenreform-bundeshaushalt-sap-li.3587129)、[Kyodo News](https://english.kyodonews.net/articles/-/92879)、[Indian Express](https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/)、[DW UK Cyberattack](https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224)、[Euronews France S&P](https://www.euronews.com/2026/11/28/frances-sp-outlook-cut-to-negative-economy-minister-calls-it-warning)、[AK&M Italy](https://www.akm.ru/eng/news/italian-intesa-sanpaolo-intends-to-buy-out-banca-monte-dei-paschi-for-41-2-billion/)、[Il Gazzettino](https://www.ilgazzettino.it/economia/news/manovra_emendamenti_tagliati_strette_banche-9917596.html)、[InsideTrade](https://insidetrade.com/content/canada-requests-wto-consultations-us-over-systemic-trade-remedy-measures)、[Valor Econômico](https://valor.globo.com/brasil/noticia/2026/11/28/divergncias-emperram-acordos-do-mercosul.ghtml)
 
 ## 今日重點
 
 ![今日重點](s07.png)
 
-1. **中美兩大市場迎反彈與政策護盤**：美股創近年最佳單週、中國國常會首提「國家隊」穩市，下週緊盯 11/30 中國官方 PMI 與日銀總裁植田和男名古屋演說。
-2. **歐洲預算分裂疊加法國技術性衰退**：歐盟 2028–2034 預算特別峰會破局，加上法國連續兩季微幅萎縮、歐元區信心降至 95.8，留意 11/30 歐洲央行拉加德赴歐洲議會發言與歐債利差動向。
-3. **能源航道風險與 OPEC+ 會議**：週日 OPEC+ 會議與黑海糧食停火談判、荷莫茲海峽油輪安全將直接牽動冬季原油與通膨定價。
+1. **盯緊今晚 OPEC+ 產量決議與荷莫茲海峽油價反應**：週日 13:00 GMT 會議若一如預期維持 2027 Q1 產量目標不變，市場焦點將迅速轉向明年 500 萬桶/日過剩預期與中東航道風險溢價的拉鋸。
+2. **美歐英日 12 月利率路徑分化，債市殖利率高檔震盪**：美國 GDP 4.3% 與核心 PCE 3.3% 推高 10 年期美債殖利率近 4.94%；法國信評展望遭降至負向之際，ECB 與 BoE 卻仍面對 12/17 升息壓力。
+3. **週一中國官方 PMI 與歐洲央行總裁演說定調新週**：明日（11/30）中國官方製造業 PMI 將檢驗 6,150 億元財政刺激出台前的景氣底色，歐洲央行拉加德赴歐洲議會談話亦將左右歐債利差。
 
 *本文僅供資訊參考，不構成任何投資建議。*
 
