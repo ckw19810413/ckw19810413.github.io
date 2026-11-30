@@ -10,7 +10,7 @@ tags: ["LINE貼圖", "LINE動態貼圖", "情侶貼圖", "戀愛貼圖", "水獺
 categories: ["創作實驗"]
 ---
 
-> 🛒 **黏人水獺拉拉・戀愛情勒動起來** 已在 LINE 商店開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](https://line.me/S/sticker/37304821?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=otter-love-37304821)
+> 🛒 **黏人水獺拉拉・戀愛情勒動起來** 已在 LINE 商店開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37304821&utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=otter-love-37304821)
 
 「在幹嘛？」（三分鐘後）「怎麼不回我」（再三分鐘）「哼！」
 
@@ -66,7 +66,7 @@ categories: ["創作實驗"]
 - **芋圓貓・黏TT戀愛日常** 👉 [LINE STORE](https://store.line.me/stickershop/product/37220496/zh-Hant?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=yuyuan-cat-couple-37220496)（喜歡拉拉的話，這組是靜態版的戀愛貼圖）
 - **綿綿羊・喜氣羊羊過好年**（2027 羊年）👉 [LINE STORE](https://store.line.me/stickershop/product/37266378/zh-Hant?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=goat-year-2027-37266378)
 
-全部作品都在我的 [LINE 貼圖作者頁](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=author-6564520)。
+全部作品都在我的 [LINE 貼圖作者頁](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=author-6564520)。
 
 ## 誠實筆記
 
@@ -78,4 +78,4 @@ categories: ["創作實驗"]
 
 ---
 
-> 🛒 [在 LINE 商店購買「黏人水獺拉拉・戀愛情勒動起來」](https://line.me/S/sticker/37304821?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=otter-love-37304821)｜全部 27 組依主題整理在 [Massor LINE 貼圖全系列](/line-stickers/)
+> 🛒 [在 LINE 商店購買「黏人水獺拉拉・戀愛情勒動起來」](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37304821&utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=otter-love-37304821)｜全部 27 組依主題整理在 [Massor LINE 貼圖全系列](/line-stickers/)

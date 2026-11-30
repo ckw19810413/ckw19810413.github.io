@@ -22,7 +22,7 @@ tags: ["5s-hook-2026-11", "line-stickers", "Quick Preview", "Interactive Bridge"
     <p style="font-size:1.05em;line-height:1.6;color:#e5e7eb;margin-bottom:16px;">已讀不回？派柴柴跟羊駝開嗆！ When words fail, send Savage Shiba & Peipei. Watch the 5-second preview and jump straight in.</p>
     <p style="margin:16px 0;">
       <a href="https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1" style="display:inline-block;padding:12px 22px;background:#10b981;color:#ffffff!important;font-weight:700;border-radius:10px;text-decoration:none;margin-right:10px;">👉 立即體驗 / Launch Interactive Bridge (UTM)</a>
-      <a href="https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;background:#374151;color:#f9fafb!important;font-weight:600;border-radius:10px;text-decoration:none;">Direct Store / Docs ↗</a>
+      <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;background:#374151;color:#f9fafb!important;font-weight:600;border-radius:10px;text-decoration:none;">Direct Store / Docs ↗</a>
     </p>
     <p style="font-size:0.82em;color:#9ca3af;margin:8px 0 0 0;">Campaign Attribution: <code>utm_source=ghpages&amp;utm_medium=seo&amp;utm_campaign=5s-hook-2026-11&amp;utm_content=line-stickers-h1</code></p>
   </div>
@@ -55,5 +55,5 @@ Caption 2 (2.1s-5.0s): 2-5s: 水豚無尾熊動態貼圖・點連結一次看 �
 ## Quick Links & All 7 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1](https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)
-- **Direct Destination**: [https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)
+- **Direct Destination**: [line.me/S/shop/sticker/author/6564520](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)
 - **Explore AllLINE Stickers Bridge**: [https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1](https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>go-line-hop</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://line.me/S/shop/sticker/author/6564520"></noscript>
+<style>body{font-family:system-ui,sans-serif;text-align:center;padding:48px 16px;color:#222}a{color:#06c755;font-weight:700}</style>
+<script>
+(function (w, d) {
+  // Outbound hop: one Mautic pageview, then location.replace() to an allowlisted LINE store URL.
+  var FALLBACK = 'https://line.me/S/shop/sticker/author/6564520';
+  var MAUTIC_BASE = 'https://leads.slashmantools.us';
+  var MAX_WAIT_MS = 600;
+
+  var qs = new URLSearchParams(w.location.search);
+  var raw = qs.get('dest') || '';
+  // Allowlist (no open redirect): exact author shop URL, or a single sticker page.
+  var ALLOW = /^https:\/\/line\.me\/S\/(?:shop\/sticker\/author\/6564520|sticker\/\d+)$/;
+  var dest = ALLOW.test(raw) ? raw : FALLBACK;
+
+  var payload = {
+    page_title: 'go-line-hop',
+    page_url: 'https://ckw19810413.github.io' + w.location.pathname + w.location.search,
+    dest: dest
+  };
+  if (raw && raw !== dest) payload.dest_rejected = '1';
+  qs.forEach(function (v, k) { if (/^utm_/.test(k)) payload[k] = v; });
+
+  var gone = false;
+  function go() {
+    if (gone) return; gone = true;
+    w.location.replace(dest);
+  }
+
+  // Mautic mtc.js snippet (same base as the bridge pages).
+  w.MauticTrackingObject = 'mt';
+  w.mt = w.mt || function () { (w.mt.q = w.mt.q || []).push(arguments); };
+  var s = d.createElement('script'); s.async = 1; s.src = MAUTIC_BASE + '/mtc.js';
+  s.onerror = function () {
+    // mtc.js blocked/unreachable: a beacon still records the hit and survives navigation.
+    if (navigator.sendBeacon) {
+      var fd = new URLSearchParams(); for (var k in payload) fd.append(k, payload[k]);
+      navigator.sendBeacon(MAUTIC_BASE + '/mtc/event', fd);
+    }
+    go();
+  };
+  (d.head || d.documentElement).appendChild(s);
+  w.mt('send', 'pageview', payload, { onload: go, onerror: go });
+
+  setTimeout(go, MAX_WAIT_MS);
+  w.__goLineDest = dest;
+})(window, document);
+</script>
+</head>
+<body>
+<p>正在前往 LINE 貼圖商店… / Opening the LINE Sticker Shop…</p>
+<p><a id="go" href="https://line.me/S/shop/sticker/author/6564520" rel="nofollow">前往 LINE 貼圖商店 / Open LINE Store</a></p>
+<script>
+  // Point the visible link at the validated destination too.
+  if (window.__goLineDest) document.getElementById('go').href = window.__goLineDest;
+</script>
+</body>
+</html>
