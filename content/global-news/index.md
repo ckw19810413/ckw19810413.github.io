@@ -1,62 +1,62 @@
 ---
-title: "美債重返5%、福特停產德國廠、日銀預告升息、土耳其F-35｜全球大事件晨報 2026-12-02"
+title: "美債守5.08%、荷姆茲油輪觸雷、日圓貶破160、巴西Q3萎縮｜全球大事件晨報 2026-12-03"
 url: "/global-news/"
-date: 2026-12-02T05:30:00+08:00
+date: 2026-12-03T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-02 全球晨報：10年期美債殖利率升破5.056%但標普連三紅、黃仁勳赴國會閉門作證、福特宣布2028停止在德國科隆廠造車、歐元區PMI升至53.0但法德分化、金正恩15年首赴北京會習近平、中國月底管制大型人形機器人出口、植田和男強烈暗示12月升息、土耳其棄俄S-400換購F-35、巴西擬繞過南共市洽簽加拿大、OECD警訊非洲主權債息吞四分之一稅收，及前十大經濟體最新動向。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "美債殖利率", "福特德國", "日銀升息", "土耳其F35", "前十大經濟體"]
+description: "2026-12-03 全球晨報：10年期美債升至5.082%、輝達跌3%、荷姆茲海峽多艘油輪觸雷推升布蘭特油價近96美元、俄軍襲烏17死損德國館與北約分歧、歐元區通膨降至3.7%、日圓貶破160.8引干預警戒、南韓出口翻倍、澳洲Q3放緩至1.9%、李強會世銀IMF稱達標有信心、巴西Q3季減0.4%五年首見萎縮、聯合國警訊蘇丹等三國饑荒紅燈，及前十大經濟體最新動向。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "美債殖利率", "荷姆茲海峽", "日圓160", "巴西GDP", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-02/"
+  - "/global-news/2026-12-03/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/6KcLsKad2dM" title="2026-12-02 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/sYg4T8L4KD0" title="2026-12-03 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 美國 **10 年期公債殖利率升至 5.056%** 重返 5% 上方，但 AI 族群續領標普 500 漲 0.81% 連三紅；歐洲迎來重大產業震撼——**福特（Ford）**宣布 2028 年停止在德國科隆廠造車並裁員 2,300 人，結束逾百年德國整車製造史；亞太方面，北韓領導人**金正恩**展開 15 年首赴北京國是訪問、**日本央行總裁植田和男**釋出 12 月升息強訊（市場定價機率達 93%），中國則宣布 12/29 起管制大型人形機器人出口；中東傳出**土耳其**同意放棄俄製 S-400 重返採購 **F-35** 戰機；拉美與非洲則聚焦**巴西**擬繞過南共市單獨洽簽加拿大自貿協議，以及 **OECD** 警告非洲主權債息已吞噬政府收入的 25%。
+> **一句話看今天：** 美國 **10 年期公債殖利率續升至 5.082%**，輝達下跌 3% 壓抑那指收黑（-0.45%），道瓊逆勢上漲 326 點；中東**荷姆茲海峽**傳出多艘油輪觸雷起火、液化天然氣船遭不明投射物擊中，推升**布蘭特原油逼近 96 美元**；歐洲面臨俄軍空襲基輔與烏克蘭多地釀至少 **17 死**（德國大使館受損），**北約外長**在布魯塞爾就攔截俄飛彈爆發路線分歧；亞太焦點聚集**日圓貶破 160.8** 引發日本財務大臣片山皋月出口頭干預警告、南韓 11 月出口翻倍（+100.2%）、澳洲 Q3 GDP 放緩至 1.9%，以及中國總理**李強**會晤世銀、IMF、WTO 首長強調達標信心；拉美與非洲則聚焦**巴西 Q3 經濟季減 0.4%**（2021 年來首見萎縮）與**聯合國警告非洲之角蘇丹等三國亮起饑荒紅燈**。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：美債重返 5.056% 與福特終結德國百年造車](s02.png)
+![北美與歐洲：美債守 5.08% 與北約援烏分歧](s02.png)
 
-### ① 北美｜10 年期美債重返 5.056%，標普仍連三紅；黃仁勳赴國會作證、加拿大估拆省際壁壘助 GDP
-美國公債殖利率週二（12/1）全面走揚，**10 年期美債殖利率勁揚 13 個基點至 5.056%**（自 11/20 以來再度站上 5%），2 年期升至 **4.843%**、30 年期攀至 **5.412%**；主因 10 月 JOLTS 職缺達 **770 萬**（優於預期的 740 萬），強化市場對 **12 月 9 日聯準會（Fed）升息一碼**的預期。不過美股仍延續反彈走勢，**標普 500 上漲 0.81% 收 7,404.20 點**、**那斯達克上漲 1.31% 收 24,800.05 點**、**道瓊漲 0.22% 收 50,935.33 點**，科技股領漲 2.28%。華府焦點聚集輝達執行長**黃仁勳**赴眾院外委會與中國特別委員會閉門作證，聲明未曾向涉嫌共諜的 Megaspeed 前主管 Alice Huang 洩露敏感資訊；Semafor 另披露川普曾討論美政府入股輝達，激勵輝達股價上漲近 3%。此外，聖嬰現象帶動暴雨重創美國加州引發洪災撤離；**加拿大**方面，德勤（Deloitte）最新報告指若拆除各省內部貿易壁壘，到 2040 年可望推升加拿大實質 GDP **2.4%**，助其對沖美國關稅與貿易限制壓力。
+### ① 北美｜10 年期美債升至 5.082%，輝達跌 3% 拖累那指；加拿大 Q3 GDP 增 0.5%、銀行財報報喜
+美國公債殖利率週三（12/2）續攀，**10 年期美債殖利率升逾 2 個基點至 5.082%**，2 年期升至 **4.87%**、30 年期攀至 **5.427%**。就業數據方面，11 月 ADP 民間就業新增 **7.6 萬人**（略低於預期的 8 萬，但高於 10 月下修後的 6.7 萬），市場正靜待週五 11 月非農報告；根據 CME FedWatch，交易員定價 **12 月 9 日聯準會升息 1 碼機率達 91.5%**（另有 8.5% 押注升息 2 碼）。美股收盤走勢分歧：**道瓊漲 326.15 點（+0.64%）收 51,260.41 點**、**標普 500 微跌 0.03% 收 7,402.22 點**、**那斯達克跌 0.45% 收 24,689.01 點**；**輝達（Nvidia）下跌 3%**，主因美國國會議員對執行長黃仁勳先前閉門作證仍存疑慮，且他週四將再赴參院銀行委員會作證。**加拿大**方面，統計局公布 Q3 實質 GDP 季增 **0.5%**（Q2 上修至 1.0%），家庭消費增 0.5%、工程投資增 2.2%，受惠 **BMO** 第四季 EPS 達 C$3.74 優於預期與油價上漲，**S&P/TSX 指數勁揚 1% 站上 35,000 點**；路透調查亦顯示，市場預期加拿大央行下週可能升息 1 碼至 2.75%。
 
-來源：[CNBC（美股收盤）](https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html)、[CNBC（美債破 5%）](https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html)、[Pulsafi（市場數據）](https://www.pulsafi.com/market-today)、[BBC News（黃仁勳作證）](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o)、[Al Jazeera（加州暴雨）](https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk)、[BNN Bloomberg（加拿大德勤報告）](https://www.bnnbloomberg.ca/business/economics/2026/12/01/removing-internal-trade-barriers-could-boost-real-gdp-by-24-by-2040-deloitte/)
+來源：[CNBC（美債破 5.08%）](https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html)、[AP News（美股與輝達）](https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c)、[The Globe and Mail（美股收盤）](https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-mixed-as-us-dollar-holds-gains-on-hawkish-fed/)、[CNW（加拿大 Q3 GDP）](https://www.newswire.ca/news-releases/canada-s-economy-grew-0-5-in-q3-as-bank-results-week-gets-underway-808761976.html)、[Trading Economics（TSX 破 35,000）](https://fr.tradingeconomics.com/canada/stock-market/news/606357)、[Investing.com / Reuters（加幣與央行）](https://www.investing.com/news/economy-news/canadian-dollar-seen-rebounding-as-fiscal-spending-boosts-growth-outlook-reuters-poll-5061799)
 
-### ② 歐洲｜福特宣布 2028 年停止德國科隆造車；歐元區製造業法德雙速化，歐盟強化 CBAM 碳關稅
-德國汽車工業再遭重擊：**福特（Ford）**12/1 宣布因歐洲能源、勞動與法規成本高企，加上比亞迪、奇瑞等中國電動車品牌強烈競爭，無法在德國實現獲利，將於 **2028 年 6 月**停止德國科隆旗艦廠汽車生產、影響約 **2,300 個工作崗位**（重組成本最高達 22 億美元），結束福特自 1930 年代以來在德國逾百年的造車歷史。宏觀數據方面，歐元區 11 月製造業 PMI 升至 **53.0**（優於預期 52.9），但核心國家呈劇烈分化：**德國**製造業 PMI 躍升至 **55.1**（Destatis 同時公布德國 11 月 CPI 年增率降至 **2.6%**，創 6 月來新低），而**法國**製造業 PMI 卻跌至 **47.6**，創 2025 年 2 月以來最速萎縮；**義大利**則回升至 **50.6** 重返擴張。政策面，歐盟理事會與歐洲議會就強化**碳邊境調整機制（CBAM）**規則達成臨時政治協議；英國方面，**泰晤士水務**債權人提出減債 40%（170 億英鎊）與注資 **100 億英鎊**的最終紓困案，但英國折扣連鎖商 **Poundstretcher**（約 3,000 名員工、300 家門市）宣布求售。政治上，瑞典國會三度表決連任克里斯特森總理，結束 78 天組閣僵局；西班牙則在週日大選後進入組閣協商。
+### ② 歐洲｜俄軍空襲烏克蘭釀 17 死、德國大使館受損；歐元區通膨降至 3.7%，歐股靠國防類股創兩週高
+安全局勢急遽升溫：俄軍 12/2 對烏克蘭發動全天候無人機與飛彈襲擊，造成至少 **17 人死亡**（基輔 10 死、哈爾科夫公車站遭襲），無人機碎片更波及基輔歷史中心並震碎**德國駐烏克蘭大使館**窗戶，北部切爾尼戈夫（Chernihiv）全城斷電；俄方則稱擊落 852 架烏軍無人機並致布良斯克 3 死。在布魯塞爾舉行的**北約外長會議**上，美國國務卿**盧比歐（Marco Rubio）**警告俄烏戰爭有外溢風險，並稱波蘭提出「在飛彈進入北約領空前先於烏西上空攔截」的方案「並不具爭議」，但仍引發部分盟國憂慮直接升級。歐盟制度面則傳出進展：歐盟議會與理事會就現代化電力基礎設施的**《歐洲電網方案》（European Grids Package）**達成臨時協議；歐盟執委會亦認可**賽普勒斯**準備好成為第 30 個申根區成員國。總經與金融市場上，歐元區 11 月 CPI 初值年增降至 **3.7%**（低於預期 3.8%），10 月失業率小升至 **6.6%**，**歐元兌美元跌破 1.09**；**STOXX 600 上漲 1.1% 收 656.02 點**創兩週新高，受惠法國賽峰（Safran）洽購希臘夜視設備商 Theon（股價暴漲 44%）激勵國防類股跳漲近 3%。
 
-來源：[BBC News（福特停產德國廠）](https://www.bbc.co.uk/news/articles/crly5z4ppvjko)、[FinancialMarkets（歐元區 PMI）](https://www.financialmarkets.com/article/germanys-factories-are-expanding-at-55-frances-are-shrinking-at-47-6)、[MegaBolsa / Destatis（德國 CPI）](https://www.megabolsa.com/2026/12/01/eventos-del-dia-economia-y-mercados-prim-ipc-alemania-e-italia-ventas-minoristas-alemania-pib-canada/)、[歐盟理事會（CBAM）](https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/)、[BBC News（泰晤士水務）](https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o)、[BBC News（Poundstretcher）](https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o)、[Anadolu Agency（瑞典大選）](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449)
+來源：[Euronews（北約外長與電網協議）](https://www.euronews.com/2026/12/02/europe-tonight-nato-tensions-flare-over-ukraine-as-eu-seals-power-deal-backs-cyprus)、[Euronews（基輔遇襲與德國使館）](https://www.euronews.com/2026/12/02)、[Investing.com / Reuters（歐股與國防類股）](https://www.investing.com/news/economy-news/european-shares-muted-after-rally-with-fed-outlook-in-focus-5060600)、[UBP（歐元區 CPI 3.7%）](https://www.ubp.com/en/news-insights/daily-macro-update)、[Agence Europe（歐洲每日公報）](https://agenceurope.eu/en/bulletin/sommaire/13994)
 
-![亞太與中東：中朝峰會、日銀升息訊號與土耳其換購 F-35](s03.png)
+![亞太與中東：日圓貶破 160、習金會與荷姆茲海峽油輪觸雷](s03.png)
 
-### ③ 亞太與大洋洲｜金正恩 15 年首赴北京國是訪問；中國月底管制大型機器人出口、日銀升息機率達 93%
-外交與科技管制雙軌並進：北韓領導人**金正恩**搭專列抵北京進行執政 15 年來首度「國是訪問」，中國國家主席**習近平**在人民大會堂會談時重申對平壤的「堅定支持」，金正恩預計停留至週四（此時距離習近平赴佛州出席 G20 峰會晤川普僅約兩週）。同時，中國商務部與海關總署聯合公告，將於 **12 月 29 日**起對具備軍民兩用潛力的大型人形與輪式機器人（含電池重 **≥80 公斤**或不含電池 **≥65 公斤**）及靈巧手、訓練軟體實施出口許可管制。貨幣與政經方面，**日本央行總裁植田和男**在名古屋演說指出核心通膨已大致達成 2% 目標，須防範物價上行過熱風險，強烈暗示 **12 月 18 日**會議升息；隔夜指數交換（OIS）市場定價日銀 12 月從 **1.25%** 升息的機率高達 **93%**。**印度**國會下院通過擴大國會議席並為女性保留三分之一席次的歷史性改革法案，將送交上院審議。大洋洲與東南亞方面，Cotality 數據顯示**澳洲** 11 月房價下跌 **1.7%** 連八個月走跌，創下 40 年來最深房市調整；越南湄公河三角洲則面臨聖嬰乾旱與海水倒灌威脅逾 25 萬公頃農漁業用地。
+### ③ 亞太與大洋洲｜日圓貶破 160.8 引發干預警戒；習近平會金正恩兩天、南韓出口翻倍、澳洲 Q3 放緩至 1.9%
+外匯與地緣外交同步牽動亞太市場：美元指數站上 **104.83**（21 個月新高），壓抑**日圓貶破 160 大關至 160.82 兌 1 美元**（7 月以來新低），日本財務大臣**片山皋月**隨即警告當局隨時準備採取「果斷行動」；市場報導亦指日本政府研議將 FY2031 廣義安全支出拉高至 GDP 的 **3%**，日經 225 收漲 0.62% 報 **60,728 點**。北京方面，北韓領導人**金正恩**連續兩天在中南海會晤中國國家主席**習近平**後搭專列返國，雙方重申深化政治與安全合作；中國總理**李強**則在廈門「1+10」對話會分別會晤世銀總裁彭安傑、IMF 總裁喬治艾娃與 WTO 秘書長伊衛拉，強調中國有信心達成 2026 全年發展目標，將加大逆週期調節並激發民間投資。其餘亞太經濟體呈現明顯分化：**南韓** 11 月出口暴衝 **+100.2% 年增**至創紀錄的 1,216.4 億美元（半導體出口年增 264.9%），Kospi 漲 1.22% 報 5,348.86 點；**印度** Sensex 跌 1%（-852 點）、**盧比貶至 92.98**，主因央行（RBI）要求國營煉油商將 50% 美元需求轉回公開市場，市場同時嚴陣以待週五 RBI 在「Q3 GDP 7.9%＋10 月 CPI 6.1%」下升息 25–50 bps；大洋洲**澳洲** Q3 GDP 僅季增 **0.3%**、年增放緩至 **1.9%**（低於預期 2.1%，受 AI 與電動車進口拖累淨貿易 0.9 個百分點），減輕澳洲央行續緊縮壓力；東南亞**印尼**巴布亞分離主義相關騷亂在查亞普拉與肯達里釀 7 死，印尼盾創歷史新低。
 
-來源：[BBC News（習近平會金正恩）](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo)、[CNBC（中國機器人出口管制）](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)、[Nikkei Asia（植田和男）](https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike)、[Japan Times（日銀 93% 升息機率）](https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/)、[AP News（印度國會法案）](https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4)、[新華社（澳洲房價與越南旱情）](https://english.news.cn/20261202/3cf7ac9f0c6d4955b13d5f0e9e41e7f5/c.html)
+來源：[Investing.com（日圓 160.82 與美元）](https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338)、[中國政府網 / 新華社（李強廈門會議）](https://english.www.gov.cn/news/202612/02/content_WS6b101ad5c6d00ca5f9a0ebc0.html)、[NightIndex（日本 3% 國防與南韓出口）](https://chase-dream.cn/en/digests/global_macro-20261202/)、[Sharecast（亞股與澳洲 GDP）](https://www.sharecast.com/news/asia_report/asia-report-markets-broadly-up-as-nvidia-concerns-temper-risk-appetite--24346312.html)、[The Hindu（印度股市與 RBI）](https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece)、[The Financial Express（習金會與印尼騷亂）](https://today.thefinancialexpress.com.bd/public/print/news-in-brief-2026-12-03-1796225739)
 
-### ④ 中東｜川普證實土耳其棄俄製 S-400 換購 F-35；伊朗威脅美企資料中心、約旦河西岸教堂遇襲
-美土軍事合作出現重大轉折：美國總統**川普**在白宮與亞塞拜然總統阿利耶夫簽署戰略憲章後宣布，**土耳其**已同意放棄俄製 **S-400** 防空飛彈系統，美方將讓安卡拉重返並採購 **F-35** 隱形戰機（土耳其自 2019 年因採購 S-400 遭移出 F-35 計畫並受 CAATSA 制裁）。安全局勢方面，伊朗最高國家安全委員會秘書**雷扎伊**公開警告，若華府重啟對伊朗軍事行動，德黑蘭將把波灣地區建設中的美企 **AI 資料中心**列為打擊目標，宣稱此舉可能引發比 1929 年華爾街股災更嚴重的經濟危機。以巴與黎巴嫩方向，聯合國人權事務高級專員圖爾克呼籲追究以色列與真主黨在黎巴嫩衝突中涉嫌的戰爭罪責（遭以色列駁斥）；約旦河西岸兩座村莊教堂遭極端猶太屯墾者縱火破壞並塗鴉，引發美方大使嚴厲譴責；以色列反對派領袖**艾森科特**則表示與川普通話順利，反對派聯盟已接近向國會提出新內閣名單。
+### ④ 中東｜荷姆茲海峽 24 小時傳 4 至 5 艘油輪觸雷、LNG 船遭襲，布蘭特原油逼近 96 美元；美國核准對敘利亞軍援
+全球最關鍵能源咽喉風險驟升：伊朗伊斯蘭革命衛隊（IRGC）與伊朗海軍週三宣稱，過去 24 小時內有 **4 至 5 艘油輪**因行經未獲德黑蘭批准的航道而在**荷姆茲海峽**觸發水雷爆炸起火；英國海事貿易行動辦公室（UKMTO）同日亦證實一艘**液化天然氣（LNG）運輸船**在海峽遭不明投射物擊中（船員安全）。受航運中斷憂慮刺激，**布蘭特原油攀升逾 1.5% 逼近每桶 96 美元**（WTI 原油突破 **87 美元**）。外交與軍事角力持續僵持：伊朗武裝部隊總參謀長阿卜杜拉希威脅若伊朗煉油廠遭襲將摧毀全區石油終端；美國總統**川普**則表示華府「不再需要與伊朗達成和平協議」，將持續維持海上封鎖，國務卿盧比歐亦指伊朗經濟正快速惡化（年通膨高達 91%），目前無需立即動武；聯合國秘書長古特瑞斯在 Reuters NEXT 會議則直言美國 2 月對伊朗動武是「明顯誤判」。敘利亞方向，川普簽署讓**敘利亞**具備接收美國軍事援助與防衛裝備資格的命令正式刊登於《聯邦公報》，標誌阿薩德倒台兩年後美敘軍事關係邁向正常化。
 
-來源：[Al Jazeera（土耳其 F-35）](https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s)、[Anadolu Agency（伊朗資料中心威脅）](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449)、[BBC News（西岸教堂縱火）](https://www.bbc.co.uk/news/articles/cmn907005893o)、[BBC News（聯合國黎巴嫩報告）](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o)、[AP News（艾森科特組閣進展）](https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06)
+來源：[CBS News（荷姆茲油輪與美伊表態）](https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/)、[Al Arabiya / Reuters（荷姆茲水雷）](https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz)、[Al Jazeera（油價近 96 美元）](https://www.aljazeera-news.com/news/hormuz-tankers-mines-oil-jumps/)、[WorldWatch（敘利亞軍援生效）](https://worldwatch.media/en/theme/security)
 
-![拉美與非洲：巴西加拿大雙邊談判、海地難民新高與 OECD 非洲債息警訊](s04.png)
+![拉美與非洲：巴西 Q3 萎縮與非洲之角饑荒警報](s04.png)
 
-### ⑤ 拉丁美洲與加勒比海｜巴西擬打破南共市規則洽簽加拿大自貿協議；海地流離人口破 150 萬新高
-南美貿易聯盟出現裂痕：據路透報導，因烏拉圭與阿根廷近期各自推進申請加入跨太平洋夥伴全面進步協定（CPTPP），導致南方共同市場（**Mercosur**）內部陷入僵局，**巴西**政府正準備打破 Mercosur 禁止成員國單獨簽署貿易協定的慣例，直接與**加拿大**啟動雙邊貿易談判，相關爭端預計將在 **12 月 3–4 日** Mercosur 峰會白熱化；此外美國貿易代表署（USTR）提議對巴西製飛機加徵 10% 關稅。區域政策與安全方面，**巴拿馬**與沙烏地阿拉伯及美國站在同一陣線，反對全球航運碳稅以免承受過重成本；**巴拉圭**前第一夫人奧坎波斯（Leticia Ocampos Villate）因涉 Ueno 銀行弊案遭警方逮捕；聯合國國際移民組織（**IOM**）通報**海地**境內流離失所人口突破 **150 萬人**創歷史新高。資源產業上，Pan American Silver 宣布以 3 億美元出售阿根廷與秘魯權利金資產，阿根廷門多薩省馬拉圭礦區第三階段 68 項探勘案進入公聽程序。
+### ⑤ 拉丁美洲與加勒比海｜巴西 Q3 經濟季減 0.4% 創五年首見萎縮；南共市峰會前夕巴西警告單獨洽簽加拿大
+拉丁美洲最大經濟體亮出景氣警訊：巴西國家地理統計局（IBGE）12/2 公布 **2026 年 Q3 GDP 季減 0.4%**（遜於路透調查預期的 -0.3%），為 **2021 年以來首次季度萎縮**，年增率急劇放緩至 **1.1%**（前兩季均為 2.4%）。主要拖累來自高達 **13.75%** 的基準利率壓抑信貸與內需——服務業季減 **0.4%**（2020 年 Q2 來首見萎縮）、固定資本投資下降 **0.7%**、家庭消費微減 **0.1%**，僅農業（+0.6%）與工業（+1.0%）勉強支撐；在即將於明年 1 月展開第四任期的總統魯拉面對下修壓力之際，候任財長特拉布科（Luiz Carlos Trabuco）承諾將協調財政與貨幣政策為降息創造空間。貿易外交上，在 **12 月 3–4 日蒙特維多南方共同市場（Mercosur）峰會**登場前夕，因阿根廷與烏拉圭各自推進申請加入 CPTPP 及對美協議，巴西總統府高層向《國家報》（La Nación）放話，若盟友執意單飛，巴西不惜打破 35 年團進團出慣例、**單獨與加拿大談判自貿協定**（目標 2027 年敲定），並強化對阿根廷邊境的原產地海關查驗。
 
-來源：[Reuters / US News（巴西加拿大貿易）](https://money.usnews.com/investing/news/articles/2026-12-01/exclusive-brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say)、[MFAT（美擬課巴西飛機關稅）](https://www.mfat.govt.nz/en/trade/mfat-market-reports/weekly-global-economic-report-1-december-2026)、[Financial Times（巴拿馬反航運碳稅）](https://www.ft.com/stream/7e90d3f5-a4ea-3cc8-ac37-8f74ce175a5f)、[Al Jazeera（巴拉圭前第一夫人被捕）](https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal)、[UN News（海地 150 萬難民）](https://news.un.org/feed/view/en/story/2026/12/1168907)、[BNamericas（拉美礦業）](https://bnamericas.com/en/list/news/1)
+來源：[Investing.com / Reuters（巴西 Q3 GDP 萎縮）](https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351)、[La Nación（巴西警告單獨談判與邊境查驗）](https://www.lanacion.com.ar/politica/brasil-desafia-las-reglas-del-mercosur-amenaza-con-negociar-solo-con-canada-y-reforzar-el-control-nid02122026/)、[Scotiabank Daily Points（巴西數據）](https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/daily-points/dailypoints20261202.pdf)
 
-### ⑥ 非洲｜OECD 警告非洲債息吞噬 25% 政府收入；歐盟啟動最大電信投資、剛果東部戰火再起
-經濟合作暨發展組織（**OECD**）12/1 發布最新報告指出，非洲各國面臨全球最沉重的主權債務利息負擔，過去十餘年間利息支出占比已攀升至**政府財政收入的 25%**，外債償付壓力急遽擠壓公共醫療與基建預算。不過長期數位基建仍有外資注入：歐盟執委會與歐洲投資銀行（**EIB**）於 12/1 宣布啟動「全球門戶（Global Gateway）」計畫迄今規模最大的非洲電信基礎設施投資案，強化跨洲數位韌性。人道與安全層面，**剛果民主共和國**東部情勢惡化，前總統卡比拉領導的 FRN 反抗軍奪取包含魯文吉（Luvungi）在內的兩座城鎮並逼近蒲隆地邊境重鎮烏維拉（Uvira），迫使數千平民越過坦干依喀湖逃往蒲隆地；西非**茅利塔尼亞**外海則發生一艘從塞內加爾出發的偷渡船翻覆事故，造成逾百人罹難。
+### ⑥ 非洲｜聯合國警告非洲之角三國亮饑荒紅燈、急缺 28 億美元；阿聯退出蘇丹和平小組、西非再傳船難
+非洲人道與安全危機同步惡化：聯合國秘書長**古特瑞斯** 12/2 公開警告，**蘇丹**（逾 1,900 萬人面臨嚴重糧食不安全）、**南蘇丹**（過半人口陷入糧食危機）與**索馬利亞**（150 萬人處於緊急飢餓）的饑荒警報已「亮起紅燈」，但三國人道募資計畫仍有高達 **28 億美元**資金缺口；與此同時，**阿拉伯聯合大公國（UAE）**宣布「立即生效」退出旨在調停蘇丹內戰的「蘇丹四方小組（Sudan Quad）」，令停火外交雪上加霜。此外，奈及利亞參議員通報塔拉巴州（Taraba）三個月內逾 700 人遭殺害、50 座村莊被毀；莫三比克北部卡波德爾加杜省（Cabo Delgado）受武裝衝突與極端氣候雙重夾擊，流離失所人口達 130 萬人；聯合國國際移民組織（IOM）另通報，一艘自西非駛往西班牙加那利群島的偷渡船因食物與飲水耗盡在海上漂流沉沒，**逾百人恐已罹難**（2026 年該航線已記錄逾 870 人死亡失蹤）。衛生方面，剛果民主共和國（DRC）正式啟動新型伊波拉（Ebola）疫苗臨床試驗。
 
-來源：[OECD（非洲主權債務報告）](https://www.oecd.org/en/about/news/press-releases/2026/11/african-countries-face-the-world-s-highest-interest-burden-on-sovereign-debt-with-payments-reaching-25-per-cent-of-government-revenues-says-oecd.html)、[歐盟執委會（Global Gateway 非洲電信）](https://north-africa-middle-east-gulf.ec.europa.eu/news/commission-and-eib-announce-largest-global-gateway-investment-africas-telecommunications-sector-2026-12-01_en)、[Africa Center（剛果東部危機）](https://africacenter.org/daily-media-review/africa-media-review-for-december-1-2026/)、[新華社（茅利塔尼亞船難）](https://english.news.cn/20261201/2de218c18df44c9393378716cc3a511e/c.html)
+來源：[UN News（古特瑞斯非洲之角饑荒警告）](https://news.un.org/en/story/2026/12/1168919)、[UN News Today（西非船難、FAO 與莫三比克）](https://news.un.org/en/audio/2026/12/1168918)、[AfricaFrontPage（阿聯退出蘇丹小組與奈及利亞）](https://www.africafrontpage.com/today)、[DW Africa（DRC 伊波拉疫苗試驗）](https://www.dw.com/en/africalink-news-december-2/audio-80120669)
 
 ## 前十大經濟體總覽
 
@@ -65,26 +65,26 @@ aliases:
 
 | # | 經濟體 | 今日焦點 | 訊號 |
 |---|---|---|---|
-| 1 | 美國 | 10 年期美債殖利率升破 **5.056%**、10 月 JOLTS 職缺 **770 萬**；標普漲 0.81% 收 7,404.20，黃仁勳赴國會閉門作證 | 偏鷹 |
-| 2 | 中國 | 習近平北京會晤國是訪中的金正恩；商務部宣布 **12/29** 起管制大型人形機器人（≥80kg）與靈巧手技術出口 | 分化 |
-| 3 | 德國 | 11 月製造業 PMI 升至 **55.1**、CPI 年增降至 **2.6%** 創半年新低；惟福特宣布 2028 年停產科隆廠裁員 2,300 人 | 承壓 |
-| 4 | 日本 | 日銀總裁植田和男強烈暗示 **12/18** 會議升息防通膨過熱，OIS 市場定價升息機率達 **93%**（現率 1.25%） | 偏鷹 |
-| 5 | 印度 | 莫迪政府擴大國會並保留三分之一女性席次法案通過下院；11 月製造業 PMI 續居 **55.7** 高檔擴張 | 強勁 |
-| 6 | 英國 | 泰晤士水務債權人提減債 40% 兼注資 **100 億英鎊**最終紓困案；連鎖折扣商 Poundstretcher（3,000 員工）求售 | 承壓 |
-| 7 | 法國 | 11 月製造業 PMI 跌至 **47.6**（2025 年 2 月來最速萎縮），產出與新訂單同步惡化，與德國形成雙速落差 | 警戒 |
-| 8 | 義大利 | 11 月製造業 PMI 回升至 **50.6** 重返擴張（優於預期 49.8），惟原物料成本續揚，Q3 GDP 維持微幅季增 +0.1% | 微溫 |
-| 9 | 加拿大 | 德勤報告估拆除省際貿易壁壘可於 2040 年前拉升實質 GDP **2.4%**；同步推進與巴西雙邊貿易談判對沖美關稅 | 觀察 |
-| 10 | 巴西 | 擬打破南方共同市場規則與加拿大展開單邊貿易談判，面臨美擬對巴西飛機課 10% 關稅與 13.75% 高利率壓力 | 分化 |
+| 1 | 美國 | 10 年美債升至 **5.082%**、ADP 私企就業 +7.6 萬；道瓊漲 326 點（51,260），輝達跌 3% 拖累那指 -0.45%，12/9 升息機率 91.5% | 偏鷹 |
+| 2 | 中國 | 總理李強廈門會晤世銀、IMF、WTO 首長稱有信心達成 2026 目標、承諾逆週期調節；習近平連兩日會晤金正恩；滬指收 3,670.04（+0.46%） | 穩增長 |
+| 3 | 德國 | DAX 漲 0.95% 收 25,801 點、11 月 CPI 降至 **2.7%**、失業率 6.4%；惟 Ifo 調查 **49.5%** 電子業缺料，IAB 估汽車業月減 4,000 職位 | 承壓 |
+| 4 | 日本 | 美元強勢推升**日圓貶破 160.82**（7 月來最弱），財相片山皋月警告隨時果斷干預；日經漲 0.62% 報 60,728，傳出研議 FY2031 安全支出達 GDP 3% | 警戒 |
+| 5 | 印度 | Sensex 跌 1%（-852 點）、**盧比貶至 92.98**（RBI 縮減油企特別美元窗口）；Q3 GDP 增 **7.9%** 伴隨 10 月 CPI 破 **6.1%**，週五 RBI 恐升息 25–50 bps | 偏鷹 |
+| 6 | 英國 | FTSE 100 漲 **1.29%** 收 10,924 點、11 月製造業 PMI 升至 **53.0**；Nationwide 房價月減 0.2%（年增歸零），建商 Berkeley 預警獲利恐跌逾四成 | 分化 |
+| 7 | 法國 | CAC 40 領漲歐股 **+1.72%** 收 8,359 點、11 月 CPI 因釋出戰備能源降至 **3.2%**；惟製造業 PMI 萎縮至 **47.6**，2027 年低於 1% 成長迫使砍預算 | 警戒 |
+| 8 | 義大利 | FTSE MIB 漲 0.95% 收 50,412 點、**10 年期義德公債利差收窄至 98 bps**（9 月底來首破百點，10Y 殖利率 4.29%）；反壟斷准聯合聖保羅併 MPS 銀行 | 回穩 |
+| 9 | 加拿大 | Q3 實質 GDP 季增 **0.5%**（Q2 上修至 1.0%），BMO 財報優於預期加上油價走高帶動 **TSX 漲 1% 站上 35,000 點**，下週 BoC 恐升息至 2.75% | 穩健 |
+| 10 | 巴西 | Q3 GDP **季減 0.4%**（2021 年來首見萎縮，年增 1.1%），受 **13.75%** 高利率衝擊服務業（-0.4%）與投資（-0.7%）；擬於南共市峰會角力中單獨洽簽加拿大 | 承壓 |
 
-來源：[CNBC](https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html)、[BBC News（福特）](https://www.bbc.co.uk/news/articles/crly5z4ppvjko)、[FinancialMarkets（歐元區 PMI）](https://www.financialmarkets.com/article/germanys-factories-are-expanding-at-55-frances-are-shrinking-at-47-6)、[Reuters / Investing（義法 PMI）](https://www.investing.com/news/economic-indicators/french-manufacturing-contracts-in-november-at-fastest-rate-since-february-2025--pmi-5057733)、[Japan Times](https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/)、[CNBC（中國機器人）](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)、[AP News（印度）](https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4)、[BNN Bloomberg（加拿大）](https://www.bnnbloomberg.ca/business/economics/2026/12/01/removing-internal-trade-barriers-could-boost-real-gdp-by-24-by-2040-deloitte/)、[Reuters / US News（巴西）](https://money.usnews.com/investing/news/articles/2026-12-01/exclusive-brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say)
+來源：[CNBC](https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html)、[中國政府網](https://english.www.gov.cn/news/202612/02/content_WS6b101ad5c6d00ca5f9a0ebc0.html)、[ad-hoc-news / dpa-AFX](https://www.ad-hoc-news.de/wirtschaft/dpa-afx-ueberblick-konjunktur-vom-02-12-2026-17-00-uhr/70584354)、[UBP](https://www.ubp.com/en/news-insights/daily-macro-update)、[la Repubblica](https://www.repubblica.it/en/economy/2026/12/02/diretta/today_s_stock_markets_2_december_tensions_over_oil_the_tech_sector_s_recovery_gains_ground-425765351/)、[Investing.com（日圓）](https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338)、[The Hindu](https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece)、[Trading Economics（加拿大）](https://fr.tradingeconomics.com/canada/stock-market/news/606357)、[Investing.com / Reuters（巴西）](https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351)
 
 ## 今日重點
 
 ![今日重點總結](s07.png)
 
-1. **美日雙鷹利率預期測試全球資金定價**：10 年期美債殖利率重返 5.056%（市場盯緊 12/9 聯準會），加上日銀 12/18 升息機率飆至 93%，年底全球科技股與跨境套利資金面臨雙重利率考驗。
-2. **歐亞先進製造業與技術壁壘加速重組**：福特停產德國百年造車基地凸顯歐洲高成本與電動車競爭壓力，而中國管制大型人形機器人出口則代表具身 AI 正式進入國安管制清單。
-3. **地緣政治正重塑貿易聯盟與數位基礎設施**：巴西繞過南共市洽簽加拿大、土耳其棄 S-400 換購 F-35，以及伊朗將波灣 AI 資料中心列為威脅目標，顯示算力基建與貿易規則已高度地緣化。
+1. **荷姆茲海峽航運衝突推升油價逼近 96 美元，阻礙全球通膨降溫**：水雷與投射物襲擊油輪及 LNG 船使原油風險溢價捲土重來，直接威脅歐美與亞洲進口國的通膨防線。
+2. **「美債 5.08%＋日圓 160.8＋印度盧比 92.98」考驗下週央行超級決議週**：下週聯準會（12/9，升息 1 碼機率 91.5%）、加拿大央行（12/9），以及本週五印度央行與月底日銀決策，將決定年底全球風險資產定價。
+3. **高利率與貿易碎片化正拉開主要經濟體分化**：巴西 13.75% 高利率正式拖累 Q3 轉為萎縮，南共市與歐洲化工保護主義抬頭，使具備實質現金流與能源韌性的資產更具防禦價值。
 
 *本文僅供資訊參考，不構成任何投資建議。*
 
