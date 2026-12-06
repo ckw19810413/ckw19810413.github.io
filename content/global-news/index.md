@@ -1,90 +1,90 @@
 ---
-title: "美股將啟23H交易、BTC破4.1萬爆倉43億、荷姆茲5船起火、歐陸雙速分化｜全球大事件晨報 2026-12-06"
+title: "美股23H開跑、以色列Eisenkot組緊急政府、日韓鋼鐵關稅互槓、中國趨勢通膨轉負｜全球大事件晨報 2026-12-07"
 url: "/global-news/"
-date: 2026-12-06T05:30:00+08:00
+date: 2026-12-07T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-06 全球晨報：Nasdaq 等五大美股交易所週日晚正式啟動 23 小時全天候交易；量子資安警訊疊加非農負成長引爆加密市場劇震（比特幣下探 40,782 美元、全網爆倉 43 億美元）；歐陸呈雙速分化（德國綜合 PMI 衝 55.9 卻儲氣跌破 50%，法義續萎縮）；UNCTAD 估 2026 全球貿易破 41 兆美元、東亞年增 30% 領跑，外資持台積電降至 68%；荷姆茲海峽 5 艘油輪爆炸起火、美 F-16 墜毀、以色列迎 12/6 組閣死線；南韓與南共市重啟 FTA 談判；甘比亞總統大選與蘇丹藍尼羅州空襲，及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "美股23小時交易", "比特幣", "荷姆茲海峽", "歐元區PMI", "UNCTAD", "南共市", "前十大經濟體"]
+description: "2026-12-07 全球晨報：Nasdaq 與 NYSE Arca 於美東週日晚正式啟動 23/5 全天候交易，OpenAI 與 Anthropic 同步加速於 2027 上半年遷至後量子加密，比特幣（BTC）24 小時反彈近 7% 回到 46,642 美元；POLITICO 披露歐洲與美方敲定俄烏和談與「快速回彈制裁」架構，法國 Le Pen 赴羅馬會晤義大利總理 Meloni 並獲 25 億歐元能源補貼方案呼應；IMF 研究指中國趨勢通膨轉負、鋼鐵產能外溢引爆日韓最高 38% 鋼鐵反傾銷稅互槓，OECD 將印度 FY27 成長上調至 7.5%；以色列反對派領袖 Eisenkot 壓線宣布組成緊急政府挑戰納坦雅胡，胡塞無人機擊中沙國利雅德費薩利亞塔；巴西最高法院多數支持《量刑法》恐大幅減輕波索納洛刑期；甘比亞總統 Barrow 勝選三連任、剛果東部衝突破壞伊波拉防疫，及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "美股23小時交易", "以色列", "日韓鋼鐵關稅", "中國通膨", "俄烏和談", "巴西量刑法", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-06/"
+  - "/global-news/2026-12-07/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/gWbjhIo1O-o" title="2026-12-06 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/1Su_JPMTU5s" title="2026-12-07 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 美股正式跨入新紀元——**Nasdaq、NYSE Arca 等五大交易所將於美東時間週日晚間（12/6 21:00 ET）啟動每週 5 天、每天 23 小時交易**；然而週末加密貨幣市場率先爆發劇烈拋售，受後量子加密資安警訊與下週 Fed 升息壓力衝擊，**比特幣（BTC）下探 40,782 美元、以太幣跌逾 11%、全網 24 小時爆倉逾 43 億美元**，總市值跌破 2 兆美元。歐洲呈現明顯「雙速分化」：**德國綜合 PMI 衝上 55.9** 創 2021 年來最強表現且賓士達成不關廠勞資協議，但寒冬拉警報使**德國儲氣跌破 50%（約 49.2%）**，反觀**法國（47.1）與義大利（49.2）同陷萎縮**；英防相則表態支持北約協防烏克蘭鄰國領空。亞太焦點上，**UNCTAD 報告估 2026 年全球貿易額達創紀錄 41 兆美元**（東亞年增 **30%** 領跑、AI 伺服器貿易倍增），但外資對**台積電持股降至 68%** 創 2005 年來新低；媒體同時披露**中國測試軌道衛星反導武器**，巴基斯坦 Reko Diq 礦場遇襲致 8 死。中東局勢再度升溫，伊朗稱**荷姆茲海峽 5 艘油輪爆炸起火**，美軍一架 F-16 在附近墜毀，以色列則面臨 **12 月 6 日組閣最後期限**。拉美與非洲則聚焦**南韓與南共市重啟擱置 5 年的自貿談判**、巴西單飛洽簽加拿大餘波，以及**甘比亞總統大選**與蘇丹、剛果戰火。
+> **一句話看今天：** 華爾街於美東週日晚間（12/6 21:00 ET，台北時間今日上午 10:00）由 **Nasdaq 與 NYSE Arca 正式啟動「每週 5 天、每天 23 小時」連續交易**，將個股拉進即時全球定價時代；**OpenAI 與 Anthropic** 同步披露在測試未公開模型時發現網路加密弱點，宣布把後量子加密遷移時程提前至 **2027 年上半年**，幣圈週末重挫後反彈，**比特幣（BTC）24 小時勁揚近 7% 報約 46,642 美元**。歐洲方面，《POLITICO》披露歐美特使已敲定**俄烏和平談判架構與違約「快速回彈（snapback）」制裁機制**，法國右翼領袖 **Marine Le Pen** 則赴羅馬與義大利總理 **Giorgia Meloni** 同台結盟，Meloni 同時端出 **25 億歐元能源帳單補貼**。亞太焦點上，**IMF 最新研究示警中國趨勢通膨轉負**，高達 **1.336 億噸**的中國鋼鐵出口外溢更迫使**日本史上首度對基礎鋼材祭出最高 38% 反傾銷稅**，與南韓爆發鋼鐵關稅互槓；**OECD 則將印度 FY27 成長預測上調至 7.5%**。中東迎來重大政治轉折，以色列反對派領袖 **Gadi Eisenkot** 壓線宣布已掌握足夠支持組成第 38 屆緊急政府挑戰納坦雅胡，同一時間葉門胡塞武裝無人機擊中沙國利雅德地標**費薩利亞塔（Faisaliah Tower）**，美軍亦證實墜毀 F-16 戰機係遭友軍錯誤鎖定。拉美與非洲則聚焦**巴西最高法院多數大法官支持《量刑法》**（可望削減波索納洛 27 年刑期）、**甘比亞總統 Barrow 連任第三任**與**剛果東部衝突惡化伊波拉疫情**。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：美股23H交易、BTC閃崩與歐陸雙速分化](s02.png)
+![北美與歐洲：美股23H開跑、AI急補加密與歐盟擬俄烏回彈制裁](s02.png)
 
-### ① 北美｜五大美股週日開跑 23 小時交易、比特幣下探 4.07 萬爆倉 43 億；華府人事與軍法震盪
-美股市場結構迎來 1999 年以來最大變革：**Nasdaq、NYSE Arca、Cboe EDGX、MEMX 與 24X 等五大交易所將於美東時間週日（12/6）21:00（台北時間週一上午 10:00）起正式啟動「每週 5 天、每天 23 小時」全天候交易**（僅每日維護暫停 1 小時，核心盤仍為 09:30–16:00 ET）。交易所高層表示此舉可對接亞歐時區投資人，但部分投資機構警告夜盤流動性較薄、恐加劇投資人衝動決策與波動風險。週末市場波動已先在加密領域引爆：受美方資安機構（NSA／CISA）與科技巨頭聯名示警「AI 加速後量子加密威脅」、加上週五美 11 月非農意外減 6,000 人卻無阻 Fed 下週升息預期影響，**比特幣（BTC）週六下探約 $40,782 美元**後反彈至 $42,000–$44,000 區間，**以太幣（ETH）單日重挫逾 11% 下探 $1,326**，全網 24 小時槓桿清算逾 **43 億美元**，加密市場總市值跌破 **2 兆美元**、恐懼貪婪指數跌入個位數極度恐懼。華府政局方面，總統川普宣布現任駐聯合國大使 **Michael Waltz** 將於 2027 年 1 月 1 日接任白宮新聞秘書，並透露預期俄國總統**普丁不會親自出席 12 月 14–15 日佛州邁阿密 G20 峰會**；此外，美軍週六執行 1961 年以來首次**行刑隊槍決**（處決 2009 年胡德堡槍擊案兇手），川普亦在 Nvidia 執行長黃仁勳遭國會質詢後公開表態力挺，稱晶片為「世界最強大武器」。
+### ① 北美｜Nasdaq 23/5 交易上線、AI 雙雄加速後量子加密；Schumer 宣布 2028 不連任
+美國資本市場於美東時間 12 月 6 日晚間 21:00（台北時間 12 月 7 日 10:00）正式跨入連續交易新時代：**Nasdaq、NYSE Arca、Cboe EDGX 與 MEMX** 啟動「每週 5 天、每天 23 小時」交易制度（僅美東 20:00–21:00 暫停一小時維護），首度由合併行情系統（SIP）支援正式隔夜個股交易時段，以正面迎戰 24/7 加密貨幣市場並吸納亞歐日間買盤。週末幣圈經歷量子資安恐慌與爆倉洗禮後出現報復性反彈，**比特幣（BTC）24 小時上漲 6.97% 至約 $46,642 美元、以太幣（ETH）彈升 8.00% 至 $1,443.95 美元**，市場屏息靜待 12 月 9 日聯準會（Fed）利率決議。科技資安方面，**OpenAI 與 Anthropic** 週日同步證實，雙方研究團隊在測試未公開前沿 AI 模型時各自發現現行網際網路加密防護的潛在弱點，雖強調尚無立即公眾威脅，仍決定將後量子加密遷移時程從原訂數年後大幅提前至 **2027 年上半年**（關鍵系統更早完成），並已通報美國政府。華府政治與司法動向方面，美國司法部副部長 **Todd Blanche** 週日接受 CBS 專訪時表示，聯邦檢方持續追查高階晶片非法轉運中國案，但「迄今沒有任何證據顯示 **Nvidia 或執行長黃仁勳**觸犯刑法」；民主黨參議院領袖 **Chuck Schumer** 週日宣布將**不角逐 2028 年連任**，結束近十年參院黨團領導生涯，表示未來兩年將專注在明年 1 月民主黨重掌國會兩院後推動重返白宮布局。北美鄰邦**加拿大**受 11 月新增就業 2.4 萬人、失業率降至 **6.4%** 支撐，市場預期央行（BoC）將升息 1 碼至 **2.75%**，總理 **Mark Carney** 則持續推動省際貿易互認並就美方 338 條款關稅尋求突破。
 
-來源：[BBC（美股五大所週日啟動 23 小時交易）](https://www.bbc.co.uk/news/articles/c94gnlype6g8o)、[XenosFinance（隔夜市場與加密貨幣重挫）](https://xenosfinance.com/market-brief/2026-12-05)、[新華社（川普任命 Michael Waltz 接任白宮發言人）](https://english.news.cn/20261205/d206faa04c554bb3b9566ee4afc3349b/c.html)、[海峽時報（普丁預期缺席美國 G20 峰會）](https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-5-2026)、[BBC（美軍 1961 年來首度槍決執行死刑）](https://www.bbc.co.uk/news/articles/cv8e0507432jo)
+來源：[CNBC（美股五大所啟動 23/5 連續交易）](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html)、[CNBC（OpenAI 與 Anthropic 加速後量子加密遷移）](https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html)、[CNBC（司法部稱查無 Nvidia 與黃仁勳犯罪證據）](https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html)、[BBC（Chuck Schumer 宣布 2028 年不尋求連任）](https://www.bbc.co.uk/news/articles/c804w3w6el56o)
 
-### ② 歐洲｜歐元區「雙速分化」德強法義縮、寒冬儲氣跌破 50%；北約商討協防鄰國領空
-最新 S&P Global 終值 PMI 凸顯歐洲三大經濟體走勢劇烈分歧：**德國**受製造業與財政方案支撐，綜合 PMI 躍升至 **55.9**（2021 年 8 月以來最快擴張），且**賓士（Mercedes-Benz）**與德國工會達成勞資妥協，承諾**不關閉德國本土工廠**換取結構調整空間；然而提前來襲的寒流拉高取暖用氣，**德國地下天然氣儲量已跌破 50%（約 49.2%），創 2011 年以來早冬新低**。反觀**法國**受消費疲軟與赤字壓力拖累，服務業 PMI 僅 47.7、綜合 PMI 47.1 深陷技術性衰退；**義大利**服務業急凍使綜合 PMI 意外跌至 **49.2**，八個月來首度重返萎縮。研究機構亦估算 2026 年夏季極端氣候造成歐洲高達 **1,120 億歐元**經濟損失，其中法國損失 290 億歐元居首、德國 240 億歐元、義大利 230 億歐元次之。外交安全方面，俄烏戰事邁入第 1,746 天，**英國國防大臣 Wes Streeting** 公開力挺波蘭呼籲，支持北約協助保護烏克蘭鄰國邊境空域免受俄軍飛彈威脅；歐盟、E5（法德義波英）與北約國家安全顧問亦發表聯合聲明，要求俄羅斯明確設定和平談判日期，西方盟友同步收緊對俄「影子油輪艦隊」制裁。此外繼英國社福系統遭駭後，**希臘稅務網站週六亦因網路攻擊暫時下線**；法國總統馬克宏則在受訪時為其任內政績與遺產辯護。
+### ② 歐洲｜歐盟與美特使敲定俄烏和談與「回彈制裁」架構；Le Pen 赴羅馬會 Meloni、義推 25 億能源補貼
+《POLITICO》12 月 6 日披露，烏克蘭的歐洲盟友（法、德、義、波、英 E5 及歐盟、北約國安顧問）已與美國特使 **Steve Witkoff、Jared Kushner** 敲定**俄烏多邊和平談判架構**，並下設停火監督、領土與安全保障工作小組；針對對俄制裁議題，布魯塞爾正草擬「分階段解除制裁並搭配違約立即恢復之**快速回彈（snapback）機制**」，惟歐方仍堅持應維持對俄壓力直到停戰落實，且對莫斯科持續拖延並加大飛彈空襲深感挫敗。北約秘書長 **Mark Rutte** 在布魯塞爾亦坦言，盟國距離 700 億歐元援烏目標尚差約 30 億歐元。歐陸內政與經濟方面，法國右翼總統熱門人選 **Marine Le Pen** 週日親赴羅馬參加義大利總理 **Giorgia Meloni** 主辦的 *Atreju* 年度政治節，兩人破冰同台高呼「歐洲文藝復興」，Le Pen 更尋求梅洛尼聯手抵制歐盟倉促推進 2028–2034 年長期預算案；Meloni 則在會中宣布將推出 **25 億歐元能源帳單補貼方案**，並盼義大利脫離歐盟過度赤字程序後重掌更大財政自主權。與此同時，**德國**製造業 PMI 雖回升至 **55.1**，但寒冬使地下儲氣跌破 **50%** 創 2011 年同期新低，經濟部責成國營 SEFE 強制注氣並規劃 2027 年建置 24 TWh 戰略儲備；**英國**商務大臣 **Jonathan Reynolds** 週日公開反對立法延緩 AI 開發，警告過度監管恐使英國喪失取得前沿模型的機會。
 
-來源：[The Guardian（英防相支持北約保護烏鄰空域）](https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours)、[歐洲理事會（EU/E5/NATO/烏克蘭聯合聲明）](https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/)、[BBC（希臘稅務系統遭網攻下線）](https://www.bbc.co.uk/news/articles/c615ex72kw9ko)、[France 24（馬克宏專訪捍衛政治遺產）](https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy)
+來源：[POLITICO Europe（歐盟敲定俄烏和談與制裁回彈架構）](https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/)、[BBC（Le Pen 赴羅馬與 Meloni 同台參加 Atreju 政治節）](https://www.bbc.co.uk/news/articles/c83vge4n64qyo)、[France 24（Le Pen 與 Meloni 破冰合作分析）](https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion)、[BBC（英商務大臣 Reynolds 反對立法拖慢 AI）](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o)
 
-![亞太與中東：UNCTAD全球貿易41兆與荷姆茲5油輪起火](s03.png)
+![亞太與中東：中國趨勢通膨轉負、日韓鋼鐵互稅與以色列組閣變天](s03.png)
 
-### ③ 亞太與大洋洲｜UNCTAD 估今年全球貿易破 41 兆、東亞增 30% 領跑；中國測試太空反導、日澳菲三方會談
-聯合國貿易和發展會議（**UNCTAD**）發布 12 月最新《全球貿易更新》指出，**2026 年全球貿易總額預期達創紀錄的 41 兆美元**（較 2025 年大增逾 5 兆美元，貨貿破 31 兆、服貿約 10 兆），核心引擎來自 **AI 伺服器貿易額翻倍以上**與**半導體貿易值暴增 59%**，而**東亞地區區域內貿易年增高達 30% 領跑全球**；但 UNCTAD 亦示警實質貨運量僅增約 4%，成長高度集中且失衡擴大。股市與半導體鏈方面，受美方晶片限制與 Nvidia 波動牽動，**台積電（TSMC）外資持股比重降至約 68%，創 2005 年以來 20 年新低**，ADR 相較台股溢價也由年初逾 20% 收斂至約 9%；南韓 KOSPI 雖連漲七個交易日，但南韓 61 家券商 Q3 合計淨利卻因成交降溫年減 60.3%；馬來西亞 Q3 零售額亦因家庭支出保守年減 1.8%。地緣軍情方面，路透披露**中國曾於 10 月底（透過實驗三十三號等衛星）首度嘗試從在軌衛星發射武器攔截地球發射的彈道飛彈**，震撼美中太空戰略平衡；印太安全合作同步升溫，**美日印澳（Quad）於澳洲坎培拉召開第四屆反恐工作小組會議**，且**日本防衛相小泉進次郎、澳洲防長 Marles 與菲律賓防長**剛舉行史上首次三方視訊會議強化威懾。另日本審計院指出大阪世博建設成本暴增 **80%** 且缺乏保存紀錄，日本電動車（EV）市佔則首度突破新車月銷量 **5%**；南亞**巴基斯坦俾路支省 Reko Diq 礦場週六遭分離主義武裝襲擊並挾持數十名人質，造成 3 名外籍人士在內至少 8 人喪生**（7 名槍手遭擊斃）。
+### ③ 亞太與大洋洲｜IMF 示警中國趨勢通膨轉負；日韓鋼鐵關稅互槓、OECD 升印度成長至 7.5%
+《日經亞洲》12 月 7 日引述**國際貨幣基金（IMF）**最新研究指出，受消費需求持續低迷、房地產調整與製造業產能過剩影響，**中國的潛在「趨勢通膨（trend inflation）」自 2023 年一路滑落後現已由正轉負**，通縮壓力正透過低價出口外溢至全球市場。這股產能海嘯已直接在東北亞引爆貿易壁壘：《朝鮮日報》12 月 7 日報導，由於中國去年鋼鐵出口高達 **1.336 億噸**（超過日本 2,980 萬噸與南韓 2,790 萬噸合計的兩倍以上），擠壓日韓外銷空間並導致雙方鋼材湧入彼此內需市場，**日本自 12 月 3 日起史上首度對基礎鋼材祭出反傾銷關稅，對南韓熱浸鍍鋅鋼板課徵 29.2% 至 38% 重稅**（南韓鍍鋅鋼板佔日本進口比重兩年內激增至 47.8%、日本鋼廠營利重挫 47%），直接回敬南韓今年 6 月對日本熱軋鋼板課徵 **31%–33%** 反傾銷稅，全球第二、三大鋼鐵出口國罕見正面對撞。日本國內貨幣政策方面，市場傳出**日本央行（BOJ）**已向政府釋出將於 12 月 17–18 日會議升息至 **1.5%** 的訊號。南亞與大洋洲方面，**OECD** 正式將**印度 FY27 實質 GDP 成長預測上調 40 bps 至 7.5%**，追平印度央行（RBI）上週五同步升息 50 bps 至 6.00% 時的樂觀預估；**澳洲**雪梨邦代海灘（Bondi Beach）週日數千人集會追悼槍擊案一週年，市場亦緊盯本週澳洲央行（RBA）利率決議。
 
-來源：[UNCTAD（2026 年 12 月全球貿易更新）](https://unctad.org/publication/global-trade-update-december-2026)、[Asianomist（台積電外資持股降至 68%／南韓券商／大馬零售）](https://asianomist.com/article/the-brief-2026-12-05)、[Reuters（中國軌道衛星武器反導測試）](https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/)、[Nikkei Asia（東亞財經／日本 EV 破 5%）](https://asia.nikkei.com/economy/east-asia)、[BBC（巴基斯坦礦場襲擊釀 8 死）](https://www.bbc.co.uk/news/articles/cm782xw1dw56o)
+來源：[Nikkei Asia（IMF 研究顯示中國趨勢通膨轉負）](https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows)、[朝鮮日報（中國出口海嘯引爆日韓鋼鐵關稅互槓）](https://www.chosun.com/english/industry-en/2026/12/07/TEIHNNFQXNA6BH6XKR6ABTC3DE/)、[Rediff Business（OECD 上調印度 FY27 GDP 預測至 7.5%）](https://www.rediff.com/business/report/oecd-raises-india-fy27-gdp-growth-forecast-to-75-per-cent/20261206.htm)、[BBC（雪梨邦代海灘週年追悼集會）](https://www.bbc.co.uk/news/articles/cmy0e526n42jo)
 
-### ④ 中東｜荷姆茲海峽 5 艘油輪爆炸起火、美 F-16 墜毀疑為誤擊；以色列迎 12/6 組閣死線
-波斯灣航道安全週六（12/5）再現劇烈衝突：**伊朗伊斯蘭革命衛隊（IRGC）海軍宣稱，5 艘關閉定位系統並企圖在荷姆茲海峽東部未授權航道進行「船對船」原油轉運的油輪發生爆炸並劇烈起火**；英國海事貿易行動辦公室（UKMTO）亦通報有船隻遭不明投射物擊中。與此同時，一架美軍 **F-16 戰機**週五在荷姆茲海峽附近墜毀，美方證實無人艇已順利救起飛行員；伊朗中央總部週六宣稱該機係遭另一架美軍 F-16 飛彈誤擊，美軍則表示仍在調查確切原因（另傳涉伊朗防空飛彈）。伊朗最高國安官員重申重開海峽的七項條件「絕無妥協空間」，美國副總統 **JD Vance** 則已在白宮密會阿聯與卡達高層協調對伊接觸管道；儘管海峽風險高企，**布蘭特原油（$91.63）與 WTI（$83.15）**仍因美國庫存攀升與中國需求預期走弱而錄得約每桶 5 美元的週跌幅。區域政治方面，沙烏地與伊朗外長週六在**卡達杜哈論壇**場邊會晤商討葉門胡塞戰事；**黎巴嫩真主黨（Hezbollah）週六宣布發起新政治運動**以捍衛其生存空間；**以色列總理組閣面臨 12 月 6 日最後期限**，反對派領袖 **Gadi Eisenkot** 預計向總統赫佐格回報組閣結果，極端正統派與阿拉伯政黨立場將決定新內閣成敗。
+### ④ 中東｜以色列 Eisenkot 壓線組緊急政府挑戰納坦雅胡；胡塞無人機擊中利雅德地標、美證實 F-16 誤擊
+中東政局與戰場週日同步出現重大轉折。在 12 月 6 日午夜總統授權組閣大限前夕，以色列中間派 Yashar 黨領袖 **Gadi Eisenkot** 正式向總統赫佐格通報，已取得足夠國會議員支持組成以色列第 38 屆「緊急政府」，計畫借助阿拉伯政黨外部支持取代執政的納坦雅胡右翼內閣；赫佐格呼籲其進一步擴大執政基礎，新內閣預計將於一週內面臨以色列國會（Knesset）信任投票的關鍵考驗。軍事安全方面，葉門伊朗系胡塞武裝週日發動無人機攻擊，**擊中沙烏地阿拉伯首都利雅德地標摩天大樓「費薩利亞塔（Al-Faisaliah Tower）」**，所幸未造成人員傷亡，此前胡塞才威脅將鎖定該塔與沙烏地阿美（Aramco）總部。荷姆茲海峽方面，**美國中央司令部（CENTCOM）週日證實，週五墜毀的美軍 F-16 戰機係在防範 IRGC 無人機與飛彈威脅的混亂空域中，遭另一架美軍戰機「錯誤鎖定（incorrect targeting）」擊落**，飛行員彈射生還；美軍週日亦在阿曼灣攔截並癱瘓一艘企圖突破伊朗港口封鎖的商船，伊朗則宣稱有兩艘油輪在海峽觸雷起火，但外長 **Abbas Araghchi** 同時透露美方數日前曾透過管道釋出願討論重開荷姆茲海峽措辭的訊號。另以軍證實於加薩市夜間空襲擊斃哈瑪斯武裝派系首領 **Nafez Sbeih**。
 
-來源：[AP News（荷姆茲 5 油輪爆炸、F-16 墜機與杜哈論壇）](https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c)、[CBS News（荷姆茲戰情即時更新與 Vance 會晤阿聯卡達）](https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/)、[BBC（黎巴嫩真主黨發起政治運動）](https://www.bbc.co.uk/news/articles/cklyezl0e366o)、[Al Jazeera（以色列 12 月 6 日組閣最後期限）](https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss)
+來源：[CNBC（以色列 Eisenkot 宣布組成新政府待國會表決）](https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html)、[CNBC（胡塞無人機擊中沙國利雅德費薩利亞塔）](https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html)、[CNBC（美軍證實 F-16 係遭友軍錯誤鎖定墜毀）](https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html)、[AP News（美軍阿曼灣攔截破封油輪與中東戰況）](https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50)、[France 24（以軍空襲擊斃哈瑪斯軍事首領）](https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike)
 
-![拉美與非洲：南共市重啟對韓自貿與非洲大選危機](s04.png)
+![拉美與非洲：巴西高院挺量刑法案與甘比亞連任、剛果戰火阻防疫](s04.png)
 
-### ⑤ 拉丁美洲｜南韓宣布與南共市重啟擱置 5 年自貿談判；五國憂歐盟貿易限制，巴西單飛餘波未平
-蒙特維多第 69 屆**南方共同市場（Mercosur）峰會**落幕後，區域貿易板塊加速洗牌。**南韓產業通商資源部週六（12/5）正式宣布，南共市成員國領袖已同意重啟自 2021 年起擱置長達五年的「韓—南共市自由貿易協定（FTA）」談判**，回應南韓總統李在明與巴西高層近期的經貿外交推動。同時，由烏拉圭、阿根廷（現接任輪值主席）、玻利維亞、巴西與巴拉圭五國領袖簽署的聯合聲明也**對歐盟現行及研擬中的限制性貿易措施表達關切**，強調雖樂見歐盟—南共市協議初期成果，但反對單邊壁壘衝擊雙邊貿易。然而聯盟內部裂痕仍未癒合：因不滿阿根廷與烏拉圭單獨申請加入 CPTPP，巴西總統魯拉堅持打破 35 年共同對外談判原則、**直接與加拿大推進雙邊自貿協定**，令巴西國內股匯（Ibovespa **170,284.48 點**、USD/BRL **5.708**）靜待下週財政方案公布。中北美方面，**墨西哥總統 Claudia Sheinbaum** 因搭乘經濟艙赴中國參加 APEC 峰會獲中墨輿論肯定，墨西哥同時持續擋下比亞迪設廠計畫並由越南 VinFast 接手日產（Nissan）在墨工廠。
+### ⑤ 拉丁美洲｜巴西最高法院多數挺《量刑法》恐砍波索納洛刑期；魯拉痛批南共市「舔靴派」與馬克宏
+南美最大經濟體**巴西**週日迎來劇烈司法與政治衝擊：巴西聯邦最高法院（STF）多數大法官在線上表決中投票**支持國會推翻總統魯拉否決權通過的《量刑法（Dosimetry Law）》**，該法案修改了「危害民主罪」的疊加刑期計算方式，預料將大幅縮減前總統 **Jair Bolsonaro** 因政變案獲判的 27 年徒刑，以及數百名涉入 2023 年國會暴動者的刑期（線上投票將持續開放至 12 月 15 日）。與此同時，巴西總統 **Luiz Inácio Lula da Silva** 週日在公開直播中火力全開，不僅痛批部分對美國關稅與地緣要求百依百順的南美鄰國領袖為「舔靴派（lambe-botas / bootlickers）」，呼籲南方共同市場（Mercosur）保持團結，更直接反擊法國總統馬克宏對巴西牛肉的限制言論是「胡說八道（asneira）」。中北美洲與安第斯地區方面，**墨西哥**首都與多座城市週日爆發數千人遊行，要求在即將到來的關鍵國會選舉前確保選舉機構獨立性；**厄瓜多**受聖嬰現象豪雨衝擊，山崩掩埋民宅造成 5 名兒童喪生，沿海洪災另釀至少 3 死。
 
-來源：[Yonhap（南韓與南共市重啟擱置 5 年 FTA 談判）](https://en.yna.co.kr/view/AEN20261205000751320)、[MercoPress（南共市聯合聲明關切歐盟貿易限制）](https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures)、[Reuters（巴西打破南共市規則洽簽加拿大自貿）](https://www.reuters.com/markets/commodities/brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-2026-12-01/)、[The Rio Times（拉美股匯商品行情）](https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-5-2026/)
+來源：[Al Jazeera（巴西最高法院支持可縮減波索納洛刑期之量刑法）](https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence)、[G1 Globo（魯拉痛批南共市舔靴派並回嗆馬克宏）](https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml)、[France 24（墨西哥數千人上街抗議選舉規則）](https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules)、[Al Jazeera（厄瓜多山崩與聖嬰洪災奪 8 命）](https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador)
 
-### ⑥ 非洲與全球總經｜甘比亞投彈珠選總統、蘇丹藍尼羅州遭無人機襲、剛果推進伊波拉試劑；OECD 示警緩衝見底
-非洲大陸週六政治與人道事件密集交織：**西非甘比亞（The Gambia）週六（12/5）舉行總統大選**，現任總統 **Adama Barrow** 在高物價與供電不穩爭議中尋求第三任期，面臨六名反對派候選人挑戰，選民以獨特的「投入彈珠」方式平靜完成投票，現正進行開票。東非與中非局勢嚴峻：**蘇丹**快速支援部隊（RSF）週六對東南部藍尼羅州 Wad al-Mahi 平民區與基礎設施發動無人機空襲，使當地流離失所人口倍增並向南蘇丹逃難；**索馬利亞**總理週六因交通國務部長持 AK-47 步槍影片風波將其免職並進行內閣小幅改組，同時聖嬰洪災令索國三週內疑似霍亂與急性腹瀉病例激增逾 **60%**；**剛果民主共和國（DRC）**在《華盛頓協議》簽署滿一週年之際，東部南北基伍省戰事依舊膠著，且 Bundibugyo 伊波拉疫情累計逾 12,500 例，Ituri 省已啟動新候選疫苗試驗；另西非**尼日**完成 IMF 延展信用融通第 10 次審查。全球總經背景上，**OECD** 仍維持 2026 年全球 GDP 成長 **3.2%**（美 2.5%、歐元區 1.0%、中 4.6%）預測，但示警能源價格與長債殖利率上升正使各國財政與貨幣緩衝「日益稀薄」。
+### ⑥ 非洲｜甘比亞總統 Barrow 贏得第三任期；剛果衝突阻斷伊波拉防疫、奈及利亞高原州遇襲
+西非**甘比亞**選委會 12 月 6 日公布週六「投彈珠」總統大選計票結果，現任總統 **Adama Barrow** 在高物價與民生不滿壓力下，仍以約 **39%** 得票率擊敗主要反對派領袖 Ousainou Darboe，驚險贏得第三任期。中非與西非安全局勢則持續惡化：**世界衛生組織（WHO）**秘書長譚德塞週日警告，**剛果民主共和國（DRC）**東部武裝衝突已「嚴重脫軌」伊波拉疫情應對——聯合國機構證實夜間再有兩名救援車隊司機遭武裝團體殺害，使疫區核心救援工作面臨癱瘓風險；西非**奈及利亞**中部高原州（Plateau State）週日亦傳出至少 11 座村莊遭遇武裝分子襲擊，當地組織通報造成數十人喪生、大批房屋遭焚毀與居民逃離家園。
 
-來源：[The Rio Times（甘比亞大選／尼日／伊波拉疫苗試驗）](https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-5-2026/)、[UN News（索馬利亞霍亂病例三週激增 60%）](https://news.un.org/feed/view/en/story/2026/12/1168932)、[OECD（12 月經濟展望：成長維持但緩衝見底）](https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html)
+來源：[Al Jazeera（甘比亞現任總統 Barrow 勝選連任第三任）](https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term)、[UN News（剛果東部兩名救援司機遇害、戰火破壞伊波拉防疫）](https://news.un.org/feed/view/en/story/2026/12/1168941)、[BBC（奈及利亞高原州 11 村莊遇襲致數十人喪生）](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o)
 
 ## 前十大經濟體總覽
 
 ![前五大經濟體（美、中、德、日、印）](s05.png)
 ![第六至十大經濟體（英、法、義、加、巴）](s06.png)
 
-| # | 經濟體 | 今日焦點（2026-12-06） | 訊號 |
+| # | 經濟體 | 今日焦點（2026-12-07） | 訊號 |
 |---|---|---|---|
-| 1 | 美國 | Nasdaq、NYSE Arca 等五大交易所美東週日晚 21:00 啟動 23 小時交易；比特幣週末受量子資安警訊與下週 Fed 升息壓力下探 $40,782（全網爆倉 $43 億）；川普任命 Mike Waltz 接白宮發言人、力挺黃仁勳 | 震盪 |
-| 2 | 中國 | UNCTAD 估東亞貿易年增 30% 帶動全球貿易破 41 兆美元；媒體披露中國 10 月測試衛星發射武器反導（Shiyan-33）；市場聚焦下週公布之 11 月通膨（CPI）與進出口數據 | 觀察 |
-| 3 | 德國 | S&P Global 綜合 PMI 衝上 55.9 創 2021 年 8 月來最強，賓士達成不關廠勞資協議；惟早冬寒流使地下天然氣儲量跌破 50%（49.2%）創 2011 年同期新低 | 雙面 |
-| 4 | 日本 | 防衛相小泉進次郎與澳菲舉行首次三方視訊防務會談並參與坎培拉 Quad 反恐會；日本審計指大阪世博建造成本暴增 80%；電動車首度突破日本新車月銷量 5% | 穩健 |
-| 5 | 印度 | 印度央行（RBI）意外升息 50 bps 至 6.00% 壓抑 6.1% 通膨後，週末參與 Quad 反恐及關鍵礦產供應鏈合作；盧比守在 92.97 附近 | 緊縮 |
-| 6 | 英國 | FTSE 100 本週史上首破 11,000 點後，防相 Wes Streeting 表態挺北約協防烏克蘭鄰國領空並批俄造假通話；政府加速修復遭網攻的社福系統並落實 12 億英鎊礦工退休金 | 偏強 |
-| 7 | 法國 | 綜合 PMI（47.1）與服務業（47.7）續陷萎縮，高赤字與低儲氣壓力沉重；研究估 2026 極端夏季氣候造成法國 290 億歐元損失居全歐之冠；馬克宏專訪捍衛政治遺產 | 承壓 |
-| 8 | 義大利 | S&P Global 綜合 PMI 意外跌至 49.2，為八個月來首度跌破 50 榮枯線重返萎縮，凸顯歐元區「北強南弱」分化；極端氣候年損亦估達 230 億歐元 | 轉弱 |
-| 9 | 加拿大 | 11 月就業強勁增 2.4 萬人強化央行鷹派預期；巴西宣布打破南共市規則、將與加拿大直接展開雙邊自由貿易談判，且加國承諾對巴西雨林基金注資高達 5.6 億加元 | 偏鷹 |
-| 10 | 巴西 | 南共市峰會同意重啟對韓 FTA 同時，巴西堅持單飛對加自貿談判、並聯手五國關切歐盟限制措施；里拉續守 R$ 5.708 附近、Ibovespa 收 170,284.48 點，市場緊盯下週財政方案 | 波動 |
+| 1 | 美國 | Nasdaq 與 NYSE Arca 於 12/6 21:00 ET 啟動 23/5 交易；BTC 24H 彈近 7% 至 $46,642；OpenAI／Anthropic 提前至 2027 上半年遷往後量子加密；司法部稱查無 Nvidia 與黃仁勳犯罪證據；Schumer 2028 不連任 | 轉折 |
+| 2 | 中國 | IMF 最新研究指出中國潛在趨勢通膨已由正轉負，反映內需疲弱與房市及產能過剩；去年鋼鐵出口 1.336 億噸外溢引爆亞洲關稅防禦戰；市場聚焦本週公布之 11 月 CPI 與貿易數據 | 承壓 |
+| 3 | 德國 | 製造業 PMI 雖升至 55.1，但寒冬使地下儲氣跌破 50% 創 2011 年同期新低，經濟部責成國營 SEFE 強制注氣並規劃 2027 年建置 24 TWh 戰略儲氣；與 E5 及美方敲定俄烏和談架構 | 分化 |
+| 4 | 日本 | 自 12/3 起史上首度對基礎鋼材祭出反傾銷稅，對南韓熱浸鍍鋅鋼板課徵 29.2%–38%（國內鋼廠營利重挫 47%）；傳日本央行（BOJ）向政府釋出 12 月會議升息至 1.5% 訊號 | 防禦 |
+| 5 | 印度 | OECD 正式將印度 FY27 實質 GDP 成長預測上調 40 bps 至 7.5%，追平印度央行（RBI）上週五升息 50 bps 至 6.00% 時的成長預期，內需消費與固定投資維持強勁 | 穩健 |
+| 6 | 英國 | 商務大臣 Jonathan Reynolds 週日公開反對立法延緩 AI 發展，示警過度監管恐切斷前沿模型接軌並損及大國科技競爭力；政府同步擴大對主權量子運算平台合約投資 | 開放 |
+| 7 | 法國 | 總統選舉民調領先的右翼領袖 Marine Le Pen 12/6 赴羅馬與梅洛尼同台結盟，聯手反對歐盟倉促推進 2028–2034 預算；總統馬克宏對巴西農業的貿易言論遭魯拉猛批 | 承壓 |
+| 8 | 義大利 | 總理 Giorgia Meloni 在羅馬 Atreju 政治節接待 Le Pen 並宣布推出 **25 億歐元能源帳單補貼方案**，期待脫離歐盟過度赤字程序後爭取更大財政自主權 | 寬鬆 |
+| 9 | 加拿大 | 11 月新增就業 2.4 萬人、失業率降至 6.4%，強化央行（BoC）升息至 2.75% 預期；總理 Mark Carney 推進省際貿易互認並改推「Net-Zero 行動議程」與基建快審法案應對美關稅 | 偏鷹 |
+| 10 | 巴西 | 聯邦最高法院多數大法官 12/6 支持國會《量刑法》，可望大幅削減波索納洛 27 年政變刑期（投票至 12/15）；總統魯拉強烈抨擊南共市舔靴派與法國阻撓歐盟自貿協定 | 波動 |
 
-來源：[BBC](https://www.bbc.co.uk/news/articles/c94gnlype6g8o)、[XenosFinance](https://xenosfinance.com/market-brief/2026-12-05)、[UNCTAD](https://unctad.org/publication/global-trade-update-december-2026)、[Reuters](https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/)、[Nikkei Asia](https://asia.nikkei.com/economy/east-asia)、[The Guardian](https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours)、[France 24](https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy)、[Yonhap](https://en.yna.co.kr/view/AEN20261205000751320)、[MercoPress](https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures)
+來源：[CNBC](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html)、[Nikkei Asia](https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows)、[朝鮮日報](https://www.chosun.com/english/industry-en/2026/12/07/TEIHNNFQXNA6BH6XKR6ABTC3DE/)、[Rediff/OECD](https://www.rediff.com/business/report/oecd-raises-india-fy27-gdp-growth-forecast-to-75-per-cent/20261206.htm)、[POLITICO](https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/)、[BBC](https://www.bbc.co.uk/news/articles/c83vge4n64qyo)、[Al Jazeera](https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence)
 
 ## 今日重點
 
 ![今日重點總結](s07.png)
 
-1. **美股跨入 23 小時交易時代，流動性與夜盤波動成雙面刃**：Nasdaq 與 NYSE Arca 等五大交易所週日晚正式啟動近全天候交易，雖方便亞歐資金即時定價，但在幣圈單日爆倉 43 億美元、市場對 Fed 下週升息與 AI 估值高度敏感之際，盤後流動性稀薄反而可能放大跳空風險。
-2. **歐陸「德強法義弱」碰上寒冬儲氣破五成，能源與財政考驗加劇**：德國製造業一枝獨秀卻面臨 2011 年來最低早期儲氣水位（49.2%），搭配荷姆茲海峽 5 艘油輪爆炸起火，若冬季氣溫續降或海峽封鎖惡化，歐洲能源通膨與南歐萎縮風險將同步升溫。
-3. **全球貿易衝 41 兆但高度集中於 AI 與東亞，區域協定加速重組**：UNCTAD 數據顯示東亞與 AI 硬體正扛起全球貿易成長，而南共市重啟對韓 FTA、巴西單飛洽簽加拿大，以及印太 Quad／日澳菲防衛深化，說明貿易與安全陣營正在雙軌重塑。
+1. **美股跨入 23 小時交易時代，亞太盤中直面流動性考驗**：台北時間今日上午 10 點起 Nasdaq 與 NYSE Arca 個股正式開啟隔夜連續交易，搭配週三（12/9）聯準會利率決議與 BTC 急跌後的劇烈反彈，亞歐投資人雖能即時對沖風險，卻也更容易放大低流動性時段的價格跳空。
+2. **中國趨勢通膨轉負外溢，引爆日韓鋼鐵關稅與全球保護主義升級**：IMF 數據印證中國內需疲軟正轉化為低價產能出口壓力，連一向克制的日本都破天荒對韓鋼課徵最高 38% 反傾銷稅，搭配美歐 50% 鋼鐵防線，2027 年全球製造業貿易壁壘與供應鏈成本恐進一步墊高。
+3. **中東與巴西政局出現重大結構變數**：以色列 Eisenkot 壓線組建緊急政府欲終結納坦雅胡時代、沙國利雅德地標遭胡塞無人機襲擊，以及巴西高院表決《量刑法》撼動政壇，地緣政治與主權政策波動仍是本週市場核心定價因子。
 
 *本文僅供資訊參考，不構成任何投資建議。*
 
