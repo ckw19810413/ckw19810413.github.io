@@ -1,20 +1,21 @@
 ---
-title: "Reddit 金融快報 · 2026-12-10：FOMC 升息 1 碼預告 2027 再升兩次、輝達 10-Q 驚爆內控缺失與 PwC 傳請辭、博通 AI 晶片飆 245%"
-date: 2026-12-10T06:00:00+08:00
+title: "Reddit 金融快報 · 2026-12-11：道瓊暴跌 1,447 點 × Nscale 停建 AI 機房、CPI 3.7% 與輝達 PwC／國會風暴"
+date: 2026-12-11T06:00:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/reddit-daily-summaries/cover.png"
 url: "/reddit-daily-summaries/"
 aliases:
-  - "/reddit-daily-summaries/2026-12-10/"
-description: "FOMC 無異議升息 25bp 至 4.00%–4.25% 並放鷹預告 2027 年再升息兩次；輝達 10-Q 承認財報內控重大缺失且 PwC 傳出考慮請辭 22 年審計職務；博通（AVGO）AI 晶片營收暴增 245% 領軍半導體反彈——五大核心看板近 72 小時精華與 ApeWisdom 聲量榜。"
-tags: ["Reddit", "美股", "FOMC", "NVDA", "AVGO", "MU", "ADBE", "TSLA", "期權", "ApeWisdom", "投資快訊", "Shorts"]
+  - "/blog/2026-12-11-reddit-finance-daily/"
+  - "/reddit-daily-summaries/2026-12-11/"
+description: "Nscale 現金流吃緊停建 Anthropic 資料中心引爆 AI 賣壓，道瓊跌 1,447 點、VIX 破 26；11 月 CPI 年增 3.7% 搭配 FOMC 升息 1 碼放鷹；輝達 PwC 傳請辭與黃仁勳國會致歉——五大核心看板近 72 小時精華與 ApeWisdom 聲量榜。"
+tags: ["Reddit", "美股", "道瓊", "CPI", "FOMC", "NVDA", "GME", "Oracle", "期權", "ApeWisdom", "投資快訊", "Shorts"]
 categories: ["財經投資", "市場觀察"]
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <video controls width="100%" poster="s01.png" preload="metadata" style="display: block; border-radius: 12px 12px 0 0; background: #0f121c;">
-    <source src="https://github.com/ckw19810413/ckw19810413.github.io/releases/download/media-reddit-finance-daily/reddit-finance-2026-12-10.mp4" type="video/mp4">
+    <source src="https://github.com/ckw19810413/ckw19810413.github.io/releases/download/media-reddit-finance-daily/reddit-finance-2026-12-11.mp4" type="video/mp4">
     您的瀏覽器不支援直接播放 MP4 影片。
   </video>
   <div style="background: rgba(0,0,0,0.03); padding: 10px 16px; font-size: 0.9rem; color: var(--card-text-color-secondary, #666); text-align: center; border-top: 1px solid rgba(128,128,128,0.15);">
@@ -22,27 +23,27 @@ categories: ["財經投資", "市場觀察"]
   </div>
 </div>
 
-# 每日 6:00AM Reddit 金融財經板塊最新資訊彙整報告（2026-12-10）
+# 每日 6:00AM Reddit 金融財經板塊最新資訊彙整報告（2026-12-11）
 
-本報告完成對五大核心財經看板（**r/wallstreetbets**、**r/stocks**、**r/investing**、**r/options**、**r/StockMarket**）近 72 小時（2026-12-07 06:00 ～ 2026-12-10 06:00 TPE）最熱門話題、社群情緒、量化聲量與衍生品動向之彙整與交叉驗證。
+本報告完成對五大核心財經看板（**r/wallstreetbets**、**r/stocks**、**r/investing**、**r/options**、**r/StockMarket**）近 72 小時（2026-12-08 06:00 ～ 2026-12-11 06:00 TPE）最熱門話題、社群情緒、量化聲量與衍生品動向之彙整與交叉驗證。
 
 > **監控看板**：`r/wallstreetbets`、`r/stocks`、`r/investing`、`r/options`、`r/StockMarket`  
-> **觀測期間**：近 72 小時（2026-12-07 06:00 ～ 2026-12-10 06:00 TPE）  
-> **數據來源**：Arctic Shift Reddit 歸檔 API（實測採樣 `r/wallstreetbets` 475 篇／`r/stocks` 125 篇／`r/investing` 77 篇／`r/options` 25 篇／`r/StockMarket` 52 篇，合計 **754 篇**）、ApeWisdom 全網即時熱度 API（2026-12-10 06:01 TPE 快照）
+> **觀測期間**：近 72 小時（2026-12-08 06:00 ～ 2026-12-11 06:00 TPE）  
+> **數據來源**：Arctic Shift Reddit 歸檔 API（實測採樣 `r/wallstreetbets` 477 篇／`r/stocks` 130 篇／`r/investing` 83 篇／`r/options` 33 篇／`r/StockMarket` 50 篇，合計 **773 篇**）、ApeWisdom 全網即時熱度 API（2026-12-11 06:01 TPE 快照）
 
 ---
 
 ## 🎯 跨板塊三大核心主題
 
-1. **聯準會（FOMC）如期升息 1 碼（4.00%–4.25%）並放鷹：點陣圖預告 2027 年再升息兩次**
-   - 聯準會主席 Kevin Warsh 主持會議，FOMC 無異議通過升息 **25 個基點**至 **4.00%–4.25%**（今年第二次升息），並將 2027 年升息路徑上調至**至少再升息兩次**（高於 9 月預估的一次），完全無視川普總統在 Truth Social 發文及白宮幕僚 Natalie Harp 致信理事會施壓降息（`r/wallstreetbets` 5,686⬆ / 1,151💬、`r/stocks` 481⬆ / 194💬、`r/investing` 181⬆、`r/StockMarket` 721⬆ / 246⬆）。
-   - 市場焦點轉向「就業轉弱 vs. 通膨頑固」的滯脹式拉鋸：11 月非農新增意外錄得 **-6,000 人**、17.8 萬人退出勞動力市場使失業率表面降至 4%，但結構風險加劇（`r/investing` 314⬆）。
-2. **輝達（`$NVDA`）財報與內控風暴全面升級：PwC 傳考慮請辭、10-Q 承認重大內控缺失與 2020 對中秘約**
-   - 過去 48 小時連環爆出多項治理與合規震撼彈：**PwC（普華永道）傳出考慮辭去長達 22 年的輝達審計師職務**（`r/wallstreetbets` **13,718⬆ / 1,131💬**）；今晨輝達遞交 **Form 10-Q** 更公開承認因高層未依規申報與中國 Megaspeed 前高管及 SMCI 前銷售主管之關係，存在**財務報告內部控制重大缺失（Material Weaknesses）**，且 2026 會計年度 10-K 及前兩季 10-Q 之內控／揭露控制有效性結論「**不再可信賴**」（`1yh24su`、`1yh1sto`）。
-   - 此外，CBS 揭露 2020 年未揭露之對中秘密協議（`r/stocks` **2,843⬆**、`r/wallstreetbets` 7,677⬆、`r/StockMarket` 932⬆）、DOJ 起訴三名涉 Megaspeed 走私案高管（3,509⬆ / 3,553⬆）、股東提告董事會復職黃仁勳（505⬆）、以及輝達承認 SEC 文件對黃仁勳 260 億美元避稅策略描述有誤（330⬆），推升 **NVDA** 在 ApeWisdom 單日提及數再飆 **+34% 至 1,163 次（7,403 讚）** 穩居全網第一。
-3. **博通（`$AVGO`）AI 晶片營收暴增 245% 領軍半導體反彈 × Tesla／SpaceX 合併破局餘波**
-   - 博通（`$AVGO`）盤後公布財報優於預期並上修財測，**AI 晶片銷售年增 245%**（`1yh1v8d`），帶動 ApeWisdom 聲量狂飆 **+381%（36→173 次）** 衝上第四；**Micron（`$MU`）** 亦暴衝 **+172%（81→220 次）** 居第三，**Adobe（`$ADBE`）** 財報前聲量暴增 **+4,100%（1→42 次）**。
-   - 同時，**Tesla（`$TSLA`）× SpaceX（`$SPCX`）終止合併談判**持續發酵（`r/wallstreetbets` 8,036⬆、`r/investing` 356⬆），Nasdaq 與 NYSE Arca 正式啟用 **23/5（每日 23 小時、每週 5 天）交易制度**亦引發微結構與風險討論。
+1. **道瓊暴跌 1,447 點 × 11 月 CPI 年增仍達 3.7% × FOMC 升息 1 碼放鷹：AI 基建現金流警鐘全面敲響**
+   - 美東週四（台北今晨）美股遭遇 11 月 5 日以來最大單日重挫：**道瓊工業指數暴跌 1,447 點（-2.9%）、標普 500 跌 2.7%、那斯達克跌 2.8%，VIX 恐慌指數衝破 26**（`r/stocks` `1yhqvds`、`r/StockMarket` `1yhqmy4`）。引爆點是 **Nscale 因現金流吃緊（輝達信用擔保延遲與 IPO 推遲至 2027 Q1），宣布暫停為 Anthropic 興建西維吉尼亞州大型資料中心**，拖累 Caterpillar 重挫逾 6%、Nebius 跌 7%、CoreWeave 跌 3%、AMD 跌 6%、Intel 跌 7%、NVDA 跌 5%。
+   - 總經面同樣雪上加霜：11 月 CPI 雖因油價回落月減 0.1%，但**年增率仍高達 3.7%（核心 CPI 年增 2.9%、月增 0.2%）**（`r/wallstreetbets` 2,229⬆、`r/stocks` 186⬆）；前一日 FOMC 主席 Kevin Warsh 無視川普公開施壓與白宮幕僚電郵催降息，無異議**升息 25bp 至 4.00%–4.25%** 並上調點陣圖至 **2027 年至少再升息兩次**（`r/wallstreetbets` 5,686⬆、`r/stocks` 966⬆、`r/investing` 472⬆）。
+2. **輝達（`$NVDA`）治理與審計危機總爆發：PwC 傳請辭、黃仁勳國會致歉、股價回測兩年半前水位**
+   - 過去 72 小時輝達連環爆出多顆震撼彈：**合作 22 年的審計師 PwC（普華永道）傳出考慮請辭**（`r/wallstreetbets` **13,935⬆ / 1,143💬**）、Jim Cramer 在 CNBC 直播針對黃仁勳國會聽證失控摔東西（**11,826⬆ / 1,355💬**）、DOJ 起訴涉 Megaspeed 晶片走私案高管（**4,342⬆ / 3,684⬆**）。
+   - 遲交的 Form 10-Q 揭露黃仁勳 11/11 因違反行為準則與利益衝突政策請辭並沒收約 **1.89 億美元**未歸屬股權，復職後年薪降至 **$1 美元**（`r/stocks` 679⬆）；今晨黃仁勳赴國會閉門簡報致歉並承諾全面整頓晶片銷售控管（`r/wallstreetbets` 2,328⬆），加上承認對 260 億美元避稅申報有誤（`r/StockMarket` 972⬆）與股東提告董事會（533⬆），令 `$NVDA` 股價回落至 **2 年半前水準**，在 ApeWisdom 以 **1,078 次（+3.3%、4,845 讚）** 續居全網第一。
+3. **指數防禦聲量暴衝 × 期權流動性與槓桿陷阱警鐘**
+   - 大盤急殺與鷹派升息下，避險與大盤指數討論飆升：ApeWisdom 顯示 **`SPY` 提及數暴增 +107.1%（524 次）、`QQQ` 飆升 +73.7%（198 次）、`VOO` 大增 +89.7%（74 次）、超短美債 ETF `SGOV` 暴增 +300%（24 次）**。
+   - 同時期權與衍生品社群聚焦極端流動性風險：包含深度價外遠期 Call 價差（`$ASTS` 2028 年 185/190）因流動性枯竭造成標價失真觸發 Margin Call 驚魂（`r/options` 125⬆ / 104💬），以及 GameStop（`$GME`）認賠清倉全部比特幣部位大虧近 20%（`r/wallstreetbets` 5,921⬆）。
 
 ---
 
@@ -50,133 +51,135 @@ categories: ["財經投資", "市場觀察"]
 
 ### 1. r/wallstreetbets（規模：1,800 萬+ · 類型：情緒／動能 · 雜訊：🔴 極高）
 
-1. **「這不是套牢，是建立世代財富」迷因自嘲 × 2026 Reddit 推薦股全年慘敗體檢**
+1. **輝達（`$NVDA`）PwC 傳請辭、Jim Cramer 直播崩潰與黃仁勳國會致歉全網洗版**
    - **熱門貼文**：
-     - [〈I'm Not bagholding, I'm Building Generational Wealth.〉](https://www.reddit.com/r/wallstreetbets/comments/1yf9s1m/im_not_bagholding_im_building_generational_wealth/)（**14,262⬆ / 440💬**）
-     - [〈Reddit's 2026 Recommendations are Real Bad〉](https://www.reddit.com/r/wallstreetbets/comments/1yfxim3/reddits_2026_recommendations_are_real_bad/)（**672⬆ / 256💬**）
-   - **討論要點**：市場在回撤中充斥自嘲「套牢變長抱」的迷因圖；有網友統計年初 Reddit 討論度最高的前 30 檔 2026 推薦股 YTD 報酬，發現前 30 檔中僅 4 檔正報酬（由 **MU +129.77%**、**AMD +95.84%**、AMZN +10.34%、NBIS +7.73% 撐盤），前 30 名整體平均大虧 **-26.1%**（前 20 名 -17.68%），明顯跑輸同期標普 500（+5.17%）與 QQQ（+3.8%），凸顯高 Beta 迷因股回吐風險。
-2. **輝達審計危機（PwC 傳考慮請辭）、Jim Cramer 節目失控與 10-Q 內控重大缺失震撼彈**
+     - [〈Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.〉](https://www.reddit.com/r/wallstreetbets/comments/1yg65f6/nvidias_auditor_of_22_years/)（**13,935⬆ / 1,143💬**）
+     - [〈Jim Cramer freaks out about Nvidia live on air〉](https://www.reddit.com/r/wallstreetbets/comments/1ygcstj/jim_cramer_freaks_out_about_nvidia_live_on_air/)（**11,826⬆ / 1,355💬**）
+     - [〈Chinese CEO charged in conspiracy to divert Nvidia tech to China〉](https://www.reddit.com/r/wallstreetbets/comments/1yg1pvj/chinese_ceo_charged_in_conspiracy_to_divert/)（**4,342⬆ / 479💬**）· [〈DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed〉](https://www.reddit.com/r/wallstreetbets/comments/1yg7ibr/doj_charges_three_tech_executives_in_nvidia_chip/)（**3,684⬆ / 355💬**）
+     - [〈Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales〉](https://www.reddit.com/r/wallstreetbets/comments/1yhqtv7/jensen_huang_apologizes_to_congress_for_affair/)（**2,328⬆ / 243💬**）
+   - **討論要點**：PwC 傳出考慮終止 22 年審計合作關係引發市場對財報可信度的高度恐慌，而 Jim Cramer 在直播中針對黃仁勳聽證表現情緒失控砸東西的 3 分 22 秒片段更成迷因狂潮；即便部分賭徒喊出「清倉 VOO 梭哈 NVDA」（`1ygloib`，4,663⬆），空方仍緊咬 DOJ 走私起訴與晶片銷售全面整頓對未來海外營收的長期衝擊。
+2. **GameStop（`$GME`）近兩成虧損清倉全數比特幣 × Lululemon（`$LULU`）退出鞋類與銷售衰退**
    - **熱門貼文**：
-     - [〈Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.〉](https://www.reddit.com/r/wallstreetbets/comments/1yg65f6/nvidias_auditor_of_22_years/)（**13,718⬆ / 1,131💬**）
-     - [〈Jim Cramer freaks out about Nvidia live on air〉](https://www.reddit.com/r/wallstreetbets/comments/1ygcstj/jim_cramer_freaks_out_about_nvidia_live_on_air/)（**8,605⬆ / 1,108💬**）
-     - [〈Inside Nvidia's "secret agreement" with Beijing〉](https://www.reddit.com/r/wallstreetbets/comments/1yfb64w/inside_nvidias_secret_agreement_with_beijing/)（**7,677⬆ / 616💬**）· [〈DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed〉](https://www.reddit.com/r/wallstreetbets/comments/1yg7ibr/doj_charges_three_tech_executives_in_nvidia_chip/)（**3,509⬆ / 350💬**）
-     - [〈NVIDIA (NVDA) makes a statement alongside 10-Q filing〉](https://www.reddit.com/r/wallstreetbets/comments/1yh24su/nvidia_nvda_makes_a_statement_alongside_10q_filing/)（今晨最新 10-Q 公告）
-   - **討論要點**：PwC 傳出考慮請辭且歷史簽證合夥人頻繁輪換（`1ygw00y`）引發「安隆／SMCI 式審計恐慌」；今晨隨 10-Q 正式揭露董事會自 11/8 起對黃仁勳及前高管展開獨立調查，並宣告 FY26 10-K 內控報告不再可信賴。Cramer 在 CNBC 直播針對黃仁勳國會聽證情緒失控亦成全網迷因焦點。
-3. **Tesla × SpaceX 合併破局清算 & FOMC 正式升息 1 碼引爆每日討論串**
+     - [〈GameStop exits its entire bitcoin position at nearly 20% below purchase price〉](https://www.reddit.com/r/wallstreetbets/comments/1ygxk89/gamestop_exits_its_entire_bitcoin_position_at/)（**5,921⬆ / 501💬**）
+     - [〈Lululemon says it will exit footwear category, reports declining sales〉](https://www.reddit.com/r/wallstreetbets/comments/1yg96wt/lululemon_says_it_will_exit_footwear_category/)（**2,854⬆ / 343💬**）
+   - **討論要點**：GME 宣布以低於買入均價近 20% 的價格全數出清比特幣庫存，社群嘲諷其「高買低賣完美示範 WSB 散戶操作」，帶動 `GME` 在 ApeWisdom 提及數回升 **+48.5%**；消費股方面，`$LULU` 公布財報銷售下滑並退出鞋類業務，強化高利率與通膨下可選消費品承壓的空方敘事。
+3. **FOMC 升息＋11 月 CPI 3.7% 壓境 ×「AI 四週年 vs. 1999 達康泡沫」大辯論**
    - **熱門貼文**：
-     - [〈Tesla (TSLA) and SpaceX (SPCX) terminate business combination talks〉](https://www.reddit.com/r/wallstreetbets/comments/1yf19fz/tesla_tsla_and_spacex_spcx_terminate_business/)（**8,036⬆ / 967💬**）
-     - [〈Fed Approves Rate Hike〉](https://www.reddit.com/r/wallstreetbets/comments/1ygy18c/fed_approves_rate_hike/)（**5,686⬆ / 1,151💬**）
-     - 12/7–12/9 `Daily Discussion` 與 `What Are Your Moves Tomorrow` 單日留言均破 **8,700–13,500 則**，盤後焦點快速轉向 **Broadcom（`$AVGO`）AI 晶片營收飆 245%**（`1yh1v8d`）。
+     - [〈Fed Approves Rate Hike〉](https://www.reddit.com/r/wallstreetbets/comments/1ygy18c/fed_approves_rate_hike/)（**5,686⬆ / 1,151💬**）· [〈Inflation Was 3.7% in November, Helped by Falling Gas Prices〉](https://www.reddit.com/r/wallstreetbets/comments/1yhkehc/inflation_was_37_in_november_helped_by_falling/)（**2,229⬆ / 445💬**）
+     - [〈48 months of AI gains vs 48 months of the dotcom bubble〉](https://www.reddit.com/r/wallstreetbets/comments/1yg62m7/48_months_of_ai_gains_vs_48_months_of_the_dotcom/)（**2,038⬆ / 414💬**）
+   - **討論要點**：每日討論串（`1yfuoi3` 10,515💬、`1yhg2xk` 9,064💬）焦點從聯準會升息 1 碼轉向 3.7% 年增 CPI；另有高讚貼文逐月對比 ChatGPT 問世 48 個月（那指 +113%、近半年自高點回檔 9%）與 1995–1999 達康泡沫同期（+169%、最後半年狂飆），指出當前走勢與 1999 年末瘋狂趕頂並不相同。
 
 ---
 
 ### 2. r/stocks（規模：約 900 萬 · 類型：綜合討論／個股研討 · 🟡 中雜訊）
 
-1. **輝達 2020 對中「秘密協議」外流 × 晶片走私防堵可行性辯論**
+1. **道瓊暴跌 1,447 點 × Nscale 停建 Anthropic 資料中心 × 輝達 10-Q 黃仁勳年薪降為 $1 美元**
    - **熱門貼文**：
-     - [〈Nvidia made a "secret agreement" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls〉](https://www.reddit.com/r/stocks/comments/1yf9mn7/nvidia_made_a_secret_agreement_in_2020_with_the/)（**2,843⬆ / 290💬**）
-     - [〈Why is congress acting like the recent chips smuggling can be stopped...〉](https://www.reddit.com/r/stocks/comments/1yfvpdn/why_is_congress_acting_like_the_recent_chips/)（**101⬆ / 159💬**）
-   - **討論要點**：揭露輝達 2020 年與北京達成未向投資人公開的協議，包含承諾不將併購以色列企業（Mellanox）的關鍵技術移回美國本土，且三年多後才逐步揭露。留言區亦討論「NVDA 是否快成為世代級抄底買點」（`1yfwcu9`，244💬），多空對監管罰款上限 vs. 商譽受損意見分歧。
-2. **Tesla 與 SpaceX 撤回史上最大合併案 × FOMC 升息 1 碼且預告 2027 年再升兩次**
+     - [〈Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low〉](https://www.reddit.com/r/stocks/comments/1yhqvds/dow_tumbles_1400_points_as_ai_selloff_picks_up/)（**277⬆ / 91💬**）
+     - [〈NVIDIA files 10-Q, Jensen reduced his annual salary to $1〉](https://www.reddit.com/r/stocks/comments/1yh1yjs/nvidia_files_10q_jensen_reduced_his_annual_salary/)（**679⬆ / 236💬**）
+     - [〈Broadcom beats on earnings and revenue, issues strong guidance〉](https://www.reddit.com/r/stocks/comments/1yh1cl9/broadcom_beats_on_earnings_and_revenue_issues/)（**114⬆ / 18💬**）
+   - **討論要點**：儘管博通（`$AVGO`）Q4 營收達 **$354.4 億美元**（優於預期 $348.8 億）且給出強勁財測，但 Nscale 因現金流吃緊暫停西維吉尼亞州 Anthropic 資料中心工程，徹底點燃市場對「AI 算力基建融資斷鏈」的恐慌，道瓊單日重挫 1,447 點、VIX 破 26。輝達 10-Q 則證實黃仁勳於 11/11 請辭時沒收約 1.89 億美元未歸屬股權，復職後本薪象徵性調降至 $1 美元。
+2. **FBI 局長 Kash Patel 精準買進 3 倍半導體 ETF 爭議 × 盤中「1 秒閃崩」演算法洗盤怒潮**
    - **熱門貼文**：
-     - [〈Tesla and SpaceX call off merger〉](https://www.reddit.com/r/stocks/comments/1yf2bgm/tesla_and_spacex_call_off_merger/)（**552⬆ / 161💬**）
-     - [〈Fed approves rate hike, signals two more coming in 2027 despite Trump’s protests〉](https://www.reddit.com/r/stocks/comments/1ygy0nd/fed_approves_rate_hike_signals_two_more_coming_in/)（**481⬆ / 194💬**）
-     - [〈Fed tomorrow. Hike is priced in, tone isn't. What's on your watchlist?〉](https://www.reddit.com/r/stocks/comments/1ygiuj4/fed_tomorrow_hike_is_priced_in_tone_isnt_whats_on/)（**179⬆ / 111💬**）
-   - **討論要點**：FOMC 無異議升息 25bp 並釋出偏鷹 2027 點陣圖；選股清單中，投資人將目光從高估值 AI 硬體轉向估值修正後的大型非硬體標的，如 **GOOGL（約 15 倍本益比、營收 +25%）**、**MSFT**、**Visa（`$V`，49% 利潤率）**、**ADBE（約 12 倍本益比）** 與 **LLY**。
-3. **Reddit（`$RDDT`）AI 數據護城河存亡之戰 × 微軟呼籲立法管制 AI Agent × 美國資料中心擴張潮**
+     - [〈Kash Patel bought risky chip stock fund the day Trump paused tariffs〉](https://www.reddit.com/r/stocks/comments/1yhaudh/kash_patel_bought_risky_chip_stock_fund_the_day/)（**1,337⬆ / 56💬**）
+     - [〈Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.〉](https://www.reddit.com/r/stocks/comments/1yheogq/yesterdays_manipulation_was_absolutely_disgusting/)（**1,113⬆ / 386💬**）
+     - [〈House advances bill to curb congressional stock trading, with few legislative days left〉](https://www.reddit.com/r/stocks/comments/1yh5j83/house_advances_bill_to_curb_congressional_stock/)（**122⬆ / 33💬**）
+   - **討論要點**：財務揭露顯示 Patel 去年 4/9 川普宣布暫緩關稅同日買入 $10 萬–$25 萬美元的 `SOXL`（當日暴漲逾 50%），引爆內線與高官交易監管討論；同時 10-Q 公布後盤後期指瞬間急殺（NQ -2.2%、NVDA 閃崩至 $123 後兩分鐘拉回 $135）的流動性掃單，令不少交易員痛斥演算法操縱並考慮轉往 4.7% 高利存款避險。
+3. **「甲骨文（Oracle）才是 AI 交易真正脆弱點」深度拆解 × FOMC 鷹派升息與 CPI 3.7%**
    - **熱門貼文**：
-     - [〈Investing in Reddit is a guaranteed way to lose money.〉](https://www.reddit.com/r/stocks/comments/1yfmmcz/investing_in_reddit_is_a_guaranteed_way_to_lose/)（**447⬆ / 196💬**）
-     - [〈Microsoft CEO Satya Nadella calls for AI laws, warning that agents are slipping out of human control〉](https://www.reddit.com/r/stocks/comments/1ygt9j7/microsoft_ceo_satya_nadella_calls_for_ai_laws/)（**258⬆ / 132💬**）
-     - [〈US data center capacity set to nearly double by 2028 despite bans and moratoriums〉](https://www.reddit.com/r/stocks/comments/1ygrng6/us_data_center_capacity_set_to_nearly_double_by/)（**214⬆ / 57💬**）
-   - **討論要點**：空方指出 RDDT 過去 12 個月已腰斬逾 60%，主因大模型轉向在線自我回饋學習而降低對靜態論壇語料依賴，但多方反駁高黏著度社群與廣告變現難以取代；微軟示警 AI Agent 出現人類無法理解的「Neuralese」內部語言並接近遞迴自我改進（RSI）促請立法監管；基本面數據則顯示儘管全美超過 300 項地方禁令，僅卡住 2.3 GW 產能，明年仍有 **38 GW** 上線、2028 年總容量將突破 **100 GW**（倍增以上）。
+     - [〈Is Oracle, not Nvidia, the real weak point in the AI trade?〉](https://www.reddit.com/r/stocks/comments/1ygasgv/is_oracle_not_nvidia_the_real_weak_point_in_the/)（**241⬆ / 104💬**）
+     - [〈Fed approves rate hike, signals two more coming in 2027 despite Trump’s protests〉](https://www.reddit.com/r/stocks/comments/1ygy0nd/fed_approves_rate_hike_signals_two_more_coming_in/)（**966⬆ / 280💬**）· [〈U.S. consumer prices dip in November, but annual rate still 3.7%〉](https://www.reddit.com/r/stocks/comments/1yhix8o/us_consumer_prices_dip_in_november_but_annual/)（**186⬆ / 70💬**）
+   - **討論要點**：分析指出輝達擁有龐大現金緩衝，最多只是股價與罰款重創；反觀 **Oracle 背負約 1,250 億美元債務與 2,600 億美元長達 15 年以上的資料中心租約，且近半積壓訂單高度依賴 OpenAI**，一旦 OpenAI 營收低於目標（傳低約 20%）導致履約風險，將連鎖衝擊房東、債權人與信用市場。
 
 ---
 
 ### 3. r/investing（規模：約 300 萬 · 類型：中長期／資產配置 · 🟢 低雜訊）
 
-1. **Tesla／SpaceX 破局背後的公司治理不對等（80% vs. 20% 投票權）**
-   - **熱門貼文**：[〈Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was〉](https://www.reddit.com/r/investing/comments/1yfgddq/tesla_and_spacex_called_off_the_merger_over/)（**356⬆ / 135💬**）
-   - **討論要點**：TSLA 收跌 10.36% 至 $368.12、SPCX 僅跌 2.89% 至 $128.20，反映市場看穿馬斯克在 SpaceX 握有約 **80% 投票權**而僅握 Tesla 約 **20% 股權**的權力結構；即便傳聞討論 10%–30% 溢價仍無法談攏，失去合併溢價支撐的 TSLA（約 1.45 兆美元市值）必須重新由 Robotaxi 與 Optimus 實績檢驗。
-2. **4% 失業率的「勞動力退出」假象 × FOMC 升息 1 碼後的總經與現金配置**
+1. **FOMC 無異議升息 1 碼（4.00%–4.25%）× 4% 失業率背後的「17.8 萬人退出勞動力」警訊**
    - **熱門貼文**：
-     - [〈That 4% unemployment rate looks shaky once you check the labor force〉](https://www.reddit.com/r/investing/comments/1yfy07h/that_4_unemployment_rate_looks_shaky_once_you/)（**314⬆ / 117💬**）
-     - [〈Fed approves rate hike by a quarter percentage point, signals two more coming in 2027〉](https://www.reddit.com/r/investing/comments/1ygy4dh/fed_approves_rate_hike_by_a_quarter_percentage/)（**181⬆ / 53💬**）
-   - **討論要點**：指出 4% 失業率降溫掩蓋了 **17.8 萬人退出勞動力市場**、11 月非農減少 **6,000 人**及 9–10 月合計下修 **7.8 萬人**的疲態，加上 FOMC 將基準利率升至 **4.00%–4.25%** 且預告 2027 年續升，投資人開始比較高利儲蓄／國庫券 ETF（`SGOV`、`HYSA`）與美股大盤配置比例。
-3. **23/5 美股夜盤首週上路實務檢驗 × 輝達（`$NVDA`）$130 逢低布局激辯（558 則留言）**
+     - [〈Fed approves rate hike by a quarter percentage point, signals two more coming in 2027 despite Trump’s protests〉](https://www.reddit.com/r/investing/comments/1ygy4dh/fed_approves_rate_hike_by_a_quarter_percentage/)（**472⬆ / 116💬**）
+     - [〈That 4% unemployment rate looks shaky once you check the labor force〉](https://www.reddit.com/r/investing/comments/1yfy07h/that_4_unemployment_rate_looks_shaky_once_you/)（**351⬆ / 120💬**）
+   - **討論要點**：表面失業率降至 4%，實則源於 **17.8 萬人退出勞動力市場**，且 11 月非農減少 6,000 人、9–10 月合計下修 7.8 萬人；聯準會在就業走軟之際仍因 3.7% 通膨而升息並預告 2027 年續升兩次，使長線投資人加速比較 `SGOV`、HYSA 現金緩衝與大盤股債配置。
+2. **Tesla × SpaceX 合併破局的治理不對等剖析 × 銀行業 $4,860 億債券帳面虧損與 Nscale 資金斷鏈**
    - **熱門貼文**：
-     - [〈For the first time, Sunday night is opening night for Nasdaq and NYSE Arca’s new 23-hour trading week〉](https://www.reddit.com/r/investing/comments/1yeo1zm/for_the_first_time_sunday_night_is_opening_night/)（**294⬆ / 69💬**）
-     - [〈Is anyone buying NVIDIA or is the general consensus still to hold?〉](https://www.reddit.com/r/investing/comments/1yfb3jv/is_anyone_buying_nvidia_or_is_the_general/)（**220⬆ / 558💬**）
-   - **討論要點**：Nasdaq 與 NYSE Arca 啟用每週 5 天、每日 23 小時交易（週日晚間美東 9:00 開盤），但實務派提醒目前夜盤成交量佔比僅約 **0.8%**，流動性稀薄不適合一般長線投資人急於在夜盤追價；針對 `$NVDA` 在 $130 附近是否撿便宜，理性派分歧明顯——看多者押注 CUDA 生態系護城河，謹慎派則要求等待 10-Q 內控調查明朗後再進場（結果今晨 10-Q 隨即揭露重大內控缺失）。
+     - [〈Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was〉](https://www.reddit.com/r/investing/comments/1yfgddq/tesla_and_spacex_called_off_the_merger_over/)（**356⬆ / 135💬**）
+     - [〈Bank profits rose 7% while paper bond losses hit $486B〉](https://www.reddit.com/r/investing/comments/1yhjhhu/bank_profits_rose_7_while_paper_bond_losses_hit/)（**35⬆ / 8💬**）· [〈Nscale Pauses Work on Anthropic Data Center After Cash Crunch〉](https://www.reddit.com/r/investing/comments/1yhq2i7/nscale_pauses_work_on_anthropic_data_center_after/)（**12⬆**）
+   - **討論要點**：TSLA 單日大跌 10.36% 至 $368.12 而 SPCX 僅跌 2.89%，凸顯馬斯克握有 SpaceX 約 80% 投票權、卻僅握 Tesla 約 20% 的結構性落差；金融板塊方面，美債殖利率上行推升銀行業持有債券未實現虧損達 **$4,860 億美元**，對沖基金放空金融股速度創 2018 年以來最快。
+3. **「比特幣是否為史上最大集體幻覺」價值論戰（570 則留言）× 稅損收割（Tax-Loss Harvesting）與 23/5 夜盤檢視**
+   - **熱門貼文**：
+     - [〈How is Bitcoin not the biggest collective delusion ever?〉](https://www.reddit.com/r/investing/comments/1yghpzg/how_is_bitcoin_not_the_biggest_collective/)（**165⬆ / 570💬**）
+     - [〈Is selling VOO and buying SPYM a wash sale?〉](https://www.reddit.com/r/investing/comments/1ygfqvk/is_selling_voo_and_buying_spym_a_wash_sale/)（**44⬆ / 37💬**）· [〈AutoZone's Q1 EPS jumped 20.8%... yet 98% of that margin gain was a non-cash LIFO swing〉](https://www.reddit.com/r/investing/comments/1yfxipw/autozones_q1_eps_jumped_208_and_gross_margin_rose/)（**12⬆ / 6💬**）
+   - **討論要點**：年末回撤加上 GME 清倉比特幣，引爆 570 則留言激烈辯論法幣信用與加密貨幣價值基礎；實務派則趁 12 月進行 ETF 稅損收割（討論賣 `VOO` 轉 `SPYM` 是否觸犯 Wash Sale 規則）並拆解財報品質（如 AutoZone 毛利率擴張 170bp 中有 98% 來自非現金 LIFO 會計擺動，FCF 僅增 2.4%）。
 
 ---
 
 ### 4. r/options（規模：約 100 萬+ · 類型：衍生品／交易策略 · 🟡 中雜訊）
 
-1. **新手買入輝達（`$NVDA`）LEAPS 一個月暴賺 $1.5 萬美元引發的風險警示**
-   - **熱門貼文**：[〈My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.〉](https://www.reddit.com/r/options/comments/1yg716j/my_friend_made_15k_in_one_month_buying_nvda_leaps/)（**149⬆ / 73💬**）
-   - **討論要點**：深度價內 LEAPS 雖常被視為溫和槓桿工具，但新手誤將單月踩對時機的 $15,000 獲利當成穩定月收；老手普遍提醒若標的發生 **20%–30% 回撤**，LEAPS 槓桿仍會吞噬絕大部分淨值，短期暴賺往往是過度自信與後續爆倉的起點。
-2. **AI「數億次回測」期權流（Options Flow）掃描模式 vs. 樣本外過擬合檢驗**
-   - **熱門貼文**：[〈I ran millions of backtests to see if there are any patterns worth following in options flow〉](https://www.reddit.com/r/options/comments/1yfnfji/i_ran_millions_of_backtests_to_see_if_there_are/)（**46⬆ / 30💬**）
-   - **討論要點**：原 PO 運用 AI 模型對 6 年期權流歷史資料掃描約 7 億種組合並歸納 8 種高勝率 Call 型態（如開盤波動突破、盤前籌碼累積等），但社群量化老手強調多組回測極易產生數據探勘偏誤（overfitting），實盤須嚴格控管手續費滑價與牛熊市區間穩定性。
-3. **FOMC 利率期權定價驗證（3M 美債利差 45bp / SOFR 98% 升息）× QQQ 賣方接刀風險**
+1. **深度價外 LEAPS 價差流動性枯竭觸發「假虧 $3.4 萬 Margin Call」驚魂**
+   - **熱門貼文**：[〈I'm sick to my stomach: Seeking advice on deep OTM call debit spread that is prompting a margin call〉](https://www.reddit.com/r/options/comments/1yh06cs/im_sick_to_my_stomach_seeking_advice_on_deep_otm/)（**125⬆ / 104💬**）
+   - **討論要點**：投資人以 $3 萬美元帳戶投入 $8,000 買入 200 口 `$ASTS` 2028 年 1 月 185/190 Call Debit Spread，因遠期深度價外合約買賣價差極寬，盤中出現「買進腳標價 $0.01、賣出腳標價 $1.91」的報價錯亂，瞬間顯示 -$3.4 萬帳面虧損並收到 Robinhood Margin Call 警告。老手提醒這屬於遠期低流動性價差的 Mark Price 失真，切勿於盤中以市價砍倉，應聯絡券商風控並耐心以限價單拆解。
+2. **新手買輝達（`$NVDA`）LEAPS 單月暴賺 $1.5 萬美元的過度自信風險**
+   - **熱門貼文**：[〈My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.〉](https://www.reddit.com/r/options/comments/1yg716j/my_friend_made_15k_in_one_month_buying_nvda_leaps/)（**163⬆ / 74💬**）
+   - **討論要點**：在 `$NVDA` 隨後回撤並逼近 2026 新低的背景下，老手一致警告新手將單月行情錯當「穩定年化提款機」極其危險——標的只要回撤 **20%–30%**，即使深度價內 LEAPS 也會因槓桿與 Vega 變化大幅蒸發淨值。
+3. **「縮窄 0DTE 價差寬度並不更安全」944 天回測實證 × 7 億次期權流掃描與 QQQ 賣 Put 風險**
    - **熱門貼文**：
-     - [〈Fed Rate Odds: Probability of the Next Rate Hike or Cut〉](https://www.reddit.com/r/options/comments/1yf475c/fed_rate_odds_probability_of_the_next_rate_hike/)（**29⬆ / 5💬**）
-     - [〈The real risk on a cash-secured put isn’t assignment〉](https://www.reddit.com/r/options/comments/1ygnoh3/the_real_risk_on_a_cashsecured_put_isnt_assignment/)（10💬）· [〈How does the 23 hour market affect options expiations/excercising?〉](https://www.reddit.com/r/options/comments/1yf63fd/how_does_the_23_hour_market_affect_options/)（**9⬆ / 7💬**）
-   - **討論要點**：會前 3 個月國庫券殖利率（4.34%）高於聯邦基金有效利率（3.89%）達 **45bp**，搭配亞特蘭大聯儲 SOFR 期權定價 **98%** 升息機率，最終精準應驗今晨升息 25bp 結果；另賣方交易員以 `QQQ` 急跌穿破履約價為戒，提醒賣出 Cash-Secured Put 的真正風險不是「被指派接股」，而是短時間急跌造成的**跳空浮虧與流動性鎖死**，重大央行事件前宜改採定義風險價差（Credit Spread）。
+     - [〈Narrower 0DTE spreads aren't safer: the same system backtested at 100, 50 and 25-point widths〉](https://www.reddit.com/r/options/comments/1yhfba6/narrower_0dte_spreads_arent_safer_the_same_system/)（**6⬆ / 15💬**）
+     - [〈I ran millions of backtests to see if there are any patterns worth following in options flow〉](https://www.reddit.com/r/options/comments/1yfnfji/i_ran_millions_of_backtests_to_see_if_there_are/)（**46⬆ / 30💬**）· [〈The real risk on a cash-secured put isn’t assignment〉](https://www.reddit.com/r/options/comments/1ygnoh3/the_real_risk_on_a_cashsecured_put_isnt_assignment/)（**10⬆ / 11💬**）
+   - **討論要點**：作者以 2022–2026 年共 **944 個交易日、16,637 筆 SPXW 0DTE 1 分鐘報價（含完整買賣滑價與每腿 $1.20 手續費）** 回測 100/50/25 點寬度 Credit Spread，結果顯示「把價差收窄」並不能降低實際系統風險，反而受手續費與滑價侵蝕更深；另期權賣方以 `QQQ` 急跌穿破履約價為戒，強調 CSP 真正的風險是跳空浮虧擴大。
 
 ---
 
 ### 5. r/StockMarket（規模：約 300 萬+ · 類型：新聞圖表／技術分析 · 🟡 中雜訊）
 
-1. **川普投資組合「輝達概念曝險 25%」× 股東告董事會 × 輝達承認 260 億避稅申報有誤**
+1. **「NVDA 股價回到 2 年半前水準」× 川普曝險 $1.04 億、260 億避稅申報出包與董事會訴訟**
    - **熱門貼文**：
-     - [〈Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang〉](https://www.reddit.com/r/StockMarket/comments/1yfxmdl/trump_faced_up_to_104_million_in_nvidialinked/)（**1,110⬆ / 57💬**）
-     - [〈Inside Nvidia's "secret agreement" with Beijing〉](https://www.reddit.com/r/StockMarket/comments/1yfezsw/inside_nvidias_secret_agreement_with_beijing/)（**932⬆ / 69💬**）
-     - [〈Nvidia board sued over CEO Jensen Huang reinstatement amid China intelligence allegations〉](https://www.reddit.com/r/StockMarket/comments/1yg4dsr/nvidia_board_sued_over_ceo_jensen_huang/)（**505⬆ / 15💬**）
-     - [〈Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect〉](https://www.reddit.com/r/StockMarket/comments/1ygwli7/nvidia_admits_its_sec_filings_describing_jensen/)（**330⬆ / 37💬**）
-   - **討論要點**：CNBC 估算川普個人持股中有高達四分之一與輝達及其 24 家關聯企業連動（單日潛在回血 $3,850 萬、波動曝險達 **$1.04 億美元**）；同時股東針對黃仁勳與 Megaspeed 前高管關係提告董事會違反受託義務，且 Fortune 披露輝達承認涉及黃仁勳 **260 億美元**避稅結構之 SEC 申報內容有誤，治理風險成為本週頭號空方敘事。
-2. **白宮幕僚電郵施壓聯準會降息失敗 × FOMC 升息 1 碼圖表解讀**
+     - [〈Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang〉](https://www.reddit.com/r/StockMarket/comments/1yfxmdl/trump_faced_up_to_104_million_in_nvidialinked/)（**1,180⬆ / 58💬**）
+     - [〈Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect〉](https://www.reddit.com/r/StockMarket/comments/1ygwli7/nvidia_admits_its_sec_filings_describing_jensen/)（**972⬆ / 67💬**）
+     - [〈NVDA is the same price today it was 2 and a half years ago.〉](https://www.reddit.com/r/StockMarket/comments/1yhp2or/nvda_is_the_same_price_today_it_was_2_and_a_half/)（**726⬆ / 214💬**）· [〈Nvidia board sued over CEO Jensen Huang reinstatement amid China intelligence allegations〉](https://www.reddit.com/r/StockMarket/comments/1yg4dsr/nvidia_board_sued_over_ceo_jensen_huang/)（**533⬆ / 16💬**）
+   - **討論要點**：技術圖表派熱議 `$NVDA` 歷經本週大跌後已完全抹去兩年半漲幅；政治與治理面則聚焦川普投資組合約四分之一與輝達生態圈連動（曝險達 1.04 億美元），以及輝達承認 SEC 文件對黃仁勳 260 億美元避稅策略描述不實與延遲繳交 10-Q 報告（`1yh1u2i`，157⬆）。
+2. **白宮幕僚電郵施壓降息破功 × FOMC 升息 1 碼與道瓊重挫 1,400 點實盤追蹤**
    - **熱門貼文**：
-     - [〈Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts〉](https://www.reddit.com/r/StockMarket/comments/1ygfsmz/trump_aide_natalie_harp_emailed_fed_board_members/)（**721⬆ / 75💬**）
-     - [〈Fed hikes rates by a quarter point for a second time this year〉](https://www.reddit.com/r/StockMarket/comments/1ygxyzk/fed_hikes_rates_by_a_quarter_point_for_a_second/)（**246⬆ / 37💬**）· [〈Fed Raises Key Rate by Quarter-Point in Unanimous Vote〉](https://www.reddit.com/r/StockMarket/comments/1ygy4l1/fed_raises_key_rate_by_quarterpoint_in_unanimous/)（**173⬆ / 37💬**）
-   - **討論要點**：即便白宮幕僚在會前致信聯準會理事會要求降息，由川普任命的主席 Kevin Warsh 仍率領 FOMC 無異議升息至 **4.00%–4.25%**；留言區出現「4% 以上貨幣市場基金／國債殖利率比追高 SPY 更具吸引力」的保守派聲音。
-3. **巴菲特 1964 年起複利 130 倍神話 × Tesla／SpaceX 破局與 NVDA 破線技術面警示**
+     - [〈Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts〉](https://www.reddit.com/r/StockMarket/comments/1ygfsmz/trump_aide_natalie_harp_emailed_fed_board_members/)（**869⬆ / 79💬**）
+     - [〈Fed hikes rates by a quarter point for a second time this year〉](https://www.reddit.com/r/StockMarket/comments/1ygxyzk/fed_hikes_rates_by_a_quarter_point_for_a_second/)（**502⬆ / 66💬**）
+     - [〈Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates〉](https://www.reddit.com/r/StockMarket/comments/1yhqmy4/dow_tumbles_1400_points_as_ai_selloff_picks_up/)（**216⬆ / 35💬**）
+   - **討論要點**：聯準會獨立性對決白宮施壓成為宏觀主軸，主席 Kevin Warsh 堅定升息 25bp 並在 3.7% CPI 公布後引發風險資產拋售。
+3. **Nscale 暫停 Anthropic 資料中心工程 × Jane Street 溢價入股 CoreWeave $30 億交易解析**
    - **熱門貼文**：
-     - [〈$1,000 invested with Warren Buffett at the end of 1964 grew to about 130 times as much as the same $1,000 in the S&P 500.〉](https://www.reddit.com/r/StockMarket/comments/1yfdkpi/1000_invested_with_warren_buffett_at_the_end_of/)（**636⬆ / 68💬**）
-     - [〈Tesla and SpaceX terminate merger talks over largest deal of all time〉](https://www.reddit.com/r/StockMarket/comments/1yf1o06/tesla_and_spacex_terminate_merger_talks_over/)（**487⬆ / 62💬**）
-     - [〈NVDA broke its 150 level on the daily and I think 96 gets tested next〉](https://www.reddit.com/r/StockMarket/comments/1ygqkra/nvda_broke_its_150_level_on_the_daily_and_i_think/)（34💬）
-   - **討論要點**：科技權值劇烈震盪之際，社群轉向對比波克夏長期複利紀律；技術面空方則盯緊 `$NVDA` 跌破關鍵日線支撐後是否進一步下測 $96–$100 區間。
+     - [〈Nscale Pauses Work on Anthropic Data Center After Cash Crunch〉](https://www.reddit.com/r/StockMarket/comments/1yh6zrb/nscale_pauses_work_on_anthropic_data_center_after/)（**130⬆ / 11💬**）
+     - [〈CoreWeave’s $3 Billion Deal: Why Jane Street Is Paying $60 for a $45 Stock〉](https://www.reddit.com/r/StockMarket/comments/1yfq71n/coreweaves_3_billion_deal_why_jane_street_is/)（**117⬆ / 11💬**）
+   - **討論要點**：AI 算力新創（Neocloud）呈現兩極分化——一方面 Jane Street 透過附認股權證結構與 CoreWeave 達成 30 億美元融資交易，另一方面 Nscale 因輝達信用擔保卡關被迫暫停 Anthropic 資料中心建設，成為週四引爆工業與晶片股殺盤的導火線。
 
 ---
 
-## 🔥 ApeWisdom 全網聲量榜（2026-12-10 06:01 TPE 快照）
+## 🔥 ApeWisdom 全網聲量榜（2026-12-11 06:01 TPE 快照）
 
-> 說明：已過濾英語常見詞／縮寫誤抓雜訊（如 `DTE`、`ET`、`IT`、`YOU`、`AM`、`PWC`、`PM`、`AI`、`DD`），保留實質美股與 ETF 標的。今日最顯著異常爆量為盤後財報噴出的 **AVGO（+381%）**、記憶體股 **MU（+172%）** 與財報前夕的 **ADBE（+4,100%）**；**NVDA** 則在 PwC 傳聞與 10-Q 內控事件下續升 +34% 霸榜。
+> 說明：已過濾英語常見詞／縮寫誤抓雜訊（如 `DTE`、`ET`、`IT`、`AM`、`YOU`、`NOW`、`ES`），保留實質美股與 ETF 標的。今日大盤重挫下，指數避險標的 **`SPY`（+107.1%）**、**`QQQ`（+73.7%）**、**`VOO`（+89.7%）** 與超短債 **`SGOV`（+300%）** 聲量同步狂飆；券商 **`IBKR`（+3,400%）** 與人造肉 **`BYND`（+600%）** 亦出現異常跳升。
 
 | 排名 | 代號 | 公司 / 標的 | 24h 提及次數 | 前 24h | 變化幅度 | 累計讚數 | 核心熱議脈絡 |
 |---|---|---|---|---|---|---|---|
-| 1 | **NVDA** | NVIDIA | 1,163 | 868 | **+34%** | 7,403 | PwC 傳請辭、10-Q 內控重大缺失、2020 對中秘約與 SEC 申報錯誤 |
-| 2 | **SPY** | SPDR S&P 500 ETF | 262 | 201 | **+30%** | 591 | FOMC 升息 1 碼與 2027 鷹派點陣圖後大盤攻防 |
-| 3 | **MU** | Micron Technology | 220 | 81 | **+172%** | 432 | 半導體財報週與 2026 YTD +129.8% 領漲熱議 |
-| 4 | **AVGO** | Broadcom | 173 | 36 | **+381%** | 425 | Q4 財報擊敗預期且 AI 晶片營收年增 **245%** |
-| 5 | **QQQ** | Invesco QQQ ETF | 117 | 135 | -13% | 243 | 升息決策與科技股賣方 Put 風險控制討論 |
-| 6 | **LULU** | lululemon athletica | 72 | 50 | **+44%** | 142 | 每日討論串消費股與財報波動押注 |
-| 8 | **GOOGL** | Alphabet | 62 | 38 | **+63%** | 340 | 約 15 倍低估值科技巨頭防禦配置（合計 `GOOG` 110 次） |
-| 9 | **MSFT** | Microsoft | 57 | 57 | 0% | 270 | Nadella 呼籲立法管制失控 AI Agent 與防禦配置 |
-| 10 | **AMD** | AMD | 56 | 76 | -26% | 110 | 2026 年少數正報酬熱門股（YTD +95.8%）與晶片替代 |
-| 13 | **SNDK** | Sandisk | 44 | 25 | **+76%** | 102 | 記憶體與儲存族群隨 MU 連動討論 |
-| 14 | **SOXL** | Direxion 半導體 3X ETF | 43 | 28 | **+54%** | 77 | 博通財報 vs. 輝達內控風波下的 3 倍槓桿博弈 |
-| 15 | **ADBE** | Adobe | 42 | 1 | **+4,100%** | 249 | Q4 財報登場，約 12 倍本益比估值反彈押注 |
-| 16 | **TSLA** | Tesla | 39 | 70 | -44% | 56 | SpaceX 合併破局餘波與 1.45 兆美元估值重估 |
-| 17 | **VOO** | Vanguard S&P 500 ETF | 39 | 25 | **+56%** | 4,161 | 升息環境下長線指數配置與稅損收割討論 |
-| 19 | **GME** | GameStop | 35 | 21 | **+67%** | 858 | 迷因族群零星討論回溫 |
+| 1 | **NVDA** | NVIDIA | 1,078 | 1,044 | **+3.3%** | 4,845 | PwC 傳請辭、10-Q 內控與減薪 $1、國會致歉與股價回測兩年半前水位 |
+| 2 | **SPY** | SPDR S&P 500 ETF | 524 | 253 | **+107.1%** | 1,133 | 道瓊跌 1,447 點、S&P -2.7% 與 FOMC 升息後大盤避險討論倍增 |
+| 3 | **QQQ** | Invesco QQQ ETF | 198 | 114 | **+73.7%** | 731 | 納指重挫 2.8%、Nscale 停工衝擊科技權值與 CSP 賣方檢討 |
+| 4 | **MU** | Micron Technology | 137 | 219 | -37.4% | 310 | 半導體族群隨大盤回測，獲利了結與 AI 記憶體連動觀察 |
+| 5 | **AVGO** | Broadcom | 128 | 165 | -22.4% | 306 | Q4 營收 $354.4 億優於預期，但遭 AI 賣壓拖累股價分化 |
+| 7 | **VOO** | Vanguard S&P 500 ETF | 74 | 39 | **+89.7%** | 180 | WSB 清倉 VOO 梭哈 NVDA 迷因 × 年末稅損收割（VOO 換 SPYM） |
+| 8 | **TSLA** | Tesla | 68 | 38 | **+78.9%** | 128 | SpaceX 合併破局餘波（$1.45 兆估值重估）與大盤拖累 |
+| 9/11 | **GOOG/L** | Alphabet | 113（合計） | 112 | +0.9% | 274 | 科技權值防禦估值對比與 AI 資本支出觀察 |
+| 10 | **AMD** | AMD | 61 | 55 | **+10.9%** | 125 | 週四晶片賣壓下挫約 6%，多空關注資料中心替代受惠度 |
+| 12 | **SPCX** | SpaceX | 51 | 24 | **+112.5%** | 79 | 與 TSLA 合併破局後之獨立估值與 80% 投票權治理討論 |
+| 13 | **GME** | GameStop | 49 | 33 | **+48.5%** | 208 | 以低於買入價近 20% 認賠清倉全數比特幣部位 |
+| 14 | **MSFT** | Microsoft | 48 | 57 | -15.8% | 188 | 科技巨頭估值壓力與 AI Agent 監管立法討論延續 |
+| 17 | **BYND** | Beyond Meat | 35 | 5 | **+600.0%** | 41 | 高空單迷因股短線異常討論跳升 |
+| 18 | **IBKR** | Interactive Brokers | 35 | 1 | **+3,400.0%** | 219 | 期權未平倉量核對與券商平台風控／滑價實務比較 |
+| 19 | **SOXL** | Direxion 半導體 3X ETF | 34 | 43 | -20.9% | 573 | Patel 買進爭議與半導體單日劇震下的 3 倍槓桿風險 |
+| 29 | **SGOV** | iShares 0-3 月美債 ETF | 24 | 6 | **+300.0%** | 96 | FOMC 升息至 4.00%–4.25% 後無風險短債現金停泊首選 |
 
 ---
 
-## ⚠️ 今日風險與盤面觀察重點（2026-12-10）
+## ⚠️ 今日風險與盤面觀察重點（2026-12-11）
 
-1. **輝達（`$NVDA`）10-Q 內控重大缺失與 PwC 審計去留後續**：今晨 10-Q 已明確宣告 FY26 10-K 及 Q1/Q2 10-Q 內控有效性結論不可信賴，需緊盯機構評級調整、SEC／DOJ 後續處分及半導體板塊連動（觀察 `$AVGO` 強勁 AI 財報能否與 `$NVDA` 走出分化）。
-2. **鷹派升息後的 CPI 考驗（週四）**：在 11 月非農 -6K、4% 失業率失真背景下，FOMC 仍堅持升息至 4.00%–4.25% 並預告 2027 年續升兩次；今晚美國 CPI 數據將直接測試長債殖利率與股市估值容忍度。
-3. **23/5 夜盤與選擇權到期時間錯配**：夜盤成交量極低且期權僅於美東正盤交易，重大財報（如 `$AVGO`、`$ADBE`）及監管公告在隔夜盤引發跳空時，切忌使用市價單或市價停損單。
+1. **AI 基建信用與融資鏈風險外溢**：Nscale 暫停 Anthropic 西維吉尼亞資料中心已引爆「Neocloud 現金流斷鏈」恐慌，接下來須密切追蹤 CoreWeave、Nebius、Oracle（$1,250 億債務＋$2,600 億租約）及資本設備商（如 Caterpillar）是否出現聯鎖下修。
+2. **輝達（`$NVDA`）基本面與治理雙重壓頂**：股價已回吐兩年半漲幅並逼近 2026 新低，PwC 審計去留、DOJ 走私案及國會承諾整頓晶片銷售控管的具體細則，將持續壓抑短期估值修復空間，切忌盲目使用高倍槓桿或深度價外遠期期權抄底。
+3. **高利率（4.00%–4.25%）＋3.7% 黏性通膨下的倉位管理**：在 11 月 CPI 年增仍達 3.7% 且 FOMC 預告 2027 年再升息兩次的環境下，留意 `r/investing` 揭露的銀行業 $4,860 億帳面債券虧損與對沖基金放空金融股動向；期權與短線交易應避開低流動性遠期價差與夜盤市價單，保留部分 `SGOV`／高利現金部位因應 VIX 破 26 後的劇烈波動。
 
 *免責聲明：本報告為公開社群討論與量化聲量數據之自動彙整，僅供資訊參考，不構成任何投資買賣建議。*
