@@ -10,6 +10,25 @@ cover: "https://ckw19810413.github.io/hook-previews/twse-premium-etf-dashboard-h
 tags: ["5s-hook-2026-11", "twse-premium-etf-dashboard", "Quick Preview", "Interactive Bridge"]
 ---
 
+<!-- h3-hook:h3 -->
+<div id="h3-hook-twse-premium-etf-dashboard-h3" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:#0b1220;color:#f8fafc;padding:24px;border-radius:16px;margin:16px 0;border:2px solid #22d3ee;">
+  <div style="flex:0 0 240px;max-width:240px;margin:0 auto;">
+    <video src="/hook-previews/twse-premium-etf-dashboard-h3.mp4" poster="/hook-previews/twse-premium-etf-dashboard-h3-poster.jpg" width="240" height="426" autoplay muted loop playsinline preload="metadata"
+      aria-label="高股息真的穩？先看最大回撤 — h3 9:16 hook" style="border-radius:12px;width:100%;height:auto;display:block;box-shadow:0 12px 28px rgba(0,0,0,0.55);"></video>
+  </div>
+  <div style="flex:1 1 320px;">
+    <p style="font-size:0.78em;letter-spacing:0.1em;text-transform:uppercase;color:#22d3ee;margin:0 0 8px 0;">h3 hook · risk-first · 8s · 9:16</p>
+    <h2 style="margin:0 0 10px 0;color:#ffffff;">高股息真的穩？先看最大回撤</h2>
+    <p style="font-size:1.02em;line-height:1.6;color:#e2e8f0;margin:0 0 14px 0;">Yield vs drawdown on one screen — premiums and survivorship bias included.</p>
+    <p style="margin:14px 0;">
+      <a href="https://slashmantools.us/blog/backtesting-etf-strategy-without-self-deception/?utm_source=github_pages&utm_medium=seo&utm_campaign=w3-h3-twse-premium-etf-dashboard&utm_content=h3" style="display:inline-block;padding:12px 22px;background:#06b6d4;color:#04212a!important;font-weight:800;border-radius:10px;text-decoration:none;margin-right:10px;">👉 打開儀表板回測（UTM）</a>
+      <a href="https://slashmaster6.gumroad.com/l/etf-dashboard" rel="noopener" style="display:inline-block;padding:12px 18px;background:#1e293b;color:#e2e8f0!important;font-weight:600;border-radius:10px;text-decoration:none;">ETF dashboard ↗</a>
+    </p>
+    <p style="font-size:0.8em;color:#94a3b8;margin:6px 0 0 0;">Attribution: <code>utm_source=github_pages&amp;utm_medium=seo&amp;utm_campaign=w3-h3-twse-premium-etf-dashboard&amp;utm_content=h3</code></p>
+  </div>
+</div>
+<!-- /h3-hook:h3 -->
+
 <div id="hook-preview-twse-premium-etf-dashboard" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:#111827;color:#f9fafb;padding:24px;border-radius:16px;margin:16px 0;">
   <div style="flex:0 0 240px;max-width:240px;margin:0 auto;">
     <a href="https://slashmantools.us/blog/backtesting-etf-strategy-without-self-deception/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-twse-premium-etf-dashboard&utm_content=twse-premium-etf-dashboard-h2" rel="noopener">

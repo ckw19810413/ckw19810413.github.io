@@ -10,6 +10,25 @@ cover: "https://ckw19810413.github.io/hook-previews/cowork-multi-agent-engine-h1
 tags: ["5s-hook-2026-11", "cowork-multi-agent-engine", "Quick Preview", "Interactive Bridge"]
 ---
 
+<!-- h3-hook:h3 -->
+<div id="h3-hook-cowork-multi-agent-engine-h3" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:#0b1220;color:#f8fafc;padding:24px;border-radius:16px;margin:16px 0;border:2px solid #22d3ee;">
+  <div style="flex:0 0 240px;max-width:240px;margin:0 auto;">
+    <video src="/hook-previews/cowork-multi-agent-engine-h3.mp4" poster="/hook-previews/cowork-multi-agent-engine-h3-poster.jpg" width="240" height="426" autoplay muted loop playsinline preload="metadata"
+      aria-label="六個 AI 各做各的？一個收件匣接起來 — h3 9:16 hook" style="border-radius:12px;width:100%;height:auto;display:block;box-shadow:0 12px 28px rgba(0,0,0,0.55);"></video>
+  </div>
+  <div style="flex:1 1 320px;">
+    <p style="font-size:0.78em;letter-spacing:0.1em;text-transform:uppercase;color:#22d3ee;margin:0 0 8px 0;">h3 hook · failure-first · 8s · 9:16</p>
+    <h2 style="margin:0 0 10px 0;color:#ffffff;">六個 AI 各做各的？一個收件匣接起來</h2>
+    <p style="font-size:1.02em;line-height:1.6;color:#e2e8f0;margin:0 0 14px 0;">Route, verify, ledger — six agents, one inbox, zero babysitting.</p>
+    <p style="margin:14px 0;">
+      <a href="https://ckw19810413.github.io/hook-bridges/cowork-multi-agent-engine/?utm_source=github_pages&utm_medium=seo&utm_campaign=w3-h3-cowork-multi-agent-engine&utm_content=h3" style="display:inline-block;padding:12px 22px;background:#06b6d4;color:#04212a!important;font-weight:800;border-radius:10px;text-decoration:none;margin-right:10px;">👉 看引擎怎麼接（UTM）</a>
+      <a href="https://ckw19810413.github.io/hook-bridges/cowork-multi-agent-engine/" rel="noopener" style="display:inline-block;padding:12px 18px;background:#1e293b;color:#e2e8f0!important;font-weight:600;border-radius:10px;text-decoration:none;">Engine overview ↗</a>
+    </p>
+    <p style="font-size:0.8em;color:#94a3b8;margin:6px 0 0 0;">Attribution: <code>utm_source=github_pages&amp;utm_medium=seo&amp;utm_campaign=w3-h3-cowork-multi-agent-engine&amp;utm_content=h3</code></p>
+  </div>
+</div>
+<!-- /h3-hook:h3 -->
+
 <div id="hook-preview-cowork-multi-agent-engine" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:#111827;color:#f9fafb;padding:24px;border-radius:16px;margin:16px 0;">
   <div style="flex:0 0 240px;max-width:240px;margin:0 auto;">
     <a href="https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2" rel="noopener">
