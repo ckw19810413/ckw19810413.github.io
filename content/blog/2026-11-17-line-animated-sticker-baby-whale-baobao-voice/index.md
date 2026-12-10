@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "小鯨魚", "語音貼圖", "療癒", 
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38073351&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38073351" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小鯨魚泡泡・黏黏戀愛日常動態語音貼圖」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-17-line-animated-sticker-baby-wh" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 近期在台、日、港的 LINE 貼圖榜單中，**「會動的軟萌角色」＋「日常情緒接住」＋「有聲音的貼圖」**持續成為爆款公式：角色要有高辨識度的圓滾滾造型、動作要是「真的會動」而不是放大縮小、再加上一句軟萌語音，使用頻率與分享率都顯著上升。這次我們把公式套在一隻圓滾滾的小藍鯨上——**小鯨魚泡泡**，推出全新 32 張動態語音貼圖。
 
-> 🐋 **小鯨魚泡泡・黏黏戀愛日常**（動態語音貼圖 32 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=baobao-whale&utm_content=author-6564520)（本套已送審，通過後同一頁開賣）
+> 🐋 **小鯨魚泡泡・黏黏戀愛日常**（動態語音貼圖 32 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=baobao-whale&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![小鯨魚泡泡 32 張動態貼圖總覽](baobao-sheet.webp)
 

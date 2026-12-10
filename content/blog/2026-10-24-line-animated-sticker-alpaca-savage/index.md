@@ -10,6 +10,14 @@ tags: ["LINE貼圖", "LINE動態貼圖", "賤萌", "浮誇顏藝", "羊駝", "�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37511015&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37511015" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「賤萌羊駝呸呸・欠揍表情包」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-10-24-line-animated-sticker-alpaca-" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 LINE 聊天室裡最好用的，往往不是最漂亮的貼圖，而是**一句話＋一個誇張到欠揍的表情**。這次的主題是「賤萌與浮誇顏藝系」：粗黑輪廓線、平塗配色、外圍白邊（深色模式也看得清楚），主角是一隻永遠覺得自己最屌的羊駝——**賤萌羊駝呸呸**。
 
 > 🛒 **賤萌羊駝呸呸・欠揍表情包** 已在 LINE 商店正式開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](https://line.me/S/sticker/37511015?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=alpaca-savage-37511015)

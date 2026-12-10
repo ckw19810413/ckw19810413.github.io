@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "海獺", "ラッコ", "療癒", "安�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38000272&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38000272" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「海獺暖暖・療癒拍拍動起來」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-13-line-animated-sticker-sea-ott" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 這陣子 LINE 貼圖排行榜上最常出現的組合是：**圓滾滾、毛茸茸的小動物**＋**每天用得到的短句**＋**「被接住」的療癒感**。日本那邊ラッコ（海獺）系角色一直很紅，台灣、香港的使用者也很愛「拍拍」「抱抱」這種一按就能安慰人的貼圖。所以這次的主角是一隻會漂在水上、抱著貝殼的小海獺——**暖暖**。
 
-> 🦦 **海獺暖暖・療癒拍拍**（動態貼圖 24 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=nuannuan-otter&utm_content=author-6564520)（本套送審中，上架後同一頁就買得到）
+> 🦦 **海獺暖暖・療癒拍拍**（動態貼圖 24 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=nuannuan-otter&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![海獺暖暖・療癒拍拍 24 張動態貼圖](nuannuan-sheet.webp)
 
@@ -212,6 +220,6 @@ categories: ["創作實驗"]
 | 23 | 給你能量 | 打氣、補充能量 |
 | 24 | 掰掰 | 說再見、明天見 |
 
-> 🦦 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=nuannuan-otter&utm_content=author-6564520)（本套送審中，上架後同一頁就買得到）｜同系列療癒款：北極熊秀秀、無尾熊可可｜全系列依主題整理在 [Massor LINE 貼圖全系列](/line-stickers/)
+> 🦦 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=nuannuan-otter&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）｜同系列療癒款：北極熊秀秀、無尾熊可可｜全系列依主題整理在 [Massor LINE 貼圖全系列](/line-stickers/)
 
 本套貼圖為 AI 輔助創作。

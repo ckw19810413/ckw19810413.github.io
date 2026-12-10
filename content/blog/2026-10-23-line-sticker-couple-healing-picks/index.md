@@ -10,6 +10,19 @@ tags: ["LINE貼圖", "情侶貼圖", "戀愛貼圖", "療癒貼圖", "已讀不�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 本文推薦的 6 組貼圖都已在 LINE 貼圖小舖開賣</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37220496&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37220496" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「芋圓貓・黏TT戀愛日常」・靜態貼圖 NT$42</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37302939&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37302939" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「無尾熊可可・療癒拍拍動起來」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37304821&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37304821" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「黏人水獺拉拉・戀愛情勒動起來」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37327480&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37327480" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「復古柯基短短・約出門」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37375782&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37375782" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「小狐狸橙橙・謝謝對不起拜託」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37390703&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37390703" target="_blank" rel="noopener" style="display:inline-block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px;margin:4px">👉 立即購買「黏土垂耳兔睏睏・晚安熬夜中」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-10-23-line-sticker-couple-healing-p" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 > 💞 **本篇主角**：[芋圓貓・黏TT戀愛日常](https://line.me/S/sticker/37220496?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=yuyuan-cat-couple-37220496)（NT$42）、[黏人水獺拉拉・戀愛情勒動起來](https://line.me/S/sticker/37304821?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=otter-love-37304821)（動態・NT$60）👉 在 LINE 商店購買
 
 戀愛裡最難打的字，往往不是「我愛你」，而是「你怎麼都不回」「對不起」「今天辛苦了」。貼圖的作用就是**替你說出不好意思說的話**。

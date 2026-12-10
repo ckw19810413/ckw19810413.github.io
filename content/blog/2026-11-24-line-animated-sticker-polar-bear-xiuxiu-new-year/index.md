@@ -10,9 +10,18 @@ tags: ["LINE貼圖", "LINE動態貼圖", "北極熊秀秀", "拜年貼圖", "新
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38238911&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38238911" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「北極熊秀秀・喜氣拜年」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38409838&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38409838" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「北極熊休休 跨年 新年快樂 紅包 小包」・靜態貼圖 NT$42</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-24-line-animated-sticker-polar-b" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 人氣療癒角色「**北極熊秀秀**」推出全新節慶續集！這次秀秀換上喜氣洋洋的紅金圍巾與超萌小綿羊頭套，帶來 **24 張會動的新年＆羊年拜年動態貼圖**，從聖誕節、跨年、除夕團圓一路用到過年討紅包、開工大吉，還附上 6 張平常群組天天用得到的萬用回應。
 
-> 🐻‍❄️ **北極熊秀秀・喜氣拜年**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=xiuxiu-new-year&utm_content=author-6564520)（預計參加特輯 841，審核通過後同一頁自動開賣）
+> 🐻‍❄️ **北極熊秀秀・喜氣拜年**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=xiuxiu-new-year&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![北極熊秀秀・喜氣拜年 24 張動態貼圖總覽](sheet.webp)
 

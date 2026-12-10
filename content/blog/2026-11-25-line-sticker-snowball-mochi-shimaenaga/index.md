@@ -10,11 +10,19 @@ tags: ["LINE貼圖", "銀喉長尾山雀", "雪之妖精", "シマエナガ", "�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38254943&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38254943" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「雪球糰子・銀喉山雀的軟萌日常」・靜態貼圖 NT$42</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-25-line-sticker-snowball-mochi-s" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 天氣轉涼，來自北海道的「**雪之妖精**」銀喉長尾山雀（シマエナガ）化身圓滾滾的「**雪球糰子**」，圍上紅白條紋針織圍巾來陪你聊天啦！
 
 這次推出的《**雪球糰子・銀喉山雀的軟萌日常**》一次收錄 **40 張高實用度靜態貼圖**，售價只要 **70 代幣（NT$42）**，從早安晚安、好冷喔、喝奶茶，到上班族最懂的「不想上班」、「已讀中」、「放空中」、「下班囉！」通通都有。
 
-> 🐦❄️ **雪球糰子・銀喉山雀的軟萌日常**（靜態貼圖 40 張，70 代幣 / NT$42）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=snowball-mochi&utm_content=author-6564520)（已送審，審核通過後自動開賣）
+> 🐦❄️ **雪球糰子・銀喉山雀的軟萌日常**（靜態貼圖 40 張，70 代幣 / NT$42）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=snowball-mochi&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![雪球糰子・銀喉山雀的軟萌日常 40 張貼圖總覽（淺色背景）](sheet.webp)
 

@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "雪精靈", "シマエナガ", "療癒
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38000420&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38000420" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「雪精靈啾啾・暖心拍拍動起來」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-14-line-animated-sticker-snow-fa" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 近期在台灣、日本與香港的 LINE 貼圖榜單中，**「極致軟萌白白小動物」**＋**「高頻率日常情緒接住」**＋**「拍拍抱抱撫慰」**成為無可撼動的爆款常勝方程式。來自北海道的「雪之妖精」**銀喉長尾山雀（シマエナガ）**，圓滾滾如軟雪大福般的純白羽毛、圓溜黑豆眼與天然呆萌小翅膀，融化無數人的心。這次我們正式推出了全新角色——**雪精靈啾啾（Chiu-Chiu）**！
 
-> 🕊️ **雪精靈啾啾・暖心拍拍**（動態語音貼圖 24 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=chiuchiu-snowfairy&utm_content=author-6564520)（本套送審中，通過審核後同一頁即刻開賣）
+> 🕊️ **雪精靈啾啾・暖心拍拍**（動態語音貼圖 24 張）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=chiuchiu-snowfairy&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![雪精靈啾啾・暖心拍拍 24 張動態貼圖](chiuchiu-sheet.webp)
 

@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "北極熊秀秀", "情侶貼圖", "戀
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38573630&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38573630" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「北極熊秀秀・戀愛日常5跨年倒數」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-12-07-line-animated-sticker-polar-b" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 「**北極熊秀秀**」戀愛日常系列第 5 彈！今年最後一天，秀秀要和戴粉紅圍巾的「粉粉」一起**跨年倒數**：害羞地約你跨年、牽手出門、戴情侶毛帽、抱著鬧鐘喊倒數、一起看煙火、新年第一個親親和第一個擁抱、閉眼許願「一直跟你在一起」、乾杯說新年快樂。也有白爛的「抱太緊了啦…」和「還沒倒數就睡著…」。**24 張會動的情侶動態貼圖**，18 張戀愛日常加 6 張日常萬用回覆。
 
-> 🐻‍❄️ **北極熊秀秀・戀愛日常5跨年倒數**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=xiuxiu-love824-countdown&utm_content=author-6564520)（報名 LINE「我們的戀愛日常貼圖特輯」，審核通過後在同一頁開賣）
+> 🐻‍❄️ **北極熊秀秀・戀愛日常5跨年倒數**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=xiuxiu-love824-countdown&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![北極熊秀秀・戀愛日常5跨年倒數 24 張動態貼圖總覽](sheet.webp)
 

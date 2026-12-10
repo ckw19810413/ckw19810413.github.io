@@ -10,11 +10,19 @@ tags: ["LINE貼圖", "LINE動態貼圖", "比熊犬", "語音貼圖", "戀愛日
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38127322&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38127322" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「棉花糖比熊球球・戀愛日常動起來」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-11-19-line-animated-sticker-bichon-" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 整理近期台灣、香港與日本 LINE 原創貼圖榜單，可以清楚看到三大爆款密碼：**「極致軟萌白胖小動物」＋「高情緒張力反差萌」＋「戀愛撒嬌與日常秒回實用梗」**。從比熊犬系列到各類毛絨絨白色小生物，圓滾滾的輪廓搭配一眼看懂的情緒表情，在群組和情侶對話中轉換率最高。
 
 這次我們推出全新原創角色——**棉花糖比熊・球球（QiuQiu）**，一次帶來 **32 種表情動作＋專屬配音**！
 
-> 🐶 **棉花糖比熊球球・戀愛日常動起來** 👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=qiuqiu-bichon&utm_content=author-6564520)（本套已送審「戀愛日常」特輯，審核通過後將於同一頁面開放下載）
+> 🐶 **棉花糖比熊球球・戀愛日常動起來** 👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=qiuqiu-bichon&utm_content=author-6564520)（✅ 已開賣，點最上方綠色按鈕直接購買）
 
 ![棉花糖比熊球球 32 張動態貼圖總覽](qiuqiu-sheet.webp)
 

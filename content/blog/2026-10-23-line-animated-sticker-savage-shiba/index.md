@@ -10,6 +10,14 @@ tags: ["LINE貼圖", "LINE動態貼圖", "賤萌貼圖", "柴犬貼圖", "白爛
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37501425&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37501425" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「欠扁白爛柴柴・社畜極限顏藝」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-10-23-line-animated-sticker-savage-" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 > 🛒 **欠扁白爛柴柴：社畜極限顏藝** 已在 LINE 商店正式開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37501425&utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=savage-shiba-37501425)
 
 在每天的 LINE 聊天室中，比起溫文儒雅的客套問候，現代年輕人與上班族最高頻率使用的溝通語言永遠是：**「互嗆、吐槽、自嘲、翻白眼與掀桌發瘋」**！為了將手機螢幕裡的情緒張力拉到最滿，全新自創 IP 顏藝霸主——**「欠扁白爛柴柴」（Savage Shiba：社畜極限顏藝）** 正式降臨！

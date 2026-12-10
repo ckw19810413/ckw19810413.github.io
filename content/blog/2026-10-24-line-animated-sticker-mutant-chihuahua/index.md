@@ -10,6 +10,14 @@ tags: ["LINE貼圖", "LINE動態貼圖", "變種吉娃娃", "迷因貼圖", "醜
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37510988&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37510988" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「變種魔性吉娃娃・發瘋厭世日常」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-10-24-line-animated-sticker-mutant-" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 > 🛒 **變種魔性吉娃娃・發瘋厭世日常** 已在 LINE 商店正式開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37510988&utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=mutant-chihuahua-37510988)
 
 在現代即時通訊的日常裡，當文字已經無法宣洩內心深處的崩潰與無奈，什麼樣的貼圖最能「一擊必殺、句點全場」？答案永遠是：**突破傳統審美極限、荒謬到令人笑出來的【醜萌與怪誕迷因系】（Weird-Cute & Meme）！**

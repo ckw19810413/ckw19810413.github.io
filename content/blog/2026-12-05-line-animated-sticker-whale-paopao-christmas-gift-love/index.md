@@ -10,6 +10,16 @@ tags: ["LINE貼圖", "LINE動態貼圖", "小鯨魚泡泡", "情侶貼圖", "戀
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 小鯨魚泡泡戀愛日常系列・已開賣的集數</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38513398&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38513398" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小鯨魚泡泡・戀愛日常6宅家約會」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38426078&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38426078" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小鯨魚泡泡・戀愛日常5冬日小旅行」・動態貼圖 NT$60</a>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38329877&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38329877" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小鯨魚泡泡・戀愛日常4窩在家」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-12-05-line-animated-sticker-whale-p" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 「**小鯨魚泡泡**」戀愛日常系列第 7 彈！聖誕節快到了，泡泡和粉紅小鯨魚「啵啵」要來**交換禮物**：偷偷準備禮物、害羞地遞給你、拆禮物拆到眼睛發亮、兩隻鯨魚圍同一條圍巾、站在槲寄生下面臉紅、餵你吃聖誕蛋糕，還有最直球的「禮物就是我啦～」。**24 張會動的情侶動態貼圖**，18 張戀愛日常加 6 張日常萬用回覆（含白爛的「蛤？」和「我的禮物咧？」）。
 
 > 🐳 **小鯨魚泡泡・戀愛日常7聖誕交換禮物**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=paopao-love824-xmasgift&utm_content=author-6564520)（報名 LINE「我們的戀愛日常貼圖特輯」，審核通過後在同一頁開賣）

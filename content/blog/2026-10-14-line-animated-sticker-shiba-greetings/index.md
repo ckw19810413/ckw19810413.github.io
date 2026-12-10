@@ -10,6 +10,14 @@ tags: ["LINE貼圖", "LINE動態貼圖", "長輩圖", "早安圖", "柴犬", "�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 已在 LINE 貼圖小舖開賣！</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37292442&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=37292442" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「柴犬福福・長輩早安問候動起來」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-10-14-line-animated-sticker-shiba-g" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 > 🛒 **柴犬福福・長輩早安問候動起來** 已在 LINE 商店開賣（動態貼圖・NT$60）👉 [在 LINE 商店購買](https://line.me/S/sticker/37292442?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=shiba-greetings-37292442)
 
 家族群組每天早上七點，一定有人傳「早安 平安喜樂」。
@@ -58,9 +66,9 @@ categories: ["創作實驗"]
 ## 目前上架進度
 
 - **柴犬福福・長輩早安問候動起來**（動態貼圖，NT$60 起）：10/14 送審，通過後自動開賣，連結會補在這裡
-- **社畜企鵝啵啵・上班日常動起來**（動態貼圖）：審核中
-- **糰糰倉鼠・會動的超有反應**（動態貼圖）：審核中
-- **柚柚水豚・情緒穩定中**：審核中
+- **社畜企鵝啵啵・上班日常動起來**（動態貼圖）：✅ 已開賣 👉 [立即購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37292394&utm_source=ghpages&utm_medium=blog-cta&utm_campaign=buy-cta-2026-12&utm_content=37292394)
+- **糰糰倉鼠・會動的超有反應**（動態貼圖）：✅ 已開賣 👉 [立即購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37292039&utm_source=ghpages&utm_medium=blog-cta&utm_campaign=buy-cta-2026-12&utm_content=37292039)
+- **柚柚水豚・情緒穩定中**：✅ 已開賣 👉 [立即購買](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F37291887&utm_source=ghpages&utm_medium=blog-cta&utm_campaign=buy-cta-2026-12&utm_content=37291887)
 - **麻糬海豹噗嚕・想躺平日常** 👉 [LINE STORE](https://store.line.me/stickershop/product/37215265/zh-Hant?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=pulu-seal-lazy-37215265)
 - **芋圓貓・黏TT戀愛日常** 👉 [LINE STORE](https://store.line.me/stickershop/product/37220496/zh-Hant?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=yuyuan-cat-couple-37220496)
 - **綿綿羊・喜氣羊羊過好年**（2027 羊年）👉 [LINE STORE](https://store.line.me/stickershop/product/37266378/zh-Hant?utm_source=ghpages&utm_medium=bridge&utm_campaign=5s-hook&utm_content=goat-year-2027-37266378)
