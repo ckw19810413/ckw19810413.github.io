@@ -1,89 +1,89 @@
 ---
-title: "道瓊重挫逾1500點、美CPI 3.7%、艾森科特接任以色列總理、普丁拒給停戰時程｜全球大事件晨報 2026-12-11"
+title: "普丁同意節日停火、油價暴跌8%、日經重挫3.76%、艾森科特上任首日｜全球大事件晨報 2026-12-12"
 url: "/global-news/"
-date: 2026-12-11T05:30:00+08:00
+date: 2026-12-12T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-11 全球晨報：美國 11 月 CPI 年增 3.7%，道瓊重挫 3.13%（逾 1,500 點）、輝達跌 5.46%；政府撥款今日到期；艾森科特以 58 比 50 接任以色列總理，納坦雅胡下台；普丁年末記者會拒給停戰時程；中國中央經濟工作會議重申降息；樟宜機場 170 萬旅客資料外洩；拉美貨幣走貶、奈洛比恐斷水，以及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "美股", "美國CPI", "以色列", "艾森科特", "普丁", "輝達", "前十大經濟體"]
+description: "2026-12-12 全球晨報：川普宣布普丁同意兩次節日停火並交換 3,404 名戰俘；布蘭特原油暴跌約 8% 至 8 月以來低點；那指反彈 1.09%、道瓊續跌；日經跌 3.76%、韓股跌 5.36%；以色列新總理艾森科特上任首日；英國 10 月經濟零成長；米萊聲望低迷、南非爭取 G20 席位，以及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "俄烏停火", "普丁", "油價", "日經", "以色列", "艾森科特", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-11/"
+  - "/global-news/2026-12-12/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/3tIz66nZGtk" title="2026-12-11 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/tbtmZWDcw68" title="2026-12-12 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 通膨黏著加上 AI 投資疑慮，美股一夜重挫。**美國 11 月 CPI 年增 3.7%**，聯準會前一天才升息並暗示明年再升兩次，**標普 500 跌 2.91% 收 7,046.57、道瓊跌 3.13% 收 49,148.59（逾 1,500 點）、那指跌 3.03% 收 23,334.34**，VIX 飆至 26.23，**輝達跌 5.46%**。政治面，**以色列國會以 58 比 50 通過艾森科特（Gadi Eisenkot）新政府**，納坦雅胡下台；**普丁**年末記者會稱奪取烏東「無可避免」，拒絕給出停戰時程。亞洲相對抗跌：**中國中央經濟工作會議重申降息、維持財政赤字**，**日經逆勢漲 0.77% 收 59,814.04**。比特幣跌 5.7% 至約 47,265 美元。
+> **一句話看今天：** **川普宣布普丁同意兩次節日停火，並完成 3,404 人的戰俘交換安排**；加上以色列新總理**艾森科特**上任，市場押注中東降溫，**布蘭特原油單日暴跌約 8% 至 82.9 美元，創 8 月以來新低**。美股週五喘口氣：**那指漲 1.09% 收 23,587.96、標普 500 漲 0.28% 收 7,066.17**，道瓊仍跌 0.31% 收 48,993.88，VIX 回落至 23.25。但亞洲承接前一晚的美股重挫，**日經 225 跌 3.76% 收 57,564.61、韓國 KOSPI 暴跌 5.36%**。聯準會官員古爾斯比警告通膨「正在惡化」。比特幣約 46,689 美元（24h -1.3%）。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：道瓊重挫、普丁拒給停戰時程](s02.png)
+![北美與歐洲：那指反彈、俄烏節日停火](s02.png)
 
-### ① 北美｜CPI 3.7% 加 AI 疑慮，道瓊重挫逾 1,500 點；政府撥款今日到期；加拿大成立首個海外情報機構
-美國 11 月 **CPI 年增 3.7%**，汽油價格回落使通膨小幅放緩，但食品與電費仍在上漲。市場在聯準會升息並暗示 2027 年再升兩次後，對黏著的通膨與 AI 基礎建設資金的疑慮同時發酵：**道瓊重挫 3.13%，創 11 月初以來最慘單日**，標普 500 跌 2.91%、那指跌 3.03%，美元指數升至 105.74。**輝達跌 5.46%**，股價逼近今年新低；執行長**黃仁勳**赴眾院情報委員會作證，就與涉嫌中國間諜人士的關係致歉，承諾全面改革晶片銷售模式，輝達也將他的薪資降為 1 美元。含晶片出口管制的國防法案在眾院表決未過。**聯邦政府撥款 12 月 11 日到期**，兩黨仍在為伊朗戰爭限制與追加軍費討價還價，短期撥款可能是唯一出路。北方的**加拿大**，總理**卡尼**宣布成立首個海外情報機構（相當於英國 MI6），強調「戰略自主」。另外，《時代》年度風雲人物由 Anthropic 執行長 Dario Amodei 獲選。
+### ① 北美｜科技股反彈、道瓊續跌；Fed 官員警告通膨惡化；國會趕撥款；密爾瓦基清真寺槍擊
+美股在前一天重挫逾 1,500 點後止跌分化：**Meta 大漲 5.85%、輝達反彈 1.56%**，帶動**那指漲 1.09%**，但那指仍以週線收黑；**道瓊再跌 0.31%**，10 年期美債殖利率滑落至 4.88%。聯準會方面，**芝加哥 Fed 總裁古爾斯比**擔心服務業與 AI 建設相關的通膨「正在惡化」，**理事沃勒**則持續主張再升息。國會在**12 月 11 日撥款期限**前準備通過不含伊朗戰爭限制的短期預算，民主黨最後一搏未果。輝達執行長**黃仁勳**的國會證詞仍引發議員不滿。**威斯康辛州密爾瓦基**一處伊斯蘭中心發生槍擊，包括疑似槍手在內至少 2 人死亡。另外，**Netflix** 以約 38 億美元拿下 2030、2034 年男子世界盃美國轉播權。北方的**加拿大**迎接印度總理**莫迪**來訪，雙方自由貿易協定可望出爐；美國參議員則跨黨派批評五角大廈對加拿大的強硬姿態。
 
-來源：[BBC（美國通膨 3.7%）](https://www.bbc.co.uk/news/business)、[CNBC（道瓊重挫 1,500 點）](https://www.cnbc.com/world/)、[Vittarthi（12/10 美股收盤數據）](https://vittarthi.com/markets/us)、[CNBC（黃仁勳向國會致歉）](https://www.cnbc.com/world/)、[BBC（輝達將黃仁勳薪資降為 1 美元）](https://www.bbc.co.uk/news/business)、[NBC News（政府關門兩條路）](https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985)、[The Guardian（加拿大成立海外情報機構）](https://www.theguardian.com/world)、[CNBC（時代年度人物）](https://www.cnbc.com/finance/)
+來源：[Vittarthi（12/11 美股收盤）](https://vittarthi.com/markets/us)、[CNBC（那指漲 1%）](https://www.cnbc.com/world/)、[CNBC（古爾斯比：通膨惡化）](https://www.cnbc.com/finance/)、[Al Jazeera（撥款與伊朗戰爭限制）](https://www.aljazeera.com/)、[BBC（黃仁勳證詞激怒議員）](https://www.bbc.co.uk/news/business)、[France 24（密爾瓦基槍擊）](https://www.france24.com/en/)、[CNBC（Netflix 世界盃轉播權）](https://www.cnbc.com/world/)、[The Hindu（莫迪訪加）](https://www.thehindu.com/news/top-news-of-the-day-december-11-2026/article71804027.ece)、[CBC（美參議員質疑五角大廈對加姿態）](https://www.cbc.ca/news/world)
 
-### ② 歐洲｜普丁拒給停戰時程、烏軍襲擊塔甘羅格；梅洛尼否決歐盟 1.6 兆預算；英國禁厄利垂亞人入境
-**普丁**在年末馬拉松記者會表示，奪取烏克蘭東部「無可避免」，並以明年春天為全面控制頓內茨克的目標，拒絕給出結束戰爭的時程。**烏克蘭**對俄羅斯城市**塔甘羅格**的攻擊造成 14 人死亡、9 人失蹤。**義大利**總理**梅洛尼**拒絕歐盟 2028–2034 年 **1.6 兆歐元**長期預算案，捍衛動用否決權保護義大利利益，12 月 17–18 日歐洲理事會能否達成協議添變數。**法國**下修經濟成長預測，**馬克宏**表示 AI 正讓世界進入「戰爭新時代」。**德國**總理梅爾茲的「總理危機」持續延燒。**英國**內政部史無前例地全面禁止厄利垂亞公民入境，原因是該國拒絕接收遣返者。歐股普跌：**DAX 跌 1.43%、CAC 40 跌 1.37%、FTSE 100 跌 0.92%**。
+### ② 歐洲｜川普：普丁同意節日停火、換俘 3,404 人；俄軍轟炸札波羅熱公車；英國 10 月經濟零成長
+**川普**表示，與**普丁**通話後，俄方同意在烏克蘭實施**兩次節日停火**，並敲定**3,404 人的戰俘交換**。但戰火並未停歇：俄軍週五攻擊**札波羅熱**兩輛公車，至少 25 人死亡，烏克蘭全境當天共 29 人罹難，**澤倫斯基**痛斥為「瘋狂」攻擊；**基輔**市中心一起汽車炸彈則炸死一名資深烏軍指揮官等 4 人。俄羅斯**薩羅夫**核設施發生爆炸後，美國派出輻射偵測機飛往歐洲。經濟面，**英國 10 月經濟零成長**，弱於預期，但整體成長仍穩健；**厄利垂亞**譴責英國全面禁止其公民入境。歐股創兩週低點，**德國 DAX 週五跌 1.13%、全週跌 2.32%**，為近期最大週跌幅。
 
-來源：[BBC（普丁稱奪取烏東無可避免）](https://www.bbc.co.uk/news/world)、[France 24（普丁拒給停戰時程）](https://www.france24.com/en/)、[BBC（塔甘羅格遇襲 14 死）](https://www.bbc.co.uk/news/world)、[ANSA（梅洛尼捍衛否決權）](https://www.ansa.it/english/news/world/2026/12/10/meloni-defends-use-of-veto-to-protect-italy-interests-in-eu_fe1bb74a-711e-4483-a361-5202ed019c1c.html)、[Modern Diplomacy（義大利拒絕 1.6 兆歐元預算）](https://moderndiplomacy.eu/2026/12/10/italys-meloni-rejects-eus-e1-6-trillion-budget-proposal-casting-doubt-on-december-deal/)、[France 24（馬克宏：AI 開啟戰爭新時代）](https://www.france24.com/en/)、[The Guardian（英國禁厄利垂亞人入境）](https://www.theguardian.com/world)、[TheCloseReport（歐股收盤）](https://theclosereport.com/)
+來源：[CNBC（川普：普丁同意節日停火）](https://www.cnbc.com/world/)、[SCMP（兩次節日停火）](https://www.scmp.com/)、[BBC（烏克蘭 29 死）](https://www.bbc.co.uk/news/world)、[France 24（札波羅熱公車遇襲）](https://www.france24.com/en/)、[CBC（基輔汽車炸彈）](https://www.cbc.ca/news/world)、[Times of India（美輻射偵測機赴歐）](https://timesofindia.indiatimes.com/world)、[BBC（英國 10 月經濟停滯）](https://www.bbc.co.uk/news/business)、[The Guardian（厄利垂亞譴責英國）](https://www.theguardian.com/world)、[Edge Consultancy（歐股收盤）](https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/)
 
-![亞太與中東：中國定調降息、以色列新總理上任](s03.png)
+![亞太與中東：日韓股市重挫、以色列新總理上任](s03.png)
 
-### ③ 亞太與大洋洲｜中國經濟工作會議重申降息；日經逆勢上漲；樟宜機場 170 萬旅客資料外洩
-**中國中央經濟工作會議**召開，習近平回顧 2026 年經濟並部署明年工作，北京**重申降息與維持財政赤字**的承諾；中石化指出伊朗戰爭衝擊進口，**中國石油需求出現史上最大降幅**。上證指數小漲 0.36% 收 3,652.71。中國同時展示蜂群無人機、無人隱形戰機與機器人士兵，試圖縮小與美國的軍事技術差距。**日經 225** 在聯準會升息後逆勢**上漲 0.77% 收 59,814.04**，但未能站回六萬點；日本政府正研議約 **70 兆日圓**的新防衛計畫。**新加坡樟宜機場**遭駭，**170 萬名旅客資料外洩**。**澳洲**方面，美股重挫拖累澳幣跌至 65 美分，Bunnings 成為最新遭網攻的企業。
+### ③ 亞太與大洋洲｜日經跌 3.76%、韓股暴跌 5.36%；日本敲定 66.3 兆日圓防衛費；氣旋直撲馬爾地夫
+亞洲股市承接美股前一晚的重挫：**日經 225 跌 3.76% 收 57,564.61**、**韓國 KOSPI 跌 5.36%**、**澳洲 ASX 200 跌 2.31%**、新加坡海峽時報指數跌 2.69%，香港恒生跌 0.96%。**日本**政府決定**五年投入 66.3 兆日圓**於防衛，目標在 2031 財年把防衛相關支出拉高到 GDP 的 3%；參議院委員會否決了降低消費稅的法案，國會會期恐延長；樂天證券因資料外洩向部分客戶補償 2,000 日圓。氣候方面，**氣旋卡尼**近 150 年來首度直接登陸**馬爾地夫**，該國宣布國家災難狀態，**斯里蘭卡**也傳出水災。**印尼**選出新副總統；**印度與孟加拉**的恆河分水條約即將到期，談判仍無共識。**澳洲**削減家用電池補助以節省 30 億澳元。
 
-來源：[CGTN（中央經濟工作會議）](https://news.cgtn.com/news/2026-12-10/China-holds-Central-Economic-Work-Conference-1SLo4eITTWg/p.html)、[Bloomberg（中國重申降息、維持赤字）](https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit)、[Rigzone（中國石油需求創紀錄下滑）](https://www.rigzone.com/news/wire/china_oil_demand_at_record_low_following_iran_war_sinopec_says-10-dec-2026-185278-article/)、[The Guardian（中國展示無人機與機器人士兵）](https://www.theguardian.com/world)、[Financial News（日經收 59,814.04）](https://en.fnnews.com/news/202612101614330650)、[Vantage（日本 70 兆日圓防衛計畫）](https://www.vantagemarkets.com/market-news/nikkei-225-drops-back-japan-defence-budget-takaichi-december-10-2026/)、[BBC（樟宜機場遭駭）](https://www.bbc.co.uk/news/world)、[ABC News（澳幣跌至 65 美分）](https://www.abc.net.au/news/)
+來源：[TheCloseReport（亞股收盤）](https://theclosereport.com/)、[Japan Times（66.3 兆日圓防衛費）](https://www.japantimes.co.jp/)、[Japan Times（減消費稅案遭否決）](https://www.japantimes.co.jp/)、[BBC（氣旋襲擊馬爾地夫）](https://www.bbc.co.uk/news/world)、[Africanews（卡尼 150 年首度登陸）](https://www.africanews.com/)、[NPR（印尼新副總統）](https://www.npr.org/)、[BBC（印孟水條約到期）](https://www.bbc.co.uk/news/world)、[ABC News（家用電池補助縮減）](https://www.abc.net.au/news/)
 
-### ④ 中東｜艾森科特 58 比 50 接任以色列總理，納坦雅胡下台；伊朗軍方被揭使用星鏈
-**以色列國會**週四以 **58 票對 50 票**通過前參謀總長**艾森科特**組成的新政府，結束以色列史上任期最長總理**納坦雅胡**的執政。這個橫跨左右、包含阿拉伯政黨與極正統派的聯盟能否穩定運作，將決定以色列在加薩、黎巴嫩與伊朗戰事上的走向。**France 24** 披露一張照片，顯示伊朗軍方持有 SpaceX 的**星鏈**設備，而 SpaceX 日前才否認伊朗曾用星鏈攻擊美軍。**葉門**戰火升溫，婦女與平民的人道處境持續惡化。布蘭特原油約在每桶 89–90 美元。
+### ④ 中東｜艾森科特上任首日誓言擴軍、川普邀訪白宮；納坦雅胡號召抗議；油價跌至 8 月以來低點
+以色列新總理**艾森科特**上任首日承諾**擴大軍隊與後備役規模**，並與前總理**納坦雅胡**會面；納坦雅胡則誓言反擊、號召支持者上街。**川普**祝賀並邀請艾森科特訪問白宮，**義大利外長塔亞尼**也表示盼與以色列新政府開啟「新階段」。加薩居民對新政府的態度是審慎期待混雜懷疑。美伊戰爭降溫的預期讓**布蘭特原油跌至約 82.9 美元（單日約 -8%）**，**WTI 約 77.1 美元**，但 CNBC 分析指出，美國若對伊朗實施**海上封鎖**、德黑蘭石油收入見底，仍可能引發升級。**伊拉克**宣布關閉庫德斯坦地區與伊朗之間的邊境口岸。
 
-來源：[Al Jazeera（艾森科特贏得信任投票）](https://www.aljazeera.com/)、[France 24（納坦雅胡下台）](https://www.france24.com/en/)、[CNBC（艾森科特接任總理）](https://www.cnbc.com/world/)、[France 24（伊朗軍方使用星鏈）](https://www.france24.com/en/)、[Al Jazeera（葉門婦女困境）](https://www.aljazeera.com/)、[HDFC Sky（布蘭特油價）](https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs)
+來源：[France 24（艾森科特誓言擴軍）](https://www.france24.com/en/)、[BBC（川普祝賀艾森科特）](https://www.bbc.co.uk/news/world)、[SCMP（納坦雅胡號召抗議）](https://www.scmp.com/)、[ANSA（塔亞尼盼新階段）](https://www.ansa.it/english/)、[Africanews（加薩居民反應）](https://www.africanews.com/)、[BBC（油價跌至 8 月以來低點）](https://www.bbc.co.uk/news/business)、[The Rio Times（布蘭特、WTI 報價）](https://www.riotimesonline.com/)、[CNBC（美國封鎖伊朗風險）](https://www.cnbc.com/world/)、[France 24（伊拉克封閉對伊朗邊境）](https://www.france24.com/en/)
 
-![拉美與非洲：拉美貨幣走貶、奈洛比恐斷水](s04.png)
+![拉美與非洲：米萊聲望低迷、南非爭取 G20 席位](s04.png)
 
-### ⑤ 拉丁美洲｜拉美股匯雙殺；智利總統卡斯特民調重挫；哥倫比亞總統座機遇襲
-美元走強、風險資產遭拋售，**巴西 Ibovespa 跌 1.86%**，**美元兌雷亞爾升 1.55% 至 5.77**，智利、哥倫比亞披索也同步貶值逾 1%。**智利**極右派總統**卡斯特**因燃料價格上漲與公共支出刪減，民調大幅下滑。**哥倫比亞**總統 **Abelardo de la Espriella** 表示，他的直升機在帕斯托遭無人機攻擊，造成一名女性死亡，他稱之為「恐怖攻擊」。**海地**安全部隊加強掃蕩幫派，數百名居民逃離關鍵路口 Carrefour。
+### ⑤ 拉丁美洲｜米萊進入任期最後一年、不支持率近六成；哥倫比亞空襲擊斃 20 名游擊隊；美國運送逾 5 億美元現金至委內瑞拉
+**阿根廷**總統**米萊**進入任期最後一年，多數民調不支持率逼近或超過 **60%**，一名女子涉嫌在黨內活動中企圖攻擊他而遭拘留。**哥倫比亞**總統 **De la Espriella** 在座機遇襲隔天下令空襲，**擊斃 20 名前 FARC 異議份子**。《衛報》披露，美國在接管委內瑞拉財政後，以飛機運送**超過 5 億美元現金**回委內瑞拉；委內瑞拉北部沿海又發生淺層地震。**巴拉圭**暴風雨至少 11 死。**巴西**眾議院通過對大型科技公司與銀行加稅的法案，**Ibovespa 收約 165,650 點持平、美元兌雷亞爾 5.75**；**墨西哥 IPC 指數跌 2.2%**。
 
-來源：[The Rio Times（拉美股匯行情）](https://www.riotimesonline.com/)、[The Guardian（智利民眾轉向反對卡斯特）](https://www.theguardian.com/world)、[The Guardian（哥倫比亞總統座機遇襲）](https://www.theguardian.com/world)、[The Guardian（海地掃蕩幫派）](https://www.theguardian.com/world)
+來源：[MercoPress（米萊不支持率近六成）](https://en.mercopress.com/)、[MercoPress（女子涉嫌攻擊米萊）](https://en.mercopress.com/)、[The Guardian（哥倫比亞空襲）](https://www.theguardian.com/world)、[The Guardian（美國運現金至委內瑞拉）](https://www.theguardian.com/world)、[MercoPress（巴西科技與銀行稅）](https://en.mercopress.com/)、[The Rio Times（拉美市場行情）](https://www.riotimesonline.com/latin-america-intelligence-brief-friday-december-11-2026/)
 
-### ⑥ 非洲｜奈洛比恐於 2027 年 4 月斷水；奈及利亞 25 名學生遭擄；世衛籲剛果停火抗伊波拉
-**肯亞**首都奈洛比水務局警告，若雨季降雨不足，**2027 年 4 月可能迎來「零水日」**，已開始新一輪限水；肯亞法院也宣告一項美國衛生合作協議無效。**奈及利亞**槍手擄走 **25 名學生**。**世界衛生組織**呼籲**剛果民主共和國**交戰各方停火，以便對抗伊波拉疫情。英國非洲事務部長表示，**蘇丹**戰爭中以飢餓作為武器是「對人性的冒犯」；《衛報》也披露阿聯曾試圖施壓調查蘇丹軍火走私的聯合國調查員。**索馬利亞**拜多阿一帶再度爆發戰鬥。
+### ⑥ 非洲｜南非籲 G20 反對被排除於美國峰會；IMF 施壓塞內加爾；肯亞稀土選美國財團；南蘇丹 870 萬人陷飢荒風險
+下週 G20 將在**邁阿密**召開，**南非**呼籲成員國挑戰美方將其排除在外的決定，強調對話仍有可能。**國際貨幣基金**要求**塞內加爾**先通過 2027 年預算，才能釋出 **22 億美元**貸款。**肯亞**將 Mrima Hill 稀土開發案的優先得標者交給**美國主導的財團**，兩家入圍的中國企業落選。聯合國指出，**南蘇丹**明年青黃不接期將有創紀錄的 **870 萬人**面臨嚴重糧食不安全；**厄利垂亞**強化徵兵，從輟學青年到 70 多歲長者都被鎖定，民眾逃往山區。**波札那**啟用 100MW 太陽能電廠。
 
-來源：[BBC（奈洛比恐斷水）](https://www.bbc.co.uk/news/world)、[The Rio Times（非洲情報簡報：伊波拉停火、奈及利亞綁架、肯亞法院）](https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-10-2026/)、[The Guardian（蘇丹飢餓武器化）](https://www.theguardian.com/world)、[The Guardian（阿聯施壓聯合國調查員）](https://www.theguardian.com/world)、[Al Jazeera（索馬利亞暴力再起）](https://www.aljazeera.com/)
+來源：[Africanews（南非籲 G20）](https://www.africanews.com/)、[Africanews（IMF 施壓塞內加爾）](https://www.africanews.com/)、[SCMP（肯亞稀土選美國財團）](https://www.scmp.com/)、[UN News（南蘇丹飢荒風險）](https://news.un.org/en/)、[BBC（厄利垂亞徵兵）](https://www.bbc.co.uk/news/world)、[Africanews（波札那太陽能電廠）](https://www.africanews.com/)
 
 ## 前十大經濟體總覽
 
 ![前五大經濟體（美、中、德、日、印）](s05.png)
 ![第六至十大經濟體（英、法、義、加、巴）](s06.png)
 
-| # | 經濟體 | 今日焦點（2026-12-11） | 訊號 |
+| # | 經濟體 | 今日焦點（2026-12-12） | 訊號 |
 |---|---|---|---|
-| 1 | 美國 | CPI 3.7%；標普 500 跌 2.91% 收 7,046.57、道瓊跌 3.13% 收 49,148.59；VIX 26.23；撥款今日到期 | 重挫 |
-| 2 | 中國 | 中央經濟工作會議重申降息、維持財政赤字；上證 +0.36% 收 3,652.71；石油需求史上最大降幅 | 寬鬆 |
-| 3 | 德國 | DAX 跌 1.43% 收 25,605.05；梅爾茲「總理危機」延燒 | 承壓 |
-| 4 | 日本 | 日經 225 漲 0.77% 收 59,814.04；研議約 70 兆日圓防衛計畫 | 反彈 |
-| 5 | 印度 | Sensex 跌約 673 點收 83,839.77、Nifty 收 25,719.45；Fed 升息後市場轉弱 | 走弱 |
-| 6 | 英國 | FTSE 100 跌 0.92%；全面禁止厄利垂亞人入境；Gatwick 宣布 70 億英鎊投資 | 偏弱 |
-| 7 | 法國 | CAC 40 跌 1.37%；下修成長預測；馬克宏談 AI 戰爭新時代 | 下修 |
-| 8 | 義大利 | 梅洛尼拒絕歐盟 1.6 兆歐元長期預算，捍衛否決權 | 對抗 |
-| 9 | 加拿大 | 卡尼宣布成立首個海外情報機構，追求戰略自主 | 轉向 |
-| 10 | 巴西 | Ibovespa 跌 1.86% 收約 164,992；美元兌雷亞爾 5.77 | 走貶 |
+| 1 | 美國 | 那指 +1.09% 收 23,587.96、標普 +0.28% 收 7,066.17、道瓊 -0.31% 收 48,993.88；VIX 23.25；Fed 官員警告通膨惡化 | 反彈 |
+| 2 | 中國 | 上證小跌收約 3,629；中國 AI 模型跌出全球前十；美國貿易代表在 G20 前砲轟中國扭曲貿易 | 承壓 |
+| 3 | 德國 | DAX 週五跌 1.13%、全週跌 2.32%；歐股兩週低點、製造業疲弱 | 走弱 |
+| 4 | 日本 | 日經 225 跌 3.76% 收 57,564.61；五年防衛費 66.3 兆日圓；減消費稅案受阻 | 重挫 |
+| 5 | 印度 | Sensex 漲約 765 點收 84,605、Nifty 收 25,922；莫迪訪加拿大 | 抗跌 |
+| 6 | 英國 | 10 月 GDP 零成長；厄利垂亞譴責簽證禁令；入境系統漏洞恐外洩多國領袖護照資料 | 停滯 |
+| 7 | 法國 | 預算攻防與 2027 大選民調牽動公債；前義總理稱法國大選恐成歐盟「末日」 | 震盪 |
+| 8 | 義大利 | 外長塔亞尼盼與以色列新政府開啟新階段；歐盟長期預算仍待 12/17–18 峰會 | 觀望 |
+| 9 | 加拿大 | 迎接莫迪，印加自貿協定在望；美參議員批五角大廈對加姿態 | 轉向 |
+| 10 | 巴西 | Ibovespa 收約 165,650 持平；美元兌雷亞爾 5.75；眾院通過科技與銀行稅 | 持穩 |
 
-**市場快照：** BTC 約 $47,265（24h -5.7%）、ETH 約 $1,460（-3.1%）；布蘭特原油約 $89.6；10 年期美債殖利率 4.93%；美元指數 105.74。
+**市場快照：** BTC 約 $46,689（24h -1.3%）、ETH 約 $1,443（-1.2%）；布蘭特原油約 $82.9（約 -8%）、WTI 約 $77.1；黃金約 $3,742；10 年期美債殖利率 4.88%。
 
 ![今日重點與行動洞察](s07.png)
 
 ## 今日行動洞察
-1. **通膨黏著壓估值**：CPI 3.7% 加上 Fed 鷹派路徑，高估值 AI 與成長股首當其衝，VIX 突破 26 代表波動短期不易平息。
-2. **以色列換相**：艾森科特的大聯盟上台，中東停火談判與荷姆茲海峽、油價風險要重新評估。
-3. **風險資產同步承壓**：美股、比特幣、新興市場貨幣同步下跌，美元走強；週五美國政府能否避免關門是下一個關鍵。
+1. **停火消息壓低油價**：節日停火加上以色列換相，布蘭特跌到 8 月以來低點；但美國對伊朗海上封鎖的風險仍在，油價波動不會就此平息。
+2. **亞股補跌、留意週一**：日經、韓股、澳股週五補跌，週一亞股開盤與下週邁阿密 G20 峰會是下一個觀察點。
+3. **通膨仍是隱憂**：Fed 官員連番鷹派發言，那指雖反彈但仍收週黑，高估值科技股的波動短期不易結束。
 
 ---
 
@@ -95,6 +95,6 @@ aliases:
 
 ☕ 喜歡每天 5:30 的免費全球情報？歡迎請我喝杯咖啡：[Ko-fi ytstories0413](https://ko-fi.com/ytstories0413)｜[Ko-fi slashman413](https://ko-fi.com/slashman413)
 
-📺 影片版：[YouTube @kwc1933 · KWC News](https://www.youtube.com/watch?v=3tIz66nZGtk)
+📺 影片版：[YouTube @kwc1933 · KWC News](https://www.youtube.com/watch?v=tbtmZWDcw68)
 
 *本報告為每日即時新聞彙整，不構成投資建議。*
