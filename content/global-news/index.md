@@ -1,62 +1,62 @@
 ---
-title: "伊朗稱5油輪荷莫茲觸雷、習近平抵邁阿密G20、塞爾維亞爆炸增至14死、日銀將升息｜全球大事件晨報 2026-12-14"
+title: "甘肅地震62死、普丁G20否認入侵遭反駁、伊朗稱襲擊科威特美軍基地、川習會登場｜全球大事件晨報 2026-12-15"
 url: "/global-news/"
-date: 2026-12-14T05:30:00+08:00
+date: 2026-12-15T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-14 全球晨報：伊朗稱 5 艘油輪在荷莫茲海峽觸雷起火、美方否認；習近平抵邁阿密出席 G20、川習第四度會面；塞爾維亞炸藥廠爆炸增至 14 死；印度煤礦爆炸約 40 人受困；日銀將升息至 1.5%；加印完成貿易協定；剛果伊波拉破 1.3 萬例，以及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "荷莫茲海峽", "伊朗", "G20", "川習會", "塞爾維亞", "日銀升息", "前十大經濟體"]
+description: "2026-12-15 全球晨報：G20 邁阿密峰會首日普丁否認入侵烏克蘭遭英德反駁、俄宣布節日停火；中國甘肅 5.8 級地震至少 62 死；伊朗稱襲擊科威特美軍基地、荷莫茲油輪觸雷起火；道瓊重挫近 500 點；日本短觀升至 27；川習會登場，以及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "G20", "川習會", "普丁", "甘肅地震", "伊朗", "日本短觀", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-14/"
+  - "/global-news/2026-12-15/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/IM42W06NIYE" title="2026-12-14 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/iSJXVen5iKU" title="2026-12-15 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 中東航道再度緊繃：**伊朗革命衛隊宣稱 5 艘油輪在荷莫茲海峽觸雷起火**，美方否認並表示護航持續。**習近平週日抵達邁阿密**，**G20 峰會 12/14–15 在川普的 Doral 度假村登場**，將是川習第四度會面。歐洲方面，**塞爾維亞炸藥廠爆炸死亡增至 14 人、近 1,800 人受傷**；亞洲則有**印度西孟加拉邦煤礦爆炸、約 40 名礦工受困**。本週央行週：**日銀預料 12/17–18 升息至 1.5%**、**英國央行料連續第二個月升息**。週末休市，市場數據為 12/11（週五）收盤：**標普 500 收 7,066.17（+0.28%）、那指收 23,587.96（+1.09%）**；比特幣約 47,931 美元（24h +0.1%）。
+> **一句話看今天：** 川普主辦的**邁阿密 G20 峰會**首日火藥味十足：**普丁視訊發言堅稱「俄國沒有入侵烏克蘭」**，英國首相**伯納姆**與德國總理**梅爾茨**當場反駁；俄方同時宣布**耶誕與新年期間停火（川普稱延長至共九天）**。**中國甘肅 5.8 級地震至少 62 死**，**伊朗革命衛隊宣稱襲擊科威特美軍基地**，荷莫茲海峽再傳多艘油輪觸雷起火。週一美股**道瓊重挫近 500 點**，比特幣跌至約 **46,344 美元（24h -3.3%）**。重頭戲**川習會今天（美東 12/15）登場**。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：G20 邁阿密峰會登場、塞爾維亞爆炸死亡增至 14 人](s02.png)
+![北美與歐洲：G20 邁阿密首日交鋒、俄宣布節日停火](s02.png)
 
-### ① 北美｜習近平抵邁阿密、川習第四度會面；共和黨拿下眾院最後兩席；加印完成貿易協定
-**習近平**週日抵達佛州邁阿密，出席 **12/14–15 在川普自家 Trump National Doral 舉行的 G20 峰會**，這將是**川習第四度會面**，白宮已事先降低外界期待。川普也預計在峰會期間**簽署越南貿易協定**。美國國會方面，**共和黨贏得路易斯安那州兩場眾議員決選**，期中選舉後的眾議院席次正式定局。聯邦法官**阻擋川普改建 East Potomac 高爾夫球場**的計畫；CNBC 民調顯示選民最擔心川普政府的**貪腐問題**。北方的**加拿大**總理**卡尼**宣布與**印度**完成貿易協定，**雙邊 95% 貿易的關稅將取消或調降**。
+### ① 北美｜G20 邁阿密首日：川普捍衛關稅、稱「要把伊朗搞定」；道瓊重挫近 500 點
+川普在自家 **Doral 度假村**主持 **G20 開幕**，捍衛全球關稅政策，並宣稱自己已「**解決八場戰爭**」、還要「**把伊朗的事搞定**」；他也揚言，若國防授權法案限制對伊朗作戰經費，將**否決該法案**。與**習近平的雙邊會談排在週二（美東 12/15）**，兩人在峰會上先就「關稅 vs. 開放貿易」各自表態。荷蘭總理**葉騰**準備當面向川普反映美國擬限制 **ASML** 對中出口。美股週一**道瓊下跌近 500 點**，科技與銀行股走弱；盤後 **Oracle 雲端營收大增 80%**、財報優於預期。聖路易聯儲總裁**穆薩勒姆**表示還需要「**再升息幾次**」壓抑通膨。法官**駁回司法部對前 FBI 局長柯米的起訴**；白宮對 Fed 理事**庫克**的聽證會上，司法部其實並未對她立案。加拿大前總理、「**G20 之父**」**保羅·馬丁**辭世，享壽 88 歲。
 
-來源：[SCMP（習近平抵邁阿密）](https://www.scmp.com/)、[NPR（川習 G20 會面）](https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit)、[CNBC（越南貿易協定）](https://www.cnbc.com/world/)、[BBC（共和黨贏路州決選）](https://www.bbc.co.uk/news/world)、[Al Jazeera（法官阻擋高球場計畫）](https://www.aljazeera.com/)、[CNBC（加印貿易協定）](https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html)
+來源：[SCMP（川習各自表態）](https://www.scmp.com/)、[Al Jazeera（川普稱解決八場戰爭）](https://www.aljazeera.com/)、[The Noise（國防法案否決威脅）](https://thenoise.news/daily/2026-12-14)、[CNBC（ASML 出口管制）](https://www.cnbc.com/world/)、[CNBC（道瓊跌近 500 點）](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html)、[CNBC（穆薩勒姆）](https://www.cnbc.com/finance/)、[SCMP（柯米案駁回）](https://www.scmp.com/)、[The Guardian（保羅·馬丁辭世）](https://www.theguardian.com/world)
 
-### ② 歐洲｜塞爾維亞爆炸 14 死；比利時總理請辭；德國數萬人抗議極右執政；法國選戰升溫
-**塞爾維亞**貝爾格勒附近 **Barič 的 Prva Iskra 炸藥廠爆炸**，死亡人數增至 **14 人、近 1,800 人受傷**，數千居民仍無法返家，爆炸原因未明，官方警告勿散播臆測。**比利時**總理**德韋弗**在預算談判破局後請辭。**德國**數萬人上街抗議，因極右派 **AfD 首度在薩克森-安哈特邦執政**，總理**梅爾茨**與該邦新總理就「與俄對話」公開交鋒。**法國** 2027 大選升溫：坎城市長**利斯納爾**首場造勢吸引 **1.5 萬人**，**綠黨**退選改挺**梅蘭雄**。奧地利**維也納**街頭攻擊事件造成 7 人受傷。
+### ② 歐洲｜普丁 G20 否認入侵遭反駁；俄宣布節日停火；英國指控俄網攻能源業；法國政府撐過倒閣
+**普丁**以視訊在 G20 發言，堅稱烏克蘭戰爭「**不是入侵**」並抨擊西方制裁，英國首相**伯納姆**要他「**立刻停止殺戮**」，德國**梅爾茨**、義大利**梅洛尼**也當面反駁；俄外長拉夫羅夫缺席大合照。**俄國防部宣布三段 48 小時的耶誕與新年停火**，川普稱普丁已同意延長至 **12/24–26**，總計約九天。**英國**指控與 FSB 有關的駭客組織對**能源業發動大規模網攻**，首相承諾「強力回應」；投資平台 **AJ Bell** 也遭網攻。**法國**勒科爾尼政府在 2027 年預算案上**撐過兩項不信任動議**。**塞爾維亞** Prva Iskra 炸藥廠爆炸，BBC 衛星分析顯示**逾 2,000 棟建物受損**，蓄意破壞仍未排除。歐盟以**超市駭客攻擊**為由，制裁伊朗革命衛隊網軍單位。
 
-來源：[BBC（塞爾維亞爆炸增至 14 死）](https://www.bbc.co.uk/news/world)、[Al Jazeera（塞爾維亞軍火產業）](https://www.aljazeera.com/)、[BBC（比利時總理請辭）](https://www.bbc.co.uk/news/world)、[Malay Mail（德國反極右示威）](https://www.malaymail.com/news/world/2026/12/13/germany-rocked-by-mass-protests-as-far-right-takes-state-power-for-first-time-since-wwii/247034)、[France 24（利斯納爾造勢）](https://www.france24.com/en/)、[Al Jazeera（綠黨挺梅蘭雄）](https://www.aljazeera.com/)、[SCMP（維也納攻擊）](https://www.scmp.com/)
+來源：[BBC（普丁稱非入侵）](https://www.bbc.co.uk/news/world)、[The Guardian（歐洲領袖反駁普丁）](https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine)、[Axios（停火延長至九天）](https://www.axios.com/world/2026/12/14)、[Xinhua（俄停火、法國倒閣案失敗）](https://english.news.cn/20261214/400a1586fe9245c593f5533d532c34bf/c.html)、[The Guardian（英指控俄網攻能源業）](https://www.theguardian.com/business)、[BBC（塞爾維亞衛星分析）](https://www.bbc.co.uk/news/world)、[Al Jazeera（歐盟制裁伊朗網軍）](https://www.aljazeera.com/)
 
-![亞太與中東：印度煤礦爆炸、伊朗稱 5 艘油輪觸雷](s03.png)
+![亞太與中東：甘肅地震 62 死、伊朗稱襲擊科威特美軍基地](s03.png)
 
-### ③ 亞太｜印度煤礦爆炸約 40 人受困；日銀將升息至 1.5%；澳洲邦代槍擊案屆滿一週年
-**印度西孟加拉邦阿桑索爾**附近、Eastern Coalfields 旗下 **Chinakuri 煤礦**週日發生地下爆炸，**約 40 名礦工受困**（部分媒體稱 60–80 人），救援持續中。**日經**報導，**日本央行將在 12/17–18 會議把政策利率從 1.25% 升至 1.5%**，為今年第三度升息、創 **1995 年以來新高**，並準備在 2027 年續升。**澳洲**邦代海灘光明節槍擊案（15 死）屆滿一年，社會仍在療傷；總理**艾班尼斯**訪美期間會見 OpenAI 執行長。中國方面，**大學畢業生求職難**反映經濟放緩，**10 年期公債殖利率探 1.6% 歷史低點**。
+### ③ 亞太｜甘肅 5.8 級地震至少 62 死；印度煤礦逾 50 人受困；日本短觀升至 27
+**中國甘肅會寧縣**週一清晨 5:13 發生 **5.8 級地震**（USGS 測為 5.4），**至少 62 人死亡、129 人受傷、約 40 人受困**，逾 900 名救援人員在零下低溫中搶救，習近平從邁阿密下令全力救援。**印度西孟加拉邦**煤礦爆炸，**逾 50 名礦工受困**；印度外交部另表示，一艘阿聯酋籍船隻在阿曼外海遇襲，**有印度船員失蹤**。**微軟服務當機**導致印度最大航空公司**取消 287 個航班**。**日本**第四季**短觀大型製造業信心由 24 升至 27**，日銀本週會議料升息；日本年度漢字選出「**嵐**」。**南韓**總統李在明受訪表示，現在可能是「**最便宜的買進韓股時機**」。澳幣跌破 **65 美分**。
 
-來源：[France 24（印度煤礦爆炸）](https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine)、[Straits Times（40 名礦工受困）](https://www.straitstimes.com/asia/south-asia/40-indian-miners-feared-trapped-after-coal-mine-explosion)、[Nikkei Asia（日銀將升息至 1.5%）](https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027)、[BBC（邦代槍擊一週年）](https://www.bbc.co.uk/news/world)、[ABC Australia（艾班尼斯會 OpenAI）](https://www.abc.net.au/news)、[BBC（中國畢業生求職）](https://www.bbc.co.uk/news/world)、[BBVA Research（中國公債殖利率）](https://www.bbvaresearch.com/en/publicaciones/china-economic-outlook-december-2026/)
+來源：[BBC（甘肅地震）](https://www.bbc.co.uk/news/world)、[The Noise（傷亡與救援）](https://thenoise.news/daily/2026-12-14)、[BBC（印度煤礦）](https://www.bbc.co.uk/news/world)、[Al Jazeera（印度船員失蹤）](https://www.aljazeera.com/)、[The Guardian（微軟當機）](https://www.theguardian.com/business)、[Saxo（日本短觀）](https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026)、[CNBC（李在明專訪）](https://www.cnbc.com/world/)、[ABC Australia（澳幣）](https://www.abc.net.au/news)
 
-### ④ 中東｜伊朗稱 5 艘油輪荷莫茲觸雷起火、美方否認；艾森科特宣布調查十月七日失職
-**伊朗革命衛隊海軍**宣稱，自週日凌晨以來 **5 艘油輪在荷莫茲海峽觸雷起火**，並稱事發時有美軍護航；**美方否認伊朗說法**。油價上週剛因和平預期跌至 8 月以來新低，這起事件可能讓本週油價再起波動。**以色列**新總理**艾森科特**宣布本週啟動對 **2023 年 10 月 7 日安全失職的調查**，並預計本月稍晚赴佛州會見川普。BP 等能源公司的「伊朗戰爭意外之財」去向成為投資人焦點。
+### ④ 中東｜伊朗稱襲擊科威特美軍基地；荷莫茲多艘油輪觸雷起火；以色列通過十月七日調查
+**伊朗革命衛隊**宣稱以飛彈與無人機攻擊**科威特 Ali Al Salem 空軍基地**的美軍無人機指揮中心，科威特、卡達與阿拉伯聯盟譴責。伊朗海軍稱**荷莫茲海峽東段又有多艘油輪觸雷起火**（各方說法 4 至 8 艘不等）。葉門**胡塞**無人機攻擊利雅德地標遭攔截，並要求沙烏地**吉達港「立即撤離」**。**油價自四個月低點反彈**；OPEC 秘書長表示有能力應對伊朗與葉門局勢。**以色列**新總理**艾森科特**內閣**通過十月七日攻擊的官方調查**，並將於下週赴海湖莊園會見川普；**摩洛哥任命首位駐以色列大使**。
 
-來源：[CNBC（美方否認伊朗觸雷說法）](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)、[Straits Times（5 艘油輪觸雷）](https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz)、[BBC（油價跌至 8 月來新低）](https://www.bbc.co.uk/news/business)、[SCMP（艾森科特調查十月七日）](https://www.scmp.com/)、[France 24（艾森科特將會川普）](https://www.france24.com/en/)、[CNBC（BP 戰爭意外之財）](https://www.cnbc.com/world/)
+來源：[Xinhua（伊朗稱襲擊科威特基地）](https://english.news.cn/20261214/400a1586fe9245c593f5533d532c34bf/c.html)、[AP（科威特空襲）](https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062)、[Al-Monitor（油輪起火）](https://www.al-monitor.com/originals/2026/12/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines)、[SCMP（胡塞無人機）](https://www.scmp.com/)、[CNBC（油價反彈）](https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html)、[Al Jazeera（OPEC）](https://www.aljazeera.com/)、[BBC（十月七日調查）](https://www.bbc.co.uk/news/world)、[Axios（艾森科特會川普）](https://www.axios.com/world/2026/12/14)、[France 24（摩洛哥大使）](https://www.france24.com/en/)
 
-![拉美與非洲：英阿福克蘭石油對峙、剛果伊波拉破 1.3 萬例](s04.png)
+![拉美與非洲：哥倫比亞暴力、奈及利亞衝突、歐盟制裁盧安達](s04.png)
 
-### ⑤ 拉丁美洲｜英國擬反制阿根廷福克蘭石油制裁；哥倫比亞空襲 20 名 FARC 殘部；智利總統聲望重挫
-**阿根廷**總統**米萊**就**福克蘭群島石油開發**祭出制裁，**英國政府正研擬反制措施**；阿根廷也因福克蘭貨輪航程爭議**撤換駐智利大使**。**哥倫比亞**總統表示空襲武裝營地，**擊斃 20 名 FARC 異議份子**，前一天他才宣稱座機遭無人機攻擊未遂。**智利**極右派總統**卡斯特**因油價上漲與支出削減，民調重挫。美國接管**委內瑞拉**財政後，已運送逾 5 億美元現金至當地。**巴西**南部外海漁船沉沒，10 人獲救、15 人失蹤。
+### ⑤ 拉丁美洲｜哥倫比亞週末暴力 19 死；亞馬遜領袖拉奧尼辭世；盧拉 G20 痛批貿易壁壘
+**哥倫比亞**考卡省 Padilla 發生槍擊，**至少 13 人死亡**，週末各地暴力共 **19 人喪生**，游擊隊報復右派總統**德拉埃斯普列亞**的強硬路線。**巴西**最受尊敬的亞馬遜原住民領袖**拉奧尼**辭世，享壽約 94 歲。**盧拉**在 G20 發表強硬演說，抨擊貿易壁壘與國際機構失靈，呼應中國、駁斥美方「產能過剩」議程；**墨西哥**則避免正面衝突。**阿根廷**反貪檢察單位上訴，要求重啟 **$LIBRA 加密幣案**並調查米萊角色。另據《紐約時報》報導，美國向**古巴**領導層提出「流亡土耳其或面臨入侵」的選項。
 
-來源：[MercoPress（英國擬反制阿根廷）](https://en.mercopress.com/)、[MercoPress（撤換駐智利大使）](https://en.mercopress.com/)、[The Guardian（哥倫比亞空襲）](https://www.theguardian.com/world)、[The Guardian（智利卡斯特聲望）](https://www.theguardian.com/world)、[The Guardian（美運現金至委內瑞拉）](https://www.theguardian.com/world)、[MercoPress（巴西漁船沉沒）](https://en.mercopress.com/)
+來源：[BBC（哥倫比亞 13 死）](https://www.bbc.co.uk/news/world)、[SCMP（週末 19 死）](https://www.scmp.com/)、[France 24（拉奧尼辭世）](https://www.france24.com/en/)、[SCMP（盧拉 G20 演說）](https://www.scmp.com/)、[MercoPress（$LIBRA 案）](https://en.mercopress.com/)、[MercoPress（古巴流亡提議）](https://en.mercopress.com/)
 
-### ⑥ 非洲｜剛果伊波拉破 1.3 萬例；提努布促南非遏止排外攻擊；索馬利亞國家航空 35 年後復飛
-**剛果民主共和國**史上最嚴重的**伊波拉疫情確診突破 13,000 例、近 6,500 人死亡**，東部戰火阻礙防疫。**奈及利亞**總統**提努布**敦促**南非**採取行動遏止**排外攻擊**；南非執政黨 **ANC** 則警告駐外大使，勿私下推動與美國 **310 億美元礦產與 LNG 合作案**。**索馬利亞**睽違 **35 年重啟國家航空**。英國對**厄利垂亞**實施全面簽證禁令引發外交衝突；**蘇丹**戰爭中「以飢餓為武器」遭英國譴責。
+### ⑥ 非洲｜奈及利亞成全球第二致命衝突國；歐盟制裁盧安達礦業首長；蘇丹藍尼羅州 25 萬人流離
+新報告指**奈及利亞**已成為**僅次於烏克蘭的全球第二致命衝突國**，聖戰組織與盜匪暴力持續，2027 年 1 月大選前安全堪憂。**歐盟**因剛果東部叛軍佔領區礦產走私，**制裁盧安達礦業委員會首長**。**蘇丹藍尼羅州**今年已有**逾 25.7 萬人流離失所**，半數為兒童；喀土穆遭自殺無人機攻擊。**南非**去年主辦 G20 卻遭川普排除在邁阿密峰會之外，非洲聯盟的角色受關注。**索馬利亞航空**睽違 35 年復飛；**蒲隆地**逾 200 萬兒童受聖嬰現象洪災威脅。
 
-來源：[UN News（伊波拉破 1.3 萬）](https://news.un.org/en/)、[Citi Newsroom（提努布促南非）](https://citinewsroom.com/2026/12/tinubu-urges-south-africa-to-act-against-xenophobic-attacks/)、[Nairametrics（ANC 警告大使）](https://nairametrics.com/2026/12/13/anc-warns-ambassadors-over-south-africas-31bn-us-minerals-and-lng-proposal/)、[Al Jazeera（索馬利亞國家航空）](https://www.aljazeera.com/)、[The Guardian（厄利垂亞簽證禁令）](https://www.theguardian.com/world)、[The Guardian（蘇丹飢餓武器化）](https://www.theguardian.com/world)
+來源：[BBC（奈及利亞報告）](https://www.bbc.co.uk/news/world)、[France 24（歐盟制裁盧安達）](https://www.france24.com/en/)、[UN News（蘇丹藍尼羅）](https://news.un.org/en/)、[AllAfrica（喀土穆無人機）](https://allafrica.com/)、[AllAfrica / RFI（非洲與 G20）](https://allafrica.com/)、[The Guardian（索馬利亞航空）](https://www.theguardian.com/world)、[UN News（蒲隆地）](https://news.un.org/en/)
 
 ## 前十大經濟體總覽
 
@@ -64,31 +64,31 @@ aliases:
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 1 | 美國 | 標普 7,066.17（週五 +0.28%）| 主辦 G20；Fed 上週升息一碼，古爾斯比憂通膨惡化 |
-| 2 | 中國 | 上證 3,615（週五 -1.02%）| 習近平赴 G20；10 年期公債殖利率探 1.6% 低點 |
-| 3 | 德國 | 極右首掌邦政府 | AfD 執政薩克森-安哈特邦引爆示威；車業低迷、軍工搶人 |
-| 4 | 日本 | 利率 1.25% → 1.5%（預期）| 日銀 12/17–18 會議預料升息，創 1995 年來新高 |
-| 5 | 印度 | 95% 雙邊關稅減免 | 與加拿大完成貿易協定；西孟加拉煤礦爆炸 |
+| 1 | 美國 | 道瓊週一跌近 500 點 | 主辦 G20；穆薩勒姆稱還需再升息幾次；Oracle 雲端營收 +80% |
+| 2 | 中國 | 甘肅地震 62 死 | 習近平 G20 警告保護主義；川習會週二登場；本週公布 11 月經濟數據 |
+| 3 | 德國 | G20 反駁普丁 | 梅爾茨與英、義領袖駁斥「沒有入侵」說法 |
+| 4 | 日本 | 短觀 24 → 27 | 大型製造業信心升溫；日銀本週會議料升息 |
+| 5 | 印度 | 煤礦逾 50 人受困 | 微軟當機致 287 航班取消；福斯 12.5 億美元稅務上訴敗訴 |
 
 ![第六至第十大經濟體（英、法、義、加、巴）](s06.png)
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 6 | 英國 | 英國央行料再升息 | 10 月 GDP 停滯；國防支出拚 2035 年達 GDP 3.5%；擬反制阿根廷 |
-| 7 | 法國 | 1.5 萬人造勢 | 利斯納爾參選；綠黨改挺梅蘭雄 |
-| 8 | 義大利 | 反政府示威 | 物價與薪資停滯，示威要求梅洛尼下台；反對歐盟 1.6 兆歐元預算案 |
-| 9 | 加拿大 | 加印 FTA | 卡尼宣布對印貿易協定；成立首個海外情報局 |
-| 10 | 巴西 | Selic 13.75% | 央行按兵不動；國會通過盧拉撙節方案 |
+| 6 | 英國 | BP 36 億美元出售北海業務 | 結束 60 年北海生產；指控俄網攻能源業；英國央行本週利率決議 |
+| 7 | 法國 | 兩項不信任案失敗 | 2027 預算以 49.3 條強推；公共債務約 GDP 120% |
+| 8 | 義大利 | 反對禁止俄國遊客 | 梅洛尼 G20 當面質問普丁；外長塔亞尼反對歐盟禁令 |
+| 9 | 加拿大 | 「G20 之父」辭世 | 前總理保羅·馬丁享壽 88 歲 |
+| 10 | 巴西 | 盧拉抨擊貿易壁壘 | G20 演說呼應中國；原住民領袖拉奧尼辭世 |
 
 ## 本週行動洞察
 
-![總結：本週三大看點 G20、日銀、英國央行](s07.png)
+![總結：本週三大看點 川習會、伊朗戰火、央行週](s07.png)
 
-1. **邁阿密 G20 川習會（12/14–15）**：關注美中關稅休戰能否延長、越南貿易協定簽署。
-2. **荷莫茲觸雷消息**：美伊說法分歧，油價上週剛跌至 8 月來低點，本週恐再起波動。
-3. **央行週**：日銀（12/17–18）預料升息至 1.5%、英國央行可能連續第二個月升息，留意日圓與亞股波動。
+1. **川習會（美東 12/15）**：關注關稅休戰能否延長、ASML 等出口管制是否鬆動。
+2. **伊朗戰火外溢**：科威特基地遇襲、荷莫茲油輪起火，油價已自四個月低點反彈，留意能源與航運股。
+3. **央行週**：日銀（12/17–18）料升息、英國央行利率決議；Fed 官員持續放鷹，風險資產波動加大。
 
-> 本文為每日即時新聞彙整，不構成投資建議。市場數據為 2026-12-11（週五）收盤。
+> 本文為每日即時新聞彙整，不構成投資建議。市場數據為 2026-12-14（週一）美股收盤與當日報導。
 
 ---
 
@@ -98,4 +98,4 @@ aliases:
 - 👉 [Gumroad 數位商品專區（自動化工作流／AI 提示詞庫／開發模板）](https://slashmaster6.gumroad.com/)
 - 🧰 [SlashmanTools 免費線上工具箱](https://slashmantools.us/)
 - ☕ 支持每日晨報：[Ko-fi（ytstories0413）](https://ko-fi.com/ytstories0413)｜[Ko-fi（slashman413）](https://ko-fi.com/slashman413)
-- 📺 YouTube 影片：[https://www.youtube.com/watch?v=IM42W06NIYE](https://www.youtube.com/watch?v=IM42W06NIYE)
+- 📺 YouTube 影片：[https://www.youtube.com/watch?v=iSJXVen5iKU](https://www.youtube.com/watch?v=iSJXVen5iKU)
