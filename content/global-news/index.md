@@ -1,62 +1,62 @@
 ---
-title: "G20多拉爾宣言巴西缺席、道瓊重挫近800點抹去今年漲幅、俄烏千人換俘、中國11月數據疲軟｜全球大事件晨報 2026-12-16"
+title: "印歐簽署自貿協定、以軍誤擊聯合國維和4死、俄烏史上最大換俘、日銀升息在即｜全球大事件晨報 2026-12-17"
 url: "/global-news/"
-date: 2026-12-16T05:30:00+08:00
+date: 2026-12-17T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-16 全球晨報：G20 邁阿密峰會閉幕發表多拉爾宣言，強調荷莫茲航行自由但未提烏克蘭、巴西拒簽；川習晚宴登場；道瓊受輝達醜聞拖累重挫近 800 點抹去今年漲幅；俄烏最大規模換俘；中國 11 月零售僅增 0.5%；日銀料升息至 1.5%，以及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "G20", "多拉爾宣言", "川習會", "道瓊", "輝達", "俄烏換俘", "中國經濟", "日銀升息", "前十大經濟體"]
+description: "2026-12-17 全球晨報：印度與歐盟正式簽署自由貿易協定；以色列砲彈誤擊敘利亞聯合國哨所，4 名維和人員喪生；俄烏在白俄羅斯連兩天各換約千名戰俘；道瓊止跌反彈但銀行股陷熊市；日銀料升息至 1.5%；以及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "印歐自貿協定", "聯合國維和", "俄烏換俘", "道瓊", "日銀升息", "習近平", "巴西央行", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-16/"
+  - "/global-news/2026-12-17/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/m1WaSzTQj-o" title="2026-12-16 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/SeDKjrTaUAw" title="2026-12-17 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 川普主辦的**邁阿密 G20 峰會閉幕**，發表「**多拉爾宣言（Doral Declaration）**」，強調**荷莫茲海峽、曼德海峽與黑海航行自由**，但**未提烏克蘭**，**巴西拒簽**。**川習晚宴會談**登場，美中關稅休戰 **2027/1/10 到期**。週二美股受**輝達醜聞**拖累，**道瓊重挫近 800 點（約 -1.6%）、抹去今年全部漲幅**，S&P 500 跌約 1.3%。**俄烏在白俄羅斯各釋放 500 名戰俘**，為開戰以來最大規模換俘。**中國 11 月零售銷售僅增 0.5%**，數據全面不如預期。比特幣約 **45,220 美元（24h -2.5%）**。
+> **一句話看今天：** **印度與歐盟在布魯塞爾正式簽署自由貿易協定**，串連近 20 億人口市場。**以色列砲彈誤擊敘利亞南部聯合國哨所，4 名尼泊爾籍維和人員喪生**，以方稱「無意」並下令調查。**俄烏在白俄羅斯連續兩天各交換約 1,000 名戰俘**，美國特使威特科夫與庫許納到場見證，為開戰以來最大規模換俘。週三美股**道瓊上漲約 200 點、終止五連跌**，但銀行股創紀錄連跌陷入熊市。**日本央行 12/17–18 開會，市場預期升息至 1.5%、創 31 年新高**。比特幣約 **43,970 美元（24h -2.8%）**。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：G20 閉幕宣言避談烏克蘭、俄烏千人換俘](s02.png)
+![北美與歐洲：道瓊止跌反彈、俄烏大換俘](s02.png)
 
-### ① 北美｜G20 發表多拉爾宣言、巴西缺席；道瓊重挫近 800 點抹去今年漲幅
-G20 領袖在 Doral 通過白宮主導的「**多拉爾宣言**」，主打「回歸基本面」：減少管制、擴大能源供給、**技術中立的能源政策**與 AI 驅動成長，並點名荷莫茲海峽、黑海航行自由攸關全球成長；**美方推動放寬 WTO 規則的條文最終被拿掉**。**沙烏地確定主辦 2030 年 G20**。川普表示美國「完全拒絕」全球過度監管 AI，但願與中國討論 AI 護欄；並稱**土耳其採購 F-35「已準備就緒」**。美國先後與**越南**、**印度**簽署貿易協議。週二美股受**輝達執行長醜聞**持續發酵拖累，**道瓊跌近 800 點、抹去 2026 年漲幅**；**紐約聯儲主席威廉斯**稱 AI 推升物價，Fed 仍需續升息。川普同意 1 月 19 日起就**控告 BBC 誹謗案**宣誓作證。
+### ① 北美｜道瓊止跌反彈、銀行股陷熊市；最高法院受理川普上訴；加拿大指伊朗涉槍擊案
+週三美股科技股反彈，**道瓊上漲約 200 點，終止五連跌**，S&P 500 守住今年漲幅；但兩檔銀行 ETF **連跌 12 個交易日**，殖利率曲線趨平與資安風險讓**銀行類股陷入熊市**。聯準會 12/9 已**升息一碼至 4.00%–4.25%**。**美國最高法院同意審理川普對作家卡羅爾 8,300 萬美元誹謗判決的上訴**。多州**起訴 OpenAI、Anthropic 與 Google**，要求 AI 業者為模型造成的傷害負責；**Google 同意支付 10 億美元**與 FTC 和解。北邊的**加拿大情報局（CSIS）局長**表示，多倫多**猶太會堂與美國領事館遭槍擊**的案件「具有伊朗的特徵」，很可能是伊朗雇用的犯罪網絡所為。
 
-來源：[Al Jazeera（G20 直播、多拉爾宣言）](https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2)、[SCMP（宣言巴西缺席、WTO 條文刪除）](https://www.scmp.com/)、[CNBC（道瓊跌近 800 點）](https://www.cnbc.com/world/)、[CNBC（威廉斯）](https://www.cnbc.com/finance/)、[Al Jazeera（川習第四度會面）](https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer)、[BBC（川普作證）](https://www.bbc.co.uk/news/world)
+來源：[CNBC（道瓊止跌）](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html)、[CNBC（銀行股熊市）](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html)、[Federal Reserve（FOMC 聲明）](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)、[BBC（最高法院）](https://www.bbc.co.uk/news/articles/c52e8997z3zwo)、[BBC（各州告 AI 公司）](https://www.bbc.co.uk/news/articles/c3pw4glkp202o)、[CNBC（Google 和解）](https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html)、[The Guardian（加拿大情報）](https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china)
 
-### ② 歐洲｜俄烏最大規模換俘；澤倫斯基：戰爭結束願下台；德國極右州長推「再移民」
-在美國與阿聯斡旋下，**俄烏在白俄羅斯各釋放 500 名戰俘**（共 1,000 人），為開戰以來最大一次換俘的第一階段。**澤倫斯基**接受路透專訪表示，**若俄國結束戰爭，他願意下台**；他週三將赴巴黎與馬克宏洽談新型防空系統。德國總理**梅爾茨**呼籲俄國展開「全面和談」，並稱在莫斯科上談判桌前將持續加壓；G20 宣言未提烏克蘭也引發歐洲批評。**德國薩克森-安哈特邦**極右 AfD 州長**西格蒙德**在首場施政演說宣布設立「**再移民**」辦公室。**歐洲部長投票**推動不依賴 NASA 與 SpaceX 的**自主載人太空計畫**；**特斯拉輔助駕駛**獲全歐盟核准。
+### ② 歐洲｜俄烏史上最大換俘；澤倫斯基赴巴黎商議反彈道防空；塞爾維亞軍火廠爆炸 14 死
+**俄烏在白俄羅斯連續第二天各交換約 1,000 名戰俘**，美國特使**威特科夫與庫許納**到場見證並稱是「突破」。**澤倫斯基**在 G20 後轉往巴黎，出席馬克宏主持的**反彈道飛彈聯盟會議**，推進歐洲支持的 **Freyja 反彈道防空計畫**，並批評美方飛彈交付延誤。歐盟峰會領袖批評普丁在 G20 的發言「荒謬」。**塞爾維亞貝爾格勒近郊 Barič 軍火廠 12/12 爆炸**，死亡增至至少 14 人、逾 1,800 人受傷，災民面臨入冬無家可歸。
 
-來源：[BBC（換俘、AfD、歐洲太空計畫）](https://www.bbc.co.uk/news/world)、[France 24（澤倫斯基願下台）](https://www.france24.com/en/)、[AP（巴黎防空會談）](https://apnews.com/article/france-ukraine-russia-fire-point-freya-patriots-9de3e5c13e5d27941cb69022f808f208)、[US News / Reuters（梅爾茨促和談）](https://www.usnews.com/news/world/articles/2026-12-15/germanys-merz-calls-for-comprehensive-talks-over-peace-in-ukraine)、[The Guardian（宣言未提烏克蘭）](https://www.theguardian.com/world/2026/dec/15/all)、[BBC Business（特斯拉）](https://www.bbc.co.uk/news/business)
+來源：[BBC（換俘）](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o)、[US News / Reuters（第二天換俘）](https://www.usnews.com/news/world/articles/2026-12-16/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap)、[Élysée（反彈道聯盟會議）](https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting)、[Euronews（歐盟峰會、塞爾維亞）](https://www.euronews.com/2026/12/16)、[Wikipedia（Barič 爆炸）](https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions)
 
-![亞太與中東：中國 11 月數據疲軟、胡塞飛彈射向利雅德](s03.png)
+![亞太與中東：習近平離美返國、以軍誤擊聯合國哨所](s03.png)
 
-### ③ 亞太｜中國 11 月數據全面疲軟；日銀週五料升息至 1.5%；印度貿易逆差創新高
-**中國 11 月零售銷售年增僅 0.5%**（預期 0.8%），**工業生產增 4.6%**，**1–11 月固定資產投資年減 8.9%**，房地產活動跌幅尤其明顯；中國 10 年期公債殖利率跌至約 **1.5%** 的歷史低點，市場押注通縮。**習近平與日本首相高市早苗**在 G20 罕見面對面交談約 90 秒。**日本央行**12/17–18 會議**料將利率由 1.25% 升至 1.5%**，為今年第三次升息。**印度 11 月商品貿易逆差創 496 億美元新高**，原油與黃金進口大增。台灣**聯發科、世芯、創意**11 月營收同創新高，ASIC 訂單強勁；澳股連四跌。
+### ③ 亞太｜印歐簽自貿協定；習近平 G20 後返國；日銀料升息至 31 年高點；澳紐網攻潮
+**印度與歐盟在布魯塞爾簽署自由貿易協定**，莫迪隨後與歐盟領袖晚宴。**習近平**在川普的 Doral 度假村與川普晚宴後搭機返國，分析認為他「維持了與川普的良好氛圍」；中國**1–11 月貨物貿易順差達 1.16 兆美元**。**日本央行 12/17–18 會議**，日本時報指其將升息至 **1.5%、31 年新高**；首相**高市早苗**在邁阿密與川普會談，說明日本安保政策修訂。**澳洲 Woolworths** 遭網攻、警方已介入；**紐西蘭政府首度建議民眾囤積三天物資**以因應網攻潮。印度 Sensex 週三跌 1.09%，11 月失業率降至 4.7%。
 
-來源：[CNBC（中國 11 月數據）](https://www.cnbc.com/finance/)、[Asianomist（亞洲經濟簡報 12/16）](https://asianomist.com/article/the-brief-2026-12-16)、[Asianomist（12/15）](https://asianomist.com/article/the-brief-2026-12-15)、[SCMP（習近平與高市）](https://www.scmp.com/)、[Bloomberg（日銀升息預期）](https://www.bloomberg.com/news/articles/2026-12-14/boj-set-to-cap-historic-year-of-rate-hikes-with-more-to-come)、[ABC Australia（澳股）](https://www.abc.net.au/news)
+來源：[Euronews（印歐 FTA）](https://www.euronews.com/2026/12/16/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down)、[SCMP（習近平返國）](https://www.scmp.com/news/us/diplomacy/article/3378376/xi-jinping-leaves-china-miami-g20-summit-concludes)、[Japan Times（日銀升息預期）](https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/)、[ABC Australia（Woolworths）](https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074)、[The Guardian（紐西蘭囤貨建議）](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks)、[Flash Finance（印度市場）](https://flashfinance.news/article/5237-india-business-brief-top-headlines-for-december-16-2026)
 
-### ④ 中東｜沙烏地攔截胡塞射向利雅德的飛彈；荷莫茲再有油輪遇襲；伊朗稱封鎖下仍在賣油
-**沙烏地**表示攔截葉門**胡塞**射向**利雅德**的飛彈與多架無人機，胡塞宣稱對沙國發動六波攻擊。英國海事監測稱**荷莫茲海峽兩艘油輪週一晚間相隔數分鐘遇襲**，卡達一艘 LNG 運輸船亦遭不明物體擊中；IMO 統計至 12/15 已確認 **163 起事件、27 名船員死亡**。伊朗代理石油部長稱**在美國海上封鎖下仍持續出口原油**，與美財長貝森特說法矛盾。川普確認將接待以色列新總理**艾森科特**。加薩兩名嬰兒**死於失溫**，人道援助仍受阻。
+### ④ 中東｜以軍砲彈誤擊聯合國哨所 4 維和喪生；教宗關切加薩；五角大廈首度批准伊朗戰爭拒服役
+以色列軍方一枚砲彈擊中**敘利亞南部聯合國設施**，**4 名尼泊爾籍維和人員喪生**、另有約 10 名聯合國人員受傷；以方稱為「無意」，以色列總理**艾森科特**表示遺憾並下令調查，大馬士革則強烈譴責。事件也凸顯以軍在 1974 年協議設立的緩衝區駐軍爭議。**教宗良十四世**致電以色列總統赫佐格，表達對加薩與西岸的關切。**五角大廈批准伊朗戰爭以來首宗「良心拒服兵役」退伍**；CPJ 報告指以色列為 2026 年全球第二大監禁記者國。
 
-來源：[AP（胡塞攻擊利雅德）](https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60)、[Al Jazeera（伊朗戰爭直播）](https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks)、[IMO（荷莫茲事件統計）](https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx)、[Indian Express（伊朗石油出口）](https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-modi-trade-deal-tariffs-gulf-attack-strait-of-hormuz-shipping-oil-prices-today-11005832/)、[Al Jazeera（艾森科特、加薩）](https://www.aljazeera.com/)
+來源：[CNN（維和人員喪生）](https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl)、[Al Jazeera（事件整理）](https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria)、[NYT（艾森科特下令調查）](https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html)、[Al Jazeera（教宗）](https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president)、[Al Jazeera（拒服役）](https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war)
 
-![拉美與非洲：委內瑞拉特赦、海地掃黑、南非司法里程碑](s04.png)
+![拉美與非洲：古巴釋放囚犯、肯亞炭疽、烏干達撤軍](s04.png)
 
-### ⑤ 拉丁美洲｜委內瑞拉特赦逾千人；海地掃黑行動近 300 死；盧拉批 G20 漠視氣候
-**委內瑞拉**代總統**羅德里奎茲**宣布特赦約 **1,200 名**與政治衝突相關人士，數小時內已有逾 141 名政治犯獲釋，美國國務卿盧比歐表示歡迎。**海地**與薩爾瓦多軍隊在太子港 Carrefour 區聯合掃蕩幫派，**近 300 人死亡**，聯合國人權事務高級專員要求調查。**巴西總統盧拉**批評本屆 G20 是近 20 年來**首次把氣候議題排除在外**，巴西也未簽署宣言；他邀請阿根廷多位前總統出席就職典禮，卻未邀米萊。**智利**總統卡斯特當選滿週年，支持度僅 22%，經濟陷入技術性衰退。
+### ⑤ 拉丁美洲｜古巴聖誕前特赦 709 人；巴西央行轉鴿；阿根廷向智利認錯麥哲倫海峽用詞
+**古巴**在美國施壓下宣布聖誕節前**特赦 709 名囚犯**，但官方未說明是否包含政治犯，反對派媒體稱目前僅少數人獲釋。**巴西央行**維持 Selic 利率 **13.75%**，最新會議紀錄口吻軟化，市場預期利率將轉向下行；巴西先前拒簽 G20 宣言。**巴西與印度**慶祝建交 80 週年，2025 年雙邊貿易成長 25.4% 至 152 億美元。外交照會曝光，**阿根廷曾向智利承認**國防法令稱麥哲倫海峽「共同控制」是錯誤用詞。
 
-來源：[The Guardian（委內瑞拉特赦）](https://www.theguardian.com/world)、[BBC（海地）](https://www.bbc.co.uk/news/world)、[Al Jazeera（盧拉批氣候）](https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2)、[MercoPress（盧拉就職邀請、智利）](https://en.mercopress.com/)、[UN News（拉美兒童凶殺率）](https://news.un.org/en/)
+來源：[BBC（古巴）](https://www.bbc.co.uk/news/articles/cqvg200n0877o)、[MercoPress（古巴特赦 709 人）](https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure)、[Valor International（巴西央行）](https://valorinternational.globo.com/markets/news/2026/12/16/market-sees-lower-rates-on-horizon-as-central-bank-softens-stance.ghtml)、[Agência Brasil（Selic 13.75%）](https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazils-central-bank-keeps-benchmark-interest-rate-1375-year)、[MercoPress（巴印、麥哲倫海峽）](https://en.mercopress.com/)
 
-### ⑥ 非洲｜南非憲法法院推翻強暴法漏洞；比利時搜查剛果總統親屬；衣索比亞債務重組過關
-**南非憲法法院**裁定，被告以「真誠但不合理地相信對方同意」脫罪的**強暴法漏洞違憲**，被視為性暴力受害者的里程碑判決。**比利時**證實搜查與**剛果民主共和國總統齊塞克迪**九名親屬有關的住所，涉嫌洗錢。**迦納**國會再度通過修正版反 LGBTQ 法案。**衣索比亞**取得 **98.4% 債權人支持**，完成 10 億美元歐洲債券重組。**馬拉威**燃料與外匯危機加劇；G20 宣言亦提及剛果**伊波拉疫情**。聯合國網路治理論壇在**奈洛比**開幕，古特瑞斯警告 AI 發展已超越規則。
+### ⑥ 非洲｜肯亞炭疽河馬肉 5 死；烏干達 2027 年 8 月前撤出索馬利亞；辛巴威 200 萬人缺糧
+**肯亞基利菲郡 5 人食用染炭疽的河馬肉身亡**、23 人住院，當局實施檢疫並呼籲勿在家宰殺牲畜。**烏干達**軍事首長表示，將在 **2027 年 8 月前撤出索馬利亞全部部隊**。**辛巴威**政府稱即使全國穀物預估過剩，**約 200 萬農村人口**明年 1–3 月仍將面臨糧食短缺。**英國制裁 4 名南蘇丹人士**，指其助長暴力與動盪；英國外交官也呼籲公開聯合國關於阿聯在蘇丹內戰角色的報告。
 
-來源：[BBC（南非判決、比利時搜查）](https://www.bbc.co.uk/news/world)、[AllAfrica（迦納、衣索比亞、馬拉威）](https://allafrica.com/)、[UN News（奈洛比網路論壇）](https://news.un.org/en/)、[Al Jazeera（宣言提及伊波拉）](https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2)
+來源：[BBC（肯亞炭疽）](https://www.bbc.co.uk/news/articles/c6205rz9np0ro)、[SCMP（肯亞）](https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat)、[AllAfrica（烏干達撤軍）](https://allafrica.com/stories/202612160556.html)、[AllAfrica（辛巴威）](https://allafrica.com/stories/202612160073.html)、[AllAfrica（南蘇丹制裁）](https://allafrica.com/stories/202612160345.html)
 
 ## 前十大經濟體總覽
 
@@ -64,31 +64,31 @@ G20 領袖在 Doral 通過白宮主導的「**多拉爾宣言**」，主打「�
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 1 | 美國 | 道瓊約 -1.6%，抹去今年漲幅 | 輝達醜聞拖累；紐約聯儲威廉斯稱需續升息；與越南、印度簽貿易協議 |
-| 2 | 中國 | 11 月零售 +0.5% | 工業 +4.6%、1–11 月固投 -8.9%；10 年債殖利率約 1.5%；川習晚宴，休戰 1/10 到期 |
-| 3 | 德國 | 梅爾茨促全面和談 | 對俄持續加壓；薩克森-安哈特 AfD 州長設「再移民」辦公室 |
-| 4 | 日本 | 日銀料升至 1.5% | 12/18 料今年第三次升息；習近平與高市早苗 G20 交談 90 秒 |
-| 5 | 印度 | 美印 5,000 億美元臨時協議 | 印度承諾降低美國工業品關稅；11 月貿易逆差創 496 億美元新高 |
+| 1 | 美國 | 道瓊 +約 200 點 | 終止五連跌；銀行股連跌 12 日陷熊市；聯準會利率 4.00%–4.25% |
+| 2 | 中國 | 1–11 月順差 1.16 兆美元 | 習近平 G20 後返國，川習維持良好互動；歐洲對產能過剩不滿 |
+| 3 | 德國 | 電力稅全面減免 | 執政聯盟達成協議；12 月企業活動增幅低於預期；薩克森-安哈特邦議會推動退出公共廣播協議 |
+| 4 | 日本 | 日銀料升至 1.5% | 12/17–18 會議，料創 31 年新高；高市早苗與川普會談安保政策 |
+| 5 | 印度 | 印歐 FTA 簽署 | Sensex -1.09%；11 月失業率 4.7%；對中國銅纜課徵五年反傾銷稅 |
 
 ![第六至第十大經濟體（英、法、義、加、巴）](s06.png)
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 6 | 英國 | 實質薪資零成長 | 常規薪資增 3.4% 追不上通膨、失業率上升；英國央行本週料升息；FCA 撤回 91 億英鎊車貸賠償方案 |
-| 7 | 法國 | Meta 遭罰 2.75 億歐元 | 濫用線上廣告支配地位；歐盟准法國禁止 15 歲以下使用社群媒體 |
-| 8 | 義大利 | 軍購案逾 450 億歐元 | 梅洛尼任內國防採購大增；傳最快 1 月訪問中國 |
-| 9 | 加拿大 | 美加談判「原地踏步」 | 卡尼：不接受壞協議、還需幾輪談判；警告 AI 危機 |
-| 10 | 巴西 | 未簽 G20 宣言 | 盧拉批峰會排除氣候議題；1 月展開第四任期 |
+| 6 | 英國 | 11 月 CPI 3.6% | 燃油降價抵銷食品漲價；英國央行本週決策 |
+| 7 | 法國 | 反彈道飛彈聯盟 | 馬克宏接見澤倫斯基；法院排定勒龐挪用公款上訴宣判時程 |
+| 8 | 義大利 | Stellantis 米蘭股價 -9% | 傳延後支付供應商款項至 2027 年，Melfi 與 Mirafiori 停產 |
+| 9 | 加拿大 | 情報指向伊朗 | CSIS：多倫多猶太會堂與美領館槍擊具伊朗特徵；中俄干預亦列威脅 |
+| 10 | 巴西 | Selic 13.75% | 央行轉鴿，市場預期降息；巴印建交 80 週年 |
 
 ## 本週行動洞察
 
-![總結：本週三大看點 川習會結果、央行週、荷莫茲](s07.png)
+![總結：本週三大看點 日銀升息、印歐自貿、中東衝突](s07.png)
 
-1. **川習會結果**：美中關稅休戰 2027/1/10 到期，關注是否延長、出口管制與 AI 護欄合作細節。
-2. **央行週 + 美股修正**：日銀（12/18）、英國央行料升息，Fed 官員持續放鷹；輝達醜聞讓 AI 權值股波動加劇，預測市場看 S&P 500 年線收紅機率降至約七成。
-3. **荷莫茲油輪安全**：G20 宣言首度點名航行自由，但油輪遇襲仍頻傳，留意油價、航運與保險成本。
+1. **日銀週五決策**：若升至 1.5%，日圓與全球套利交易可能再起波動，留意亞股與美債殖利率。
+2. **印歐自貿協定**：關稅下調時程與產業清單，將牽動亞洲供應鏈與歐洲車廠布局。
+3. **中東衝突外溢**：以軍誤擊聯合國維和、伊朗戰爭延燒，持續推升地緣風險溢價。
 
-> 本文為每日即時新聞彙整，不構成投資建議。市場數據為 2026-12-15（週二）美股收盤與當日報導。
+> 本文為每日即時新聞彙整，不構成投資建議。市場數據為 2026-12-16（週三）收盤與當日報導。
 
 ---
 
@@ -98,4 +98,4 @@ G20 領袖在 Doral 通過白宮主導的「**多拉爾宣言**」，主打「�
 - 👉 [Gumroad 數位商品專區（自動化工作流／AI 提示詞庫／開發模板）](https://slashmaster6.gumroad.com/)
 - 🧰 [SlashmanTools 免費線上工具箱](https://slashmantools.us/)
 - ☕ 支持每日晨報：[Ko-fi（ytstories0413）](https://ko-fi.com/ytstories0413)｜[Ko-fi（slashman413）](https://ko-fi.com/slashman413)
-- 📺 YouTube 影片：[https://www.youtube.com/watch?v=m1WaSzTQj-o](https://www.youtube.com/watch?v=m1WaSzTQj-o)
+- 📺 YouTube 影片：[https://www.youtube.com/watch?v=SeDKjrTaUAw](https://www.youtube.com/watch?v=SeDKjrTaUAw)
