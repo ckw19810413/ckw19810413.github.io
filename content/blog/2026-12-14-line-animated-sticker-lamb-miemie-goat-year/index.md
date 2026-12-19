@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "羊年", "2027", "拜年貼圖", "新�
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 這組貼圖已在 LINE 貼圖小舖開賣</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38799413&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38799413" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小綿羊咩咩・羊年喜洋洋」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-12-14-line-animated-sticker-lamb-mi" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 2027 是**丁未羊年**，拜年當然要派羊出場！全新角色「**小綿羊咩咩**」——捲捲米白羊毛、小小彎角、紅色毛線圍巾——用 **24 張會動的貼圖**陪你過年：恭喜發財、紅包拿來、羊羊得意、發羊財、新年快樂、羊到成功、圍爐開動、吃太飽、來拜年囉、舞獅、劈哩啪啦放鞭炮、年糕好黏、大吉大利、今年收穫滿滿、不要問薪水啦、過年就是要睡飽、謝謝老闆、年前大掃除、元寶進來。其中 **19 張過年主題**，另有「咩事？」「收到！」「愛你喔」「嗚嗚嗚」「……無言」日常回覆，過完年也用得到。
 
-> 🐑 **小綿羊咩咩・羊年喜洋洋**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=lamb-miemie-goat841&utm_content=author-6564520)（報名 LINE「羊年賀歲貼圖特輯」，審核通過後在同一頁開賣）
+> 🐑 **小綿羊咩咩・羊年喜洋洋**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=lamb-miemie-goat841&utm_content=author-6564520)（報名 LINE「羊年賀歲貼圖特輯」，已開賣）
 
 ![小綿羊咩咩・羊年喜洋洋 24 張動態貼圖總覽](sheet.webp)
 

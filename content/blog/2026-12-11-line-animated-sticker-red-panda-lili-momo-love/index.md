@@ -10,9 +10,17 @@ tags: ["LINE貼圖", "LINE動態貼圖", "小熊貓", "情侶貼圖", "戀愛日
 categories: ["創作實驗"]
 ---
 
+<!-- line-buy-cta:start -->
+<div class="line-buy-cta" style="background:#eafff1;border:3px solid #06c755;border-radius:14px;padding:14px 16px;margin:0 0 22px;text-align:center">
+<div style="font-weight:800;font-size:1.15em">🛒 這組貼圖已在 LINE 貼圖小舖開賣</div>
+<a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fsticker%2F38670604&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=38670604" target="_blank" rel="noopener" style="display:block;background:#06c755;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.12em;line-height:1.4;padding:12px 16px;border-radius:10px;margin:8px 0">👉 立即購買「小熊貓栗栗與桃桃・戀愛日常」・動態貼圖 NT$60</a>
+<div style="font-size:.88em;color:#444;margin-top:6px">手機點按鈕會直接開啟 LINE App 的貼圖購買頁 · <a href="/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&amp;utm_source=ghpages&amp;utm_medium=blog-cta&amp;utm_campaign=buy-cta-2026-12&amp;utm_content=author-2026-12-11-line-animated-sticker-red-pan" target="_blank" rel="noopener">Massor 全部貼圖</a> · <a href="/line-stickers/">貼圖總覽</a></div>
+</div>
+<!-- line-buy-cta:end -->
+
 全新角色登場！戴綠色圍巾的小熊貓男孩「**栗栗**」和別著粉紅小花的女友「**桃桃**」，一起演出最甜的**戀愛日常**：抱緊處理、一起堆雪人、共撐一把傘、把蓬鬆大尾巴圍在她脖子上當圍巾、餵你吃草莓、背你走、背對背吵架又偷看和好、偷親一口、一起喝熱可可、靠在肩上看星星、蓋同一條被子說晚安。**24 張會動的情侶動態貼圖**，其中 **14 張兩人同框互動**、20 張戀愛日常，另有「蛤？」「……無言」等萬用回覆。
 
-> 🦝 **小熊貓栗栗與桃桃・戀愛日常**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=redpanda-lilimomo-love824&utm_content=author-6564520)（報名 LINE「我們的戀愛日常貼圖特輯」，審核通過後在同一頁開賣）
+> 🦝 **小熊貓栗栗與桃桃・戀愛日常**（動態貼圖 24 張，NT$60）👉 [Massor 的 LINE 貼圖小舖](https://line.me/S/shop/sticker/author/6564520?utm_source=ghpages&utm_medium=bridge&utm_campaign=redpanda-lilimomo-love824&utm_content=author-6564520)（報名 LINE「我們的戀愛日常貼圖特輯」，已開賣）
 
 ![小熊貓栗栗與桃桃・戀愛日常 24 張動態貼圖總覽](sheet.webp)
 
