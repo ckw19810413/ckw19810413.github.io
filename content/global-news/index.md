@@ -1,62 +1,62 @@
 ---
-title: "美國防法案65年首度破局、中國誓言反制晶片管制、歐洲網攻潮、蘇丹金礦坍塌逾30死｜全球大事件晨報 2026-12-22"
+title: "美AI晶片禁令重擊輝達、荷莫茲攻擊每天一起油價急漲、烏克蘭國產飛彈首擊、塞爾維亞爆炸20死｜全球大事件晨報 2026-12-23"
 url: "/global-news/"
-date: 2026-12-22T05:30:00+08:00
+date: 2026-12-23T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-22 全球晨報：美國國防授權法案參院 56 比 42 未過、恐 65 年來首度破局；中國誓言反制美國 AI 晶片出口管制；歐洲網攻潮、歐洲央行籲備現金；黎巴嫩起訴前總統奧恩；蘇丹金礦坍塌逾 30 死；美國對古巴施壓；以及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "國防授權法", "AI晶片", "出口管制", "中美關係", "網路攻擊", "歐洲央行", "MERS", "黎巴嫩", "油價", "蘇丹", "古巴", "前十大經濟體"]
+description: "2026-12-23 全球晨報：美國國會通過 AI 晶片出口管制、那斯達克跌 1%、S&P 調降輝達評等；伊朗戰爭第 298 天、荷莫茲攻擊每天一起、油價漲逾 3%；俄烏聖誕停火前夕炸橋、烏克蘭國產飛彈首擊；塞爾維亞軍火廠爆炸 20 死；秘魯土石流 23 死；衣索比亞向埃及求償 225 億美元；以及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "AI晶片", "出口管制", "輝達", "那斯達克", "伊朗戰爭", "荷莫茲海峽", "油價", "俄烏戰爭", "聖誕停火", "塞爾維亞", "秘魯", "衣索比亞", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-22/"
+  - "/global-news/2026-12-23/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/qZzl__3f85g" title="2026-12-22 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/iqksK4qyg8I" title="2026-12-23 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 美國 **1.15 兆美元國防授權法案**在參議院以 **56 比 42** 未過，國會恐 **65 年來首度**無法在年底通過；參議院一致通過的 **AI 晶片出口管制法案**送進眾議院，**中國誓言採取「堅決措施」反制**。歐洲爆發**網攻潮**，歐洲央行建議民眾在家備少量現金。**蘇丹金礦坍塌至少 30 死**，美國對**古巴**的軍事施壓升溫。
+> **一句話看今天：** 美國國會通過 **AI 晶片出口管制**，**那斯達克跌 1%** 結束四連漲，**S&P 調降輝達信用評等**；中國、歐盟、日本齊聲批評，**北京揚言反制**。伊朗戰爭進入第 **298** 天，**荷莫茲海峽攻擊已是每天一起**，油價大漲逾 **3%**。俄烏首次**聖誕停火**前夕雙方狂炸橋樑，**塞爾維亞軍火廠爆炸死亡增至 20 人**。
 
 ## 今日六大焦點（各大洲）
 
-![北美與歐洲：國防法案破局、晶片法闖眾院；歐洲網攻與風暴](s02.png)
+![北美與中東：晶片法過關、輝達遭降評；伊朗戰爭第 298 天](s02.png)
 
-### ① 北美｜國防授權法 65 年來首度可能破局；晶片管制法送眾院
-參議院週日以 **56 比 42** 否決推進 **1.15 兆美元國防授權法案（NDAA）**的動議，未達 60 票門檻；眾議院本月也已三度卡關（12 月 10、15、16 日）。國會自 1961 年起年年在年底前通過這部法案，這次恐首度破局，軍人薪資結構、多年期彈藥合約和多項對中供應鏈禁令都將懸而未決。川普把矛頭指向反對伊朗戰爭撥款的民主黨。另一方面，參議院一致通過的 AI 晶片出口管制法案，週一進入眾議院表決。
+### ① 北美｜AI 晶片出口管制過關，那斯達克跌 1%、輝達遭 S&P 降評
+國會通過限制 AI 晶片出口的法案後，晶片股週二全面走弱：**那斯達克下跌約 1%**，結束四連漲；**標普 500 同步收低，道瓊幾乎持平**。信評機構 **S&P 調降輝達信用評等**，理由是「可能違反出口管制、調查持續，以及高層監督不足」，同時強調輝達財務基本面仍然穩健。10 年期美債殖利率仍在 **5% 之上**，市場等待本週的 PCE 通膨數據。
 
-來源：[SCMP（國防授權法）](https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak)、[Al Jazeera（川普回應）](https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails)
+來源：[CNBC（那斯達克）](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html)、[CNBC（輝達降評）](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)、[CNBC（美債殖利率）](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)
 
-### ② 歐洲｜網攻潮延燒，歐洲央行建議在家備現金；黛安風暴掀 21 米巨浪
-**歐洲之星**證實遭網攻，旅客行程資料可能外洩；西班牙鐵路公司 Renfe 之後，**西班牙交通管理局**也遭攻擊、服務中斷。**歐洲央行**週一呼籲銀行修補漏洞，並建議民眾「在家保留少量現金」以防金融服務中斷。天氣方面，**黛安風暴**侵襲西班牙與葡萄牙，加利西亞外海浮標測得 **21.19 公尺**巨浪，最強陣風每小時 156 公里。此外，歐盟與英國同意暫停對彼此電動車出口課徵關稅兩年。
+### ② 中東｜伊朗戰爭第 298 天：荷莫茲攻擊每天一起，胡塞攻擊沙烏地
+美軍無人機在伊拉克擊殺 **3 名伊朗聖城旅軍官**，德黑蘭誓言報復；伊朗革命衛隊宣稱以飛彈攻擊科威特 Ali Al Salem 基地的**愛國者飛彈系統**。荷莫茲海峽攻擊頻率由 10 月以來的每三天一起升到**每天一起**，海峽通行量只剩戰前約 **4%**；胡塞武裝也對沙烏地多處能源設施發動攻擊，**油價大漲逾 3%**。以色列新總理**艾森柯特**首訪美國，到海湖莊園會見川普，伊朗議題居首。
 
-來源：[The Guardian（歐洲之星）](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)、[Al Jazeera（西班牙交通局）](https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted)、[France 24（歐洲央行）](https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge)、[The Guardian（黛安風暴）](https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods)、[The Guardian（歐英電動車關稅）](https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit)
+來源：[Iran SITREP（第 298 天）](https://www.iransitrep.com/day/2026-12-22)、[AP（艾森柯特、科威特）](https://apnews.com/article/eisenkot-trump-gaza-florida-december-22-2026-f4588a3c3f08d6a562619f0c82bbe310)、[BBC（艾森柯特會川普）](https://www.bbc.co.uk/news/articles/cmn003y2p407o)、[Just Security](https://www.justsecurity.org/180354/early-edition-december-22-2026/)
 
-![亞洲與中東：中國誓言反制晶片法、黎巴嫩起訴前總統](s03.png)
+![歐洲與亞洲：聖誕停火前夕炸橋；中歐日齊批美晶片禁令](s03.png)
 
-### ③ 亞洲｜中國誓言反制美國晶片法；新疆出現 2015 年來首批 MERS 病例
-美國晶片法案要求追蹤晶片流向、管制含美國 AI 晶片設備的轉出口；中國外交部批評美方「泛化國家安全概念」，表示將採取**「堅決措施」**維護企業權益。法案是在輝達執行長黃仁勳醜聞延燒下加速推進。衛生方面，世衛證實中國新疆**烏魯木齊**出現 **3 例中東呼吸症候群（MERS）**，其中 1 人死亡，是 2015 年以來首次，感染源仍不明。市場方面，週一台股大漲約 2.8%、韓國 KOSPI 漲約 2.7%。
+### ③ 歐洲｜聖誕停火前夕雙方狂炸橋樑；塞爾維亞軍火廠爆炸 20 死
+俄烏首次**聖誕停火**生效前夕，雙方加強攻擊彼此的橋樑；澤倫斯基表示，烏克蘭**國產 FP-7 彈道飛彈首次成功命中**俄軍目標。義大利據報提出約 **20 億歐元**援烏方案，含退役戰機。巴爾幹方面，**塞爾維亞軍火工廠爆炸死亡增至 20 人**，《紐約時報》報導疑似是無人機引發，克里姆林宮否認涉入、稱指控「毫無根據」。
 
-來源：[BBC（中國反制晶片法）](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo)、[The Guardian（MERS）](https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death)
+來源：[BBC（橋樑攻擊）](https://www.bbc.co.uk/news/articles/cre33wvjq8qno)、[SCMP（FP-7 飛彈）](https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile)、[BBC（塞爾維亞爆炸）](https://www.bbc.co.uk/news/articles/cm5yy961lk41o)、DW（聖誕停火）
 
-### ④ 中東｜黎巴嫩起訴前總統奧恩追究港口爆炸；波斯灣航運受襲推升油價
-黎巴嫩司法單位週一對前總統**奧恩**等多名前高官啟動法律程序，追究 **2020 年貝魯特港口大爆炸**的責任；法國總統馬克宏同日探視駐黎巴嫩的法國維和部隊。以色列方面，前總理**納坦雅胡**號召支持者上街。能源方面，中東航運遭攻擊的疑慮蓋過供給過剩，**布蘭特原油約 90.6 美元**。
+### ④ 亞洲｜中、歐、日齊批美晶片禁令，北京揚言反制；印度禁外籍人士參與抗議
+中國商務部警告，若美方執意推動新法，將採取**反制措施**；歐盟與日本也批評這項管制「沒有必要、也不明智」。中國外長王毅與歐盟外交首長通話，呼籲歐盟把中國視為夥伴而非對手。**印度**頒布新令，禁止外國人與海外印度公民（OCI）參加被認定違反國家利益的反政府抗議。**澳洲**表示一波網攻潮主要來自犯罪集團、而非國家行為者，網攻一年增加約 **70%**。
 
-來源：[SCMP（奧恩）](https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast)、[Al Jazeera（納坦雅胡）](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback)、[ABC（油價）](https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828)
+來源：[BBC（中歐批晶片管制）](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)、[SCMP（王毅）](https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival)、Al Jazeera／BBC（印度）、NPR／The Guardian（澳洲網攻）
 
-![非洲與拉美：蘇丹金礦坍塌、美國對古巴施壓](s04.png)
+![拉美與非洲：秘魯土石流、衣索比亞向埃及索賠](s04.png)
 
-### ⑤ 非洲｜蘇丹金礦坍塌至少 30 死；南蘇丹三地恐陷饑荒
-蘇丹東部卡薩拉州的 **Al-Karkara 金礦**週一因井內梯子斷裂坍塌，路透引述官員稱逾 **30 人**罹難，法新社報導至少 43 人；三個月前西科爾多凡州的礦坑坍塌才造成至少 70 死。聯合國機構同日警告，**南蘇丹三個地區**恐陷饑荒，呼籲緊急援助。
+### ⑤ 拉美｜秘魯普諾土石流至少 23 死；馬拉度納醫療團隊 6 人有罪
+秘魯南部**普諾**週一晚間發生土石流，車輛被沖進河裡，**至少 23 人罹難**，這是兩週內第二起與**聖嬰現象**暴雨有關的大型土石流。阿根廷法院判決**馬拉度納醫療團隊 6 人有罪**，醫師、精神科醫師與醫療協調人被判 8 到 10 年徒刑。巴西總統**魯拉**任命親信 Audo Faleiro 接任外長；英國則可能否決阿根廷加入跨太平洋貿易協定（CPTPP），原因是福克蘭群島爭議。
 
-來源：[Al Jazeera（蘇丹金礦）](https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people)、allAfrica／WFP（南蘇丹饑荒）
+來源：[Al Jazeera（秘魯）](https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river)、[The Guardian（馬拉度納）](https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death)、[The Guardian（福克蘭）](https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands)
 
-### ⑥ 拉美｜美國對古巴施壓升溫；厄瓜多聖嬰暴雨；聯合國選出暫代秘書長
-美國增派數百名部隊（含陸戰隊）到**關塔那摩**訓練，國務卿盧比歐並宣布制裁古巴 5 人與 11 個實體，外界擔心川普會仿照 1 月突襲委內瑞拉的模式行動。**厄瓜多**聖嬰現象引發暴雨，至少 12 人死亡；智利 Anglo American 銅礦毒水外洩汙染河川。聯合國安理會週一一致推舉蓋亞那籍的**凱瑟琳．波拉德**，於 1 月 1 日至 2 月 28 日暫代秘書長，這是 1961 年以來首次未能如期選出新秘書長。
+### ⑥ 非洲｜衣索比亞向埃及求償 225 億美元；南蘇丹饑荒擴大、蘇丹戰火恐外溢
+**衣索比亞**指控埃及阻撓其 23 項以上的尼羅河水利計畫，求償逾 **225 億美元**。**南蘇丹**多個州的糧食危機持續惡化，數百萬人面臨飢餓；外界也擔心**蘇丹內戰**擴大成區域衝突。另外，肯亞要求逃離戰火的衣索比亞難民離開學校收容所。世界氣象組織指出，**超級聖嬰**接近高峰，影響將延續到 2027 年。
 
-來源：[The Guardian（古巴）](https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump)、[The Guardian（厄瓜多）](https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino)、[The Guardian（智利礦場）](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)、[France 24（聯合國）](https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief)
+來源：[Al Jazeera（衣索比亞）](https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects)、[Al Jazeera（蘇丹）](https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict)、[The Guardian（肯亞難民）](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting)、allAfrica／UN News（聖嬰）
 
 ## 前十大經濟體總覽
 
@@ -64,33 +64,33 @@ aliases:
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 1 | 美國 | 標普 500 7,349.16（+0.66%）；道瓊 49,799.83（+0.45%）；那斯達克 25,017.28（+0.52%） | [連漲四天；10 年期公債殖利率 5.018%，期貨定價 1 月升息機率 85%](https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html) |
-| 2 | 中國 | A 股週一收高 | 官方誓言全力支持股市，並釋出 2027 年擴大財政的訊號；外交部誓言反制美國晶片法 |
-| 3 | 德國 | DAX +1.3% | 工業產出下滑，年底復甦動能減弱（AFP、Anadolu） |
-| 4 | 日本 | 政策利率 31 年高點 | 日銀升息後日圓仍偏弱，帶動日經連漲 |
-| 5 | 印度 | Sensex −377 點 | 油價逼近 90 美元、國營銀行股與製藥股走弱，Nifty 跌破 25,600 |
+| 1 | 美國 | 那斯達克 −1%；道瓊持平（−18.60 點） | 晶片出口管制、輝達降評；10 年債殖利率 >5%；[紐約聯儲主席威廉斯：AI 推升通膨，可能需要更高利率](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) |
+| 2 | 中國 | 公債殖利率創歷史新低 | 市場憂心日本式停滯（CNBC）；世銀估 2027 成長 4.5%；人民幣預期明年續強 |
+| 3 | 德國 | AAA 評等受考驗 | 國防舉債推高公共債務；年底復甦失速，經濟部長稱經濟「有點生疏」但不需大改 |
+| 4 | 日本 | 日經 61,170（−0.47%） | 與中歐同聲批評美國晶片管制；日圓走弱 |
+| 5 | 印度 | 反壟斷調查 | 路透：WhatsApp 封鎖其他 AI 代理遭反壟斷審查；擬投 36 億美元自製區域客機 |
 
 ![第六至第十大經濟體](s06.png)
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 6 | 英國 | 富時 100 +0.6% | 菸草巨頭帝國品牌拒絕 Altria 與日本菸草約 290 億英鎊的收購（The Guardian）；英鎊接近 20 個月低點 |
-| 7 | 法國 | 2027 預算過關 | 預算通過後耶誕前抗議不斷；歐盟預算草案提議對大型科技業課稅 |
-| 8 | 義大利 | 預算信任投票過關 | 梅洛尼政府在修改出較討好選民的版本後，贏得預算信任投票（Reuters） |
-| 9 | 加拿大 | 汽車關稅攻防 | 總理卡尼警告，美國若課 50% 汽車關稅也會傷到美國自己 |
-| 10 | 巴西 | 新任財長 | 魯拉任命民間銀行家出任財長（AFP）；經濟明顯放緩，2027 年恐有衰退風險（Valor） |
+| 6 | 英國 | 11 月借款 87 億英鎊 | [低於預期的 102 億英鎊](https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons)，但成長率遭下修；HMRC 被駭事件涉 850 萬人 |
+| 7 | 法國 | 古柯鹼查獲 84 噸創紀錄 | [France 24](https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures)；PIIE 警告市場若對法國翻臉，歐元區將面臨艱難抉擇 |
+| 8 | 義大利 | 援烏約 20 億歐元 | 含戰機；路透：擴大對 Spotify、TikTok、Google 的增值稅追查 |
+| 9 | 加拿大 | 分散貿易 | 免關稅產業轉向其他市場，製造業仍承壓；美加貿易協議仍在談 |
+| 10 | 巴西 | 魯拉換外長 | Audo Faleiro 接任外長；新稅延後到 2027 年 3 月 1 日上路 |
 
-其他市場（澳洲時間週二早上約 7 點半報價，[ABC](https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828)）：布蘭特原油 90.59 美元、黃金 3,613 美元／盎司（−1.2%）、比特幣約 44,735 美元（−3.6%）、澳洲 ASX 200 週一收 8,875 點（+1.0%）。
+其他市場：國際金價今年跌近 **17%**，將是 2013 年以來最差的一年（[The Guardian](https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years)）；美元可望創 2015 年以來最佳年度表現。
 
 ## 本週行動洞察
 
 ![總結：本週三大看點](s07.png)
 
-1. **眾議院晶片法表決與中國反制**：若過關，輝達等 AI 晶片股與中國的稀土、出口反制措施都是焦點。
-2. **週三美國通膨數據**：10 年債殖利率已重回 5%，市場定價 1 月升息機率約 85%，數據偏熱將衝擊科技股。
-3. **古巴情勢**：美軍在關塔那摩的部署與新制裁，是年底地緣風險的變數。
+1. **美國 PCE 通膨數據**：10 年債殖利率已在 5% 之上，紐約聯儲又點名 AI 推升通膨，數據偏熱會讓科技股更難受。
+2. **俄烏聖誕停火能否守住**：停火前雙方都在加碼攻擊，停火若破局，歐洲能源與國防股波動加大。
+3. **北京如何反制晶片法**：稀土、出口管制或對美企調查都是可能的牌，輝達等 AI 晶片股首當其衝。
 
-> 本文為每日即時新聞彙整，不構成投資建議。美股數據為 2026-12-21（週一）收盤；部分經濟體僅有方向性資訊，未列精確指數。
+> 本文為每日即時新聞彙整，不構成投資建議。美股數據為 2026-12-22（週二）收盤；部分經濟體僅有方向性資訊，未列精確指數。
 
 ---
 
@@ -100,4 +100,4 @@ aliases:
 - 👉 [Gumroad 數位商品專區](https://slashmaster6.gumroad.com/)
 - 🧰 [SlashmanTools 免費線上工具箱](https://slashmantools.us/)
 - ☕ 支持每日晨報：[Ko-fi（ytstories0413）](https://ko-fi.com/ytstories0413)｜[Ko-fi（slashman413）](https://ko-fi.com/slashman413)
-- 📺 YouTube 影片：[https://www.youtube.com/watch?v=qZzl__3f85g](https://www.youtube.com/watch?v=qZzl__3f85g)
+- 📺 YouTube 影片：[https://www.youtube.com/watch?v=iqksK4qyg8I](https://www.youtube.com/watch?v=iqksK4qyg8I)
