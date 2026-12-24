@@ -5,6 +5,8 @@ description: "誰說內湖只有科技園區塞車？深入舊宗路二段探訪
 image: cover.jpg
 categories: ["Travel"]
 tags: ["台北旅遊", "內湖景點", "內湖運動公園", "TCBD", "明美公園", "松山機場賞機", "彩虹河濱公園", "基隆河水岸", "台北慢活", "生活Vlog"]
+aliases:
+  - "/blog/2026-10-31-neihu-tcbd-travelog/"
 ---
 
 如果你跟身邊的朋友說：「走，這個週末我們去污水處理廠散步約會、看夕陽兼拍美照！」  

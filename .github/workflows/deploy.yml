@@ -36,6 +36,8 @@ jobs:
         run: hugo --gc --minify --buildFuture
       - name: Check sidebar menu links open the right page
         run: python3 tools/check_menu_targets.py public
+      - name: Check /travelog/ is the 遊記 index with every travel post under it
+        run: python3 tools/check_travelog_section.py public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

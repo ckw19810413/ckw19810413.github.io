@@ -43,14 +43,15 @@
       icon = 'messages'
   [[zh-tw.menu.main]]
     identifier = 'travelog'
-    name = '沖繩遊記 2027'
+    name = '遊記'
     url = '/travelog/'
     weight = 6
     [zh-tw.menu.main.params]
       icon = 'link'
-      # Guarded by tools/check_menu_targets.py: /travelog/ must stay the Okinawa
-      # guide. Publish new vlogs as their own bundle under content/blog/.
-      expect_title = '沖繩'
+      # /travelog/ is the 遊記 index (content/travelog/_index.md). Each travel post is
+      # its own bundle content/travelog/<slug>/. Guarded by tools/check_menu_targets.py
+      # and tools/check_travelog_section.py.
+      expect_title = '遊記'
 
 [zh-cn]
   languageCode = 'zh-CN'

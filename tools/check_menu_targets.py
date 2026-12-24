@@ -5,15 +5,16 @@ A menu entry in config/_default/languages.toml can pin what its target page must
 
     [[zh-tw.menu.main]]
       identifier = 'travelog'
-      name = '沖繩遊記 2027'
+      name = '遊記'
       url = '/travelog/'
       [zh-tw.menu.main.params]
-        expect_title = '沖繩'
+        expect_title = '遊記'
 
 After `hugo` has built ./public, this script opens public/<url>/index.html and
 checks that its <title> contains `expect_title`. It exists because the Okinawa guide
 at /travelog/ was overwritten twice (2026-11-01 Neihu, 2026-11-15 Jiantanshan) by
 new vlog posts that reused `url: "/travelog/"`, while the menu still said 沖繩遊記 2027.
+Since 2026-12-24 /travelog/ is the 遊記 index of all travel posts.
 
 Usage: python3 tools/check_menu_targets.py [public_dir]
 """
