@@ -11,6 +11,9 @@ Checks, against a built ./public:
      from /travelog/.
   3. No travel post is left under content/blog/ (directory names ending in -travelog).
   4. Every URL in LEGACY_URLS is built as a redirect to its new /travelog/<slug>/ page.
+  5. No trip photos sit loose in content/travelog/ (e.g. fulong_01.jpg) without a post:
+     a trip's photos belong in its bundle. Sets still waiting for a post are listed in
+     PENDING_PHOTO_SETS with the reason.
 
 Usage: python3 tools/check_travelog_section.py [public_dir]
 """
@@ -29,6 +32,13 @@ LEGACY_URLS = {
     "/blog/shanjia-travelog/": "/travelog/2026-10-27-shanjia/",
     "/travelog/shanjia/": "/travelog/2026-10-27-shanjia/",
 }
+
+# Loose photo sets in content/travelog/ that have no post yet, and why.
+PENDING_PHOTO_SETS = {
+    "yangmingshan": "photos only, no video or notes yet (found 2026-12-24); not asked to publish",
+}
+
+IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
 
 def read(public: Path, url: str):
@@ -74,6 +84,15 @@ def main(argv):
             errors.append(f"legacy URL {old} not built (add it to aliases of {new})")
         elif new not in doc or "http-equiv" not in doc.lower():
             errors.append(f"legacy URL {old} is not a redirect to {new}")
+
+    loose = {}
+    for p in (CONTENT / "travelog").iterdir():
+        if p.is_file() and p.suffix.lower() in IMAGE_EXT:
+            loose.setdefault(re.sub(r"[_-]?\d+$", "", p.stem), []).append(p.name)
+    for prefix, names in sorted(loose.items()):
+        if prefix not in PENDING_PHOTO_SETS:
+            errors.append(f"{len(names)} loose photos content/travelog/{prefix}_*.* have no post "
+                          f"(move them into a content/travelog/<date>-{prefix}/ bundle)")
 
     for e in errors:
         print(f"::error::{e}")
