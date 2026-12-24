@@ -48,6 +48,9 @@
     weight = 6
     [zh-tw.menu.main.params]
       icon = 'link'
+      # Guarded by tools/check_menu_targets.py: /travelog/ must stay the Okinawa
+      # guide. Publish new vlogs as their own bundle under content/blog/.
+      expect_title = '沖繩'
 
 [zh-cn]
   languageCode = 'zh-CN'

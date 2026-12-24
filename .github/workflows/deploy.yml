@@ -34,6 +34,8 @@ jobs:
           extended: true
       - name: Build
         run: hugo --gc --minify --buildFuture
+      - name: Check sidebar menu links open the right page
+        run: python3 tools/check_menu_targets.py public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
