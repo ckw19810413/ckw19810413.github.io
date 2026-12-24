@@ -1,62 +1,62 @@
 ---
-title: "道瓊首破5萬點、美中休兵延長半年、俄軍聖誕停火前狂轟烏克蘭、川普暫不打伊朗｜全球大事件晨報 2026-12-24"
+title: "俄烏聖誕停火守住、荷莫茲油輪接連觸雷、川普將簽晶片法、道瓊平安夜收高｜全球大事件晨報 2026-12-25"
 url: "/global-news/"
-date: 2026-12-24T05:30:00+08:00
+date: 2026-12-25T05:30:00+08:00
 draft: false
 image: cover.png
 cover: "https://ckw19810413.github.io/global-news/cover.png"
-description: "2026-12-24 全球晨報：道瓊首度收在 50,000 點之上、美中貿易休兵延長至 7 月 10 日、川普對 AI 晶片法未表態；川普會見艾森柯特後稱暫無打擊伊朗計畫、真主黨癱瘓貝魯特；俄軍聖誕停火前夕空襲烏克蘭至少 14 死；日本三大行押注印度逾 70 億美元；巴西破獲魯拉就職攻擊陰謀；肯亞宣布擺脫伊波拉；以及前十大經濟體最新動態。"
-tags: ["全球大事件", "國際局勢", "總體經濟", "道瓊", "美股", "美中貿易休兵", "AI晶片", "輝達", "伊朗", "以色列", "真主黨", "俄烏戰爭", "聖誕停火", "日本", "印度", "巴西", "肯亞", "伊波拉", "前十大經濟體"]
+description: "2026-12-25 全球晨報：俄烏 48 小時聖誕停火大致守住、歐洲籲全面停火；荷莫茲兩天 11 艘船受損；道瓊平安夜收 50,539、川普表示將簽對中晶片法、北京誓言反制；巴基斯坦葬禮自殺炸彈；玻利維亞礦工獲救；剛果金夏沙洪災逾 115 死；以及前十大經濟體最新動態。"
+tags: ["全球大事件", "國際局勢", "總體經濟", "道瓊", "美股", "聖誕老人行情", "AI晶片法", "稀土", "荷莫茲海峽", "伊朗", "油價", "俄烏戰爭", "聖誕停火", "Meta", "日本", "印度", "巴西", "剛果", "聖嬰", "前十大經濟體"]
 categories: ["國際局勢", "總體經濟"]
 aliases:
-  - "/global-news/2026-12-24/"
+  - "/global-news/2026-12-25/"
 ---
 
 <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(128,128,128,0.2);">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #0f121c;">
-    <iframe src="https://www.youtube.com/embed/55oVm1qO6TU" title="2026-12-24 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/7Oo0h5E2PqE" title="2026-12-25 全球大事件每日晨報" style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
-> **一句話看今天：** 美中宣布**貿易休兵延長六個月至 7 月 10 日**，輝達反彈 4%，**道瓊首度收在 50,000 點之上（50,106）**；川普會見以色列新總理艾森柯特後表示**暫無進一步打擊伊朗計畫**。俄軍在**聖誕停火**前夕狂轟烏克蘭，至少 **14 人**死亡；肯亞宣布**擺脫伊波拉**。
+> **一句話看今天：** 俄烏 **48 小時聖誕停火大致守住**，歐洲領袖呼籲全面持續停火；但**荷莫茲海峽兩天內 11 艘船受損**，伊朗稱又有 4 艘油輪觸雷起火。美股平安夜短盤續漲，**道瓊收 50,539（+0.86%）**；川普表示**不會否決對中 AI 晶片法**，北京誓言「堅決反制」。剛果首都金夏沙洪災至少 **115 人**死亡。
 
 ## 今日六大焦點（各大洲）
 
-![北美與中東：道瓊破五萬、晶片法待簽；川普：暫不再打伊朗](s02.png)
+![北美與中東：美股平安夜續漲、川普將簽晶片法；荷莫茲兩天11船受損](s02.png)
 
-### ① 北美｜道瓊首破 5 萬點，美中休兵延長到 7 月；川普對晶片法「再看看」
-週三美股年終行情延續：**S&P 500 收 7,378.44（+0.82%）**、**那斯達克收 25,028.96（+1.14%）**、**道瓊收 50,106.46（+325 點，+0.65%）**。尾盤動能來自財長貝森特與貿易代表葛里爾宣布，原定 1 月 10 日到期的**美中貿易休兵延長至 7 月 10 日**。前一天因國會一致通過 AI 晶片出口管制法案而重挫的**輝達反彈 4%**、博通漲近 3%。川普被問到是否簽署法案只說「再看看」，並曾向《華爾街日報》表示該法「可能引發大規模貿易戰」；ASML 也準備遊說反對。另外，美國**第三季 GDP 第三次估算確認成長 4.3%**。
+### ① 北美｜平安夜美股連兩週上漲，川普：晶片法「我會簽」；加拿大現金吃緊
+週四平安夜短盤（下午 1 點收盤），**道瓊漲 432.69 點（+0.86%）收 50,539.15**、**S&P 500 漲 0.71% 收 7,430.93**、那斯達克漲 0.63%，三大指數連續第二週上漲；Barron's 統計 S&P 500 過去六個交易日累漲 6.55%，是史上最強的聖誕前行情，30 檔道瓊成分股全數收紅。美中貿易休兵延長六個月提供支撐。川普接受 NBC 訪問表示，對中晶片出口管制法案「可能造成很多問題，但我會簽，不會否決」。美國一場橫跨全國的冬季風暴讓**逾 25 萬戶停電**、航班大亂。**加拿大**在政府提醒民眾備妥「適量現金」以防網攻癱瘓網銀後，出現提領潮，部分分行缺鈔，加拿大央行表示正在補充。
 
-來源：[CNBC（美股收盤）](https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html)、[CNBC（晶片法）](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)、Seeking Alpha／NDTV Profit（GDP）
+來源：[CNBC（美股收盤）](https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html)、Reuters／Investing.com、Barron's、[SCMP（川普簽晶片法）](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)、[BBC（加拿大現金）](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo)、[Al Jazeera（美國風暴）](https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas)
 
-### ② 中東｜川普：暫無對伊朗的立即行動；真主黨支持者癱瘓貝魯特
-川普在海湖莊園首度會見以色列新總理**艾森柯特**後表示「我們不尋求任何立即行動」，暫無進一步打擊伊朗的計畫；但他也說，若哈瑪斯不解除武裝，會支持以色列「處理哈瑪斯」。美伊全面敵對已結束，但雙方仍有零星交火。黎巴嫩方面，**真主黨支持者用瓦礫與燃燒輪胎封鎖貝魯特多條道路**，機場聯外道路中斷，旅客被迫步行半小時；總理薩拉姆下令採取更強硬措施，這是近二十年來真主黨與政府最嚴重的對峙。德、法、英等九國聯合呼籲停止攻擊民用設施與船隻；華爾街銀行預估中東出口恢復後，**2027 年油價將回落**。
+### ② 中東｜荷莫茲油輪接連觸雷起火，阿曼外海油輪遇襲；川普警告伊朗「乖一點」
+伊朗軍方稱，週三晚間至週四清晨又有 **4 艘油輪**在荷莫茲海峽東側「誤入禁區」觸雷起火，兩天內受損船隻累計 **11 艘**；伊斯蘭革命衛隊另稱擊落兩架美軍 MQ-9 無人機，美方未證實。英國海事貿易行動辦公室（UKMTO）通報阿曼外海兩艘油輪遭不明飛彈擊中，其中載有 13 名印度船員的 MT AL TARF 號有 **2 人失蹤**；卡達指控伊朗攻擊其液化天然氣運輸船。葉門胡塞武裝宣稱攻擊沙烏地能源設施，科威特啟動防空攔截無人機。川普在海湖莊園說：「希望他們會乖一點，否則我們就把它解決掉。」
 
-來源：[BBC（川普—艾森柯特）](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)、[BBC（貝魯特）](https://www.bbc.co.uk/news/articles/cme33zrnk2ero)、[France 24](https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut)、Financial Times（油價預測）
+來源：[Al Jazeera 直播](https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz)、[Euronews](https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz)、The New Arab、Anadolu、Gulf News
 
-![歐洲與亞洲：聖誕停火前夕俄軍狂轟；日本三大行押注印度](s03.png)
+![歐洲與亞洲：俄烏聖誕停火大致守住；北京揚言反制晶片法](s03.png)
 
-### ③ 歐洲｜聖誕停火前夕俄軍猛攻，烏克蘭至少 14 死；芬蘭擊落越境飛行物
-在三輪 **48 小時聖誕停火**的第一輪於週三晚間生效前，俄軍對**基輔、札波羅熱與聶伯**發動近幾週最猛烈的空襲，至少 **14 人死亡**、兩打人受傷；札波羅熱一棟公寓遭無人機擊中，一名母親與兩名女兒罹難。澤倫斯基稱俄方一夜發射數十枚飛彈與**逾 240 架無人機**。基輔紅十字國際委員會建築也遭波及，**加拿大**因駐基輔外交建築遭擊中而召見俄國大使。北歐方面，**芬蘭空軍擊落一架從俄羅斯越境的無人飛行物**。
+### ③ 歐洲｜俄烏聖誕停火大致守住，歐洲籲延長；荷蘭法院禁售 Meta 智慧眼鏡
+三輪 48 小時假期停火的第一輪（12/24–12/26）生效後，**澤倫斯基與普丁都表示停火大致守住**，雖然雙方互控有小規模違規。歐洲理事會、歐盟執委會與法、德、義、波、英領袖發表聯合聲明，呼籲「**全面且持續的停火**」；澤倫斯基也向美方表示願把停火延長到 1 月 8 日之後。SpaceX 首度承認兩個月前起限制烏軍 Starlink 連線速度。科技面，**阿姆斯特丹法院下令 Meta 立即停售智慧眼鏡**，並禁止用荷蘭居民影像訓練 AI，Meta 將上訴。
 
-來源：[BBC（烏克蘭空襲）](https://www.bbc.co.uk/news/articles/cqgkk722013zo)、[Al Jazeera（基輔）](https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire)、BBC／SCMP（芬蘭）、Türkiye Today（加拿大）
+來源：[BBC（停火）](https://www.bbc.com/news/articles/cmvggevxrdzno)、Politico、[GOV.UK 聯合聲明](https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026)、Axios（Starlink）、[BBC（Meta 眼鏡）](https://www.bbc.co.uk/news/articles/cqdrrd642v36o)
 
-### ④ 亞洲｜日本三大金融集團押注印度逾 70 億美元；中國債息創新低
-日本三大金融集團過去半年投入**逾 70 億美元**搶進印度信貸熱潮；印度**鋼鐵產量已超過美日總和**。中國出口創紀錄，但內需疲弱，**公債殖利率創歷史新低**，市場憂心日本式停滯；中國與歐盟同聲批評美國 AI 晶片出口管制，SCMP 分析這可能危及剛延長的美中休兵。南亞方面，孟加拉前總理**哈西娜**的助理表示她將於週六返國。
+### ④ 亞洲｜北京誓言「堅決反制」晶片法、傳研議稀土禁令；巴基斯坦葬禮自殺炸彈
+川普表態簽署晶片法後，**中方誓言採取「堅決反制措施」**，《衛報》引述報導稱北京正考慮**稀土出口禁令**；SCMP 披露美中邁阿密會談「非常艱難」，休兵一度瀕臨破局。日本央行總裁**植田和男把 AI 列為升息決策的關鍵因素**，日經指數反彈 418 點至 **60,615**。南亞方面，巴基斯坦開伯爾－普什圖省一場葬禮遭**自殺炸彈攻擊，至少 19 人死亡**、逾 50 人受傷（部分媒體報導死亡人數升至 27），正值巴阿互相空襲之際。
 
-來源：CNBC（日本銀行投資印度、中國債息）、NDTV（印度鋼產）、SCMP（晶片法與休兵）、BBC（中歐批晶片管制）、SCMP（哈西娜）
+來源：SCMP、[The Guardian（稀土）](https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)、Nikkei Asia（植田）、BigGo Finance（日經）、[BBC（巴基斯坦）](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo)、Times of India
 
-![拉美與非洲：巴西破獲就職攻擊陰謀；肯亞擺脫伊波拉](s04.png)
+![拉美與非洲：聖嬰洪災、玻利維亞礦工獲救；剛果首都洪災逾百死](s04.png)
 
-### ⑤ 拉美｜巴西破獲魯拉就職前攻擊陰謀；秘魯一週內第二起致命土石流
-巴西警方週三跨州行動，瓦解一個計畫在**魯拉 1 月 5 日就職**前前往首都、發動暴力行動的網絡，並在聖保羅州查獲以火藥與鐵釘製成的**土製炸彈**——四年前魯拉就職後，波索納洛支持者曾衝擊三權廣場。**秘魯**一週內第二起致命土石流造成數十人罹難；巴西西南部也遭洪水淹沒。
+### ⑤ 拉美｜聖嬰暴雨：玻利維亞 26 名受困礦工獲救；里約首度進入最高熱浪警戒
+聖嬰現象肆虐南美：玻利維亞北部金礦遭洪水灌入，受困地下兩天的 **26 名礦工獲救**，巴拉圭也宣布進入災難狀態。巴西**里約熱內盧史上首度進入第 5 級（最高）熱浪警戒**，體感溫度預估超過攝氏 44 度。巴西政府公告 2027 年 1 月 1 日起**基本工資調升 7.5% 至 R$1,743**。阿根廷總統米雷伊稱與川普結盟有助「收復」福克蘭群島。
 
-來源：[SCMP／AFP（巴西）](https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing)、BBC（秘魯）、The Guardian（巴西洪災）
+來源：[The Guardian（玻利維亞）](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)、MercoPress、Reuters（里約熱浪）、Mundi Fact／Poder360（基本工資）
 
-### ⑥ 非洲｜肯亞連續 42 天零新病例，宣布擺脫伊波拉
-肯亞衛生部宣布完成 **42 天監測期**、全國擺脫伊波拉。肯亞 10 月 6 日出現首例（一名從剛果民主共和國返國的商人），累計 **9 例、2 死**。這波疫情由罕見、**尚無核准疫苗與療法**的本迪布焦型（Bundibugyo）病毒引起，剛果自 5 月以來已至少 **6,800 人死亡**；烏干達 8 月、奈及利亞本月稍早已先後宣布疫情結束。
+### ⑥ 非洲｜剛果首都金夏沙洪災至少 115 死；衣索比亞警告蘇丹 RSF 遠離邊境
+剛果民主共和國首都**金夏沙連日暴雨釀災，至少 115 人死亡**，逾 5,600 戶受影響。衣索比亞總理阿比警告蘇丹準軍事組織**快速支援部隊（RSF）遠離邊境**。奈及利亞法院維持撤銷反對派大老**阿提庫**的總統候選人提名。南非林波波省一場足球賽遭雷擊，6 人死亡。
 
-來源：[BBC（肯亞伊波拉）](https://www.bbc.co.uk/news/articles/cqm22902kn23o)、[France 24](https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case)
+來源：ABC News（剛果洪災）、[Al Jazeera（衣索比亞）](https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border)、allAfrica
 
 ## 前十大經濟體總覽
 
@@ -64,33 +64,33 @@ aliases:
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 1 | 美國 | 道瓊 50,106（+0.65%）；S&P 500 7,378（+0.82%） | 美中休兵延長至 7/10；Q3 GDP 確認 +4.3%；AI 晶片法待川普簽署或否決 |
-| 2 | 中國 | 公債殖利率創新低 | 出口創紀錄、內需疲弱；批評美國晶片法 |
-| 3 | 德國 | 九國聯合聲明 | 與英法等呼籲停止攻擊中東民用設施與船隻 |
-| 4 | 日本 | 加碼印度 | 三大金融集團半年投資印度逾 70 億美元 |
-| 5 | 印度 | 鋼產超越美日總和 | 信貸熱潮吸引外資 |
+| 1 | 美國 | 道瓊 50,539（+0.86%）；S&P 500 7,431（+0.71%） | 連兩週上漲；川普將簽對中晶片法；冬季風暴 25 萬戶停電 |
+| 2 | 中國 | 誓言堅決反制 | 傳研議稀土出口禁令；公布 2027 年登月任務計畫 |
+| 3 | 德國 | DAX +1.44%（12/23） | 德國總理參與歐洲領袖聯合聲明，籲烏克蘭全面停火 |
+| 4 | 日本 | 日經 60,615（+418 點） | 植田：AI 成為升息關鍵因素；11 月服務業 PPI +3.7% |
+| 5 | 印度 | Sensex −786 點 | 利率疑慮拖累，Nifty 跌破 25,300；油輪印度船員失蹤 |
 
 ![第六至第十大經濟體](s06.png)
 
 | 排名 | 經濟體 | 最新座標 | 焦點 |
 |---|---|---|---|
-| 6 | 英國 | BBC 向聯合國申訴 | 遭伊朗稱為「軍事目標」；最新移民數據公布 |
-| 7 | 法國 | 九國聯合聲明 | 要求停止攻擊航運與民用設施 |
-| 8 | 義大利 | 年底消費保守 | 歐洲車市註冊量回升 |
-| 9 | 加拿大 | 召見俄國大使 | 駐基輔外交建築遭無人機擊中 |
-| 10 | 巴西 | 就職維安升級 | 破獲攻擊陰謀；西南部洪災 |
+| 6 | 英國 | 實質薪資下滑 | 經濟學家警告特拉斯以來最大跌幅；帝國品牌接受約 300 億英鎊收購將下市 |
+| 7 | 法國 | 馬克宏斥伊朗 | 與伊朗總統通話，譴責對法國的「敵對行動」 |
+| 8 | 義大利 | 聯署停火聲明 | 與歐洲領袖共同呼籲烏克蘭全面停火 |
+| 9 | 加拿大 | 10 月 GDP +0.2% | 網攻警告引發現金提領潮，央行補鈔 |
+| 10 | 巴西 | 基本工資 +7.5% | 2027 年起 R$1,743；里約最高熱浪警戒 |
 
-其他市場：比特幣約 **46,900 美元**（24 小時 −1.8%）、以太幣約 **1,514 美元**（CoinGecko）。
+其他市場：比特幣約 **48,500 美元**（24 小時 +3.4%）、以太幣約 **1,546 美元**（+2.1%）（CoinGecko）。
 
 ## 本週行動洞察
 
 ![總結：本週三大看點](s07.png)
 
-1. **聖誕老人行情**：年底最後五個交易日加新年前兩天，美股歷來偏強；道瓊站上 5 萬點後能否守穩是關鍵。
-2. **俄烏三輪停火**：停火前俄軍大舉空襲，若停火破局，歐洲能源與國防股波動加大。
-3. **川普簽不簽 AI 晶片法**：本屆國會即將結束，否決後覆議難度高，輝達、ASML 等晶片股將隨之起伏。
+1. **俄烏停火能否延長**：第二輪停火 12/31–1/2、第三輪 1/6–1/8；若首輪守住並延長，歐洲能源與國防股可能重新定價。
+2. **荷莫茲航運與油價**：兩天 11 艘船受損，油輪保險與運費恐再升，留意布蘭特油價反彈風險。
+3. **中國如何反制晶片法**：稀土出口禁令若成真，半導體、電動車與國防供應鏈都會受衝擊。
 
-> 本文為每日即時新聞彙整，不構成投資建議。美股數據為 2026-12-23（週三）收盤；部分經濟體僅有方向性資訊，未列精確指數。
+> 本文為每日即時新聞彙整，不構成投資建議。美股數據為 2026-12-24（週四平安夜）收盤，12/25 美股休市；部分經濟體僅有方向性資訊，未列精確指數。
 
 ---
 
@@ -100,4 +100,4 @@ aliases:
 - 👉 [Gumroad 數位商品專區](https://slashmaster6.gumroad.com/)
 - 🧰 [SlashmanTools 免費線上工具箱](https://slashmantools.us/)
 - ☕ 支持每日晨報：[Ko-fi（ytstories0413）](https://ko-fi.com/ytstories0413)｜[Ko-fi（slashman413）](https://ko-fi.com/slashman413)
-- 📺 YouTube 影片：[https://www.youtube.com/watch?v=55oVm1qO6TU](https://www.youtube.com/watch?v=55oVm1qO6TU)
+- 📺 YouTube 影片：[https://www.youtube.com/watch?v=7Oo0h5E2PqE](https://www.youtube.com/watch?v=7Oo0h5E2PqE)
