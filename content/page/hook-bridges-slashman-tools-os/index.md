@@ -1,6 +1,6 @@
 ---
 title: "Slashman Tools OS — 5s Interactive Preview & Quick Start"
-description: "Stop Starting From a Blank Prompt 300+ Battle-Tested Prompts & Ship Workflows. Watch the 5-second preview and jump straight in."
+description: "Stop Starting From a Blank Prompt 95+ Battle-Tested Prompts & Ship Workflows. Watch the 5-second preview and jump straight in."
 slug: "hook-bridges-slashman-tools-os"
 url: "/hook-bridges/slashman-tools-os/"
 date: 2026-11-08T21:00:00+08:00
@@ -19,7 +19,7 @@ tags: ["5s-hook-2026-11", "slashman-tools-os", "Quick Preview", "Interactive Bri
   <div style="flex:1 1 300px;">
     <p style="font-size:0.85em;letter-spacing:0.08em;text-transform:uppercase;color:#38bdf8;margin:0 0 8px 0;">5-Second Vertical Preview · Slashman Tools OS</p>
     <h2 style="margin:0 0 12px 0;color:#ffffff;">Slashman Tools OS — 5s Interactive Preview & Quick Start</h2>
-    <p style="font-size:1.05em;line-height:1.6;color:#e5e7eb;margin-bottom:16px;">Stop Starting From a Blank Prompt 300+ Battle-Tested Prompts & Ship Workflows. Watch the 5-second preview and jump straight in.</p>
+    <p style="font-size:1.05em;line-height:1.6;color:#e5e7eb;margin-bottom:16px;">Stop Starting From a Blank Prompt 95+ Battle-Tested Prompts & Ship Workflows. Watch the 5-second preview and jump straight in.</p>
     <p style="margin:16px 0;">
       <a href="https://slashmantools.us/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-slashman-tools-os&utm_content=slashman-tools-os-h2" style="display:inline-block;padding:12px 22px;background:#10b981;color:#ffffff!important;font-weight:700;border-radius:10px;text-decoration:none;margin-right:10px;">👉 立即體驗 / Launch Interactive Bridge (UTM)</a>
       <a href="https://slashmaster6.gumroad.com/l/everything-bundle" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;background:#374151;color:#f9fafb!important;font-weight:600;border-radius:10px;text-decoration:none;">Direct Store / Docs ↗</a>
@@ -35,7 +35,7 @@ tags: ["5s-hook-2026-11", "slashman-tools-os", "Quick Preview", "Interactive Bri
 Suite: Slashman Tools OS
 Variant: h1
 Headline: Stop Starting From a Blank Prompt
-Subheadline: 300+ Battle-Tested Prompts & Ship Workflows
+Subheadline: 95+ Battle-Tested Prompts & Ship Workflows
 Voiceover: Still retyping the same AI prompts every day? Slashman Tools OS gives solo builders three hundred battle-tested workflows in one stack.
 Caption 1 (0.0s-2.1s): 0-2s: Still re-typing the same AI prompts daily?
 Caption 2 (2.1s-5.0s): 2-5s: Slashman Tools OS: 1 stack, 10x solo output 👉
@@ -52,7 +52,7 @@ Caption 1 (0.0s-2.1s): 0-2s: 每天重複寫一樣的 Prompt？
 Caption 2 (2.1s-5.0s): 2-5s: Slashman Tools OS 一站打包實戰模板 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://slashmantools.us/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-slashman-tools-os&utm_content=slashman-tools-os-h2](https://slashmantools.us/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-slashman-tools-os&utm_content=slashman-tools-os-h2)
 - **Direct Destination**: [https://slashmaster6.gumroad.com/l/everything-bundle](https://slashmaster6.gumroad.com/l/everything-bundle)

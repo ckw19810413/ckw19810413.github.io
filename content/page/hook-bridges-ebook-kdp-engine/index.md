@@ -71,7 +71,7 @@ Caption 1 (0.0s-2.1s): 0-2s: 寫了一堆筆記卻從沒出版？
 Caption 2 (2.1s-5.0s): 2-5s: 一人工作室電子書引擎・從大綱到完稿 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://ckw19810413.github.io/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-ebook-kdp-engine&utm_content=ebook-kdp-engine-h2](https://ckw19810413.github.io/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-ebook-kdp-engine&utm_content=ebook-kdp-engine-h2)
 - **Direct Destination**: [https://slashmaster6.gumroad.com/l/one-person-studio](https://slashmaster6.gumroad.com/l/one-person-studio)

@@ -71,7 +71,7 @@ Caption 1 (0.0s-2.1s): 0-2s: 還在當 AI 之間的複製貼上工？
 Caption 2 (2.1s-5.0s): 2-5s: Cowork 多代理引擎自動派工與驗收 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2](https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2)
 - **Direct Destination**: [https://slashmaster6.gumroad.com/l/cqruyc](https://slashmaster6.gumroad.com/l/cqruyc)

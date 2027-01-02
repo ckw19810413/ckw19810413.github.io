@@ -71,7 +71,7 @@ Caption 1 (0.0s-2.1s): 0-2s: Most ETF backtests lie with cherry-picked dates.
 Caption 2 (2.1s-5.0s): 2-5s: See real drawdown & NAV spread in 1 view 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://slashmantools.us/blog/backtesting-etf-strategy-without-self-deception/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-twse-premium-etf-dashboard&utm_content=twse-premium-etf-dashboard-h2](https://slashmantools.us/blog/backtesting-etf-strategy-without-self-deception/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-twse-premium-etf-dashboard&utm_content=twse-premium-etf-dashboard-h2)
 - **Direct Destination**: [https://slashmaster6.gumroad.com/l/etf-dashboard](https://slashmaster6.gumroad.com/l/etf-dashboard)

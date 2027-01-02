@@ -90,7 +90,7 @@ Caption 1 (0.0s-2.1s): 0-2s: 詞窮只會說辛苦了？
 Caption 2 (2.1s-5.0s): 2-5s: 水豚無尾熊動態貼圖・點連結一次看 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1](https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)
 - **Direct Destination**: [line.me/S/shop/sticker/author/6564520](/line-stickers/go/line/?dest=https%3A%2F%2Fline.me%2FS%2Fshop%2Fsticker%2Fauthor%2F6564520&utm_source=ghpages&utm_medium=seo&utm_campaign=5s-hook-2026-11&utm_content=line-stickers-h1)

@@ -71,7 +71,7 @@ Caption 1 (0.0s-2.1s): 0-2s: 剪一支短影音要花兩小時？
 Caption 2 (2.1s-5.0s): 2-5s: AI Shorts Bot 自動合成語音字幕與畫面 👉
 ```
 
-## Quick Links & All 7 Suites
+## Quick Links & All 6 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://slashmantools.us/blog/automated-news-generation-pipeline-ai-agents-njserv/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-ai-shorts-bots&utm_content=ai-shorts-bots-h2](https://slashmantools.us/blog/automated-news-generation-pipeline-ai-agents-njserv/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-ai-shorts-bots&utm_content=ai-shorts-bots-h2)
 - **Direct Destination**: [https://slashmaster6.gumroad.com/l/njserv](https://slashmaster6.gumroad.com/l/njserv)
