@@ -9,7 +9,6 @@ urls = [
     "https://slashmaster6.gumroad.com/l/feishu-templates",
     "https://slashmaster6.gumroad.com/l/cowork-pro",
     "https://slashmaster6.gumroad.com/l/ship-with-ai",
-    "https://slashmaster6.gumroad.com/l/kuvajr",
     "https://slashmaster6.gumroad.com/l/bppdqp",
     "https://slashmaster6.gumroad.com/l/xohjh",
     "https://slashmaster6.gumroad.com/l/xfhfps",

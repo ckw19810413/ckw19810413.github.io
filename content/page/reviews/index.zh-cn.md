@@ -19,7 +19,6 @@ description: "Slashman Tools 数字产品总览：AI 工具、投资仪表盘与
 | [AI 实战课程](https://slashmaster6.gumroad.com/l/vzalgb) | $69 | 从零到实战的 AI 应用课程：提示工程、自动化工作流与 AI Agent | [阅读评测]({{< relref "/post/ultimate-ai-prompt-engineering-guide-2026" >}}) |
 | [Cowork Pro](https://slashmaster6.gumroad.com/l/cowork-pro) | $59 | 多 Agent AI 协作框架教学：建立你自己的 AI 工作团队 | [阅读评测]({{< relref "/post/build-ai-agent-team" >}}) |
 | [Ship With AI](https://slashmaster6.gumroad.com/l/ship-with-ai) | $39 | 用 AI 快速打造并上线数字产品的完整实战课程 | [阅读评测]({{< relref "/post/gumroad-digital-product-strategy" >}}) |
-| [SAAS 创业套件](https://slashmaster6.gumroad.com/l/kuvajr) | $99.99 | 从 0 到 1000 付费用户的 SAAS 产品上市路线图与模板 | [阅读评测]({{< relref "/post/gumroad-digital-product-strategy" >}}) |
 | [DGX Spark 部署套件](https://slashmaster6.gumroad.com/l/bppdqp) | $79 | 本机 AI 基础设施部署指南：vLLM、ComfyUI 与 GPU 优化 | [阅读评测]({{< relref "/post/local-ai-infrastructure-guide" >}}) |
 
 ## 为什么选择 Slashman Tools？
