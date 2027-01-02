@@ -38,7 +38,6 @@
 - https://slashmantools.us/blog/etf-ai-dashboard/ — ETF AI 儀表板
 
 ## Key Articles — Productivity & Tools
-- https://slashmantools.us/blog/feishu-templates/ — Feishu Templates Guide
 - https://slashmantools.us/blog/gumroad-digital-product-strategy/ — Gumroad Digital Product Strategy
 - https://slashmantools.us/blog/local-ai-infrastructure-guide/ — Local AI Infrastructure Guide
 

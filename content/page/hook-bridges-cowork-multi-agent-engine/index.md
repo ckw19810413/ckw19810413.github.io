@@ -41,7 +41,7 @@ tags: ["5s-hook-2026-11", "cowork-multi-agent-engine", "Quick Preview", "Interac
     <p style="font-size:1.05em;line-height:1.6;color:#e5e7eb;margin-bottom:16px;">Why Babysit 1 Chatbot When 6 Agents Ship? Verifier-Gated Task Queue & Evidence Ledger. Watch the 5-second preview and jump straight in.</p>
     <p style="margin:16px 0;">
       <a href="https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2" style="display:inline-block;padding:12px 22px;background:#10b981;color:#ffffff!important;font-weight:700;border-radius:10px;text-decoration:none;margin-right:10px;">👉 立即體驗 / Launch Interactive Bridge (UTM)</a>
-      <a href="https://slashmaster6.gumroad.com/l/cowork-pro" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;background:#374151;color:#f9fafb!important;font-weight:600;border-radius:10px;text-decoration:none;">Direct Store / Docs ↗</a>
+      <a href="https://slashmaster6.gumroad.com/l/cqruyc" target="_blank" rel="noopener" style="display:inline-block;padding:12px 18px;background:#374151;color:#f9fafb!important;font-weight:600;border-radius:10px;text-decoration:none;">Direct Store / Docs ↗</a>
     </p>
     <p style="font-size:0.82em;color:#9ca3af;margin:8px 0 0 0;">Campaign Attribution: <code>utm_source=ghpages&amp;utm_medium=seo&amp;utm_campaign=w3-d2-h2-cowork-multi-agent-engine&amp;utm_content=cowork-multi-agent-engine-h2</code></p>
   </div>
@@ -74,7 +74,7 @@ Caption 2 (2.1s-5.0s): 2-5s: Cowork 多代理引擎自動派工與驗收 👉
 ## Quick Links & All 7 Suites
 
 - **Primary Landing Bridge (with UTM)**: [https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2](https://slashmantools.us/blog/cowork-pro/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=cowork-multi-agent-engine-h2)
-- **Direct Destination**: [https://slashmaster6.gumroad.com/l/cowork-pro](https://slashmaster6.gumroad.com/l/cowork-pro)
+- **Direct Destination**: [https://slashmaster6.gumroad.com/l/cqruyc](https://slashmaster6.gumroad.com/l/cqruyc)
 - **Explore AllLINE Stickers Bridge**: [https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=line-stickers-h1](https://ckw19810413.github.io/line-stickers/?utm_source=ghpages&utm_medium=seo&utm_campaign=w3-d2-h2-cowork-multi-agent-engine&utm_content=line-stickers-h1)
 
 

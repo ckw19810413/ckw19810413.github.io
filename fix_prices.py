@@ -7,8 +7,6 @@ replacements = [
     (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/etf-dashboard\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/etf-dashboard) | $29 |'),
     (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/diwoc\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/diwoc) | $39 |'),
     (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/vzalgb\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/vzalgb) | $69 |'),
-    (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/xohjh\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/feishu-templates) | $29 |'),
-    (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/xfhfps\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/cowork-pro) | $59 |'),
     (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/mgtpcn\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/ship-with-ai) | $39 |'),
     (r'\[(.*?)\]\(https://slashmaster6\.gumroad\.com/l/bppdqp\)\s*\|\s*\$\d+\s*\|', r'[\1](https://slashmaster6.gumroad.com/l/bppdqp) | $49 |'),
 ]
