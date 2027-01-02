@@ -36,7 +36,7 @@ Suite: Slashman Tools OS
 Variant: h1
 Headline: Stop Starting From a Blank Prompt
 Subheadline: 95+ Battle-Tested Prompts & Ship Workflows
-Voiceover: Still retyping the same AI prompts every day? Slashman Tools OS gives solo builders three hundred battle-tested workflows in one stack.
+Voiceover: Still retyping the same AI prompts every day? Slashman Tools OS gives solo builders 95+ battle-tested prompts and workflows in one stack.
 Caption 1 (0.0s-2.1s): 0-2s: Still re-typing the same AI prompts daily?
 Caption 2 (2.1s-5.0s): 2-5s: Slashman Tools OS: 1 stack, 10x solo output 👉
 ```
@@ -47,7 +47,7 @@ Suite: Slashman Tools OS
 Variant: h2
 Headline: 一人公司效率翻倍的 AI 武器庫
 Subheadline: Prompts, Templates & Automation Blueprints
-Voiceover: 每天還在重複寫一樣的提示詞？Slashman Tools OS 把三百個實戰模板與自動化流程一次打包！
+Voiceover: 每天還在重複寫一樣的提示詞？Slashman Tools OS 把 95+ 個實戰提示詞與自動化流程一次打包！
 Caption 1 (0.0s-2.1s): 0-2s: 每天重複寫一樣的 Prompt？
 Caption 2 (2.1s-5.0s): 2-5s: Slashman Tools OS 一站打包實戰模板 👉
 ```
@@ -65,7 +65,7 @@ Suite: Slashman Tools OS
 Variant: h2
 Headline: 一人公司效率翻倍的 AI 武器庫
 Subheadline: Prompts, Templates & Automation Blueprints
-Voiceover: 每天還在重複寫一樣的提示詞？Slashman Tools OS 把三百個實戰模板與自動化流程一次打包！
+Voiceover: 每天還在重複寫一樣的提示詞？Slashman Tools OS 把 95+ 個實戰提示詞與自動化流程一次打包！
 Caption 1 (0.0s-2.1s): 0-2s: 每天重複寫一樣的 Prompt？
 Caption 2 (2.1s-5.0s): 2-5s: Slashman Tools OS 一站打包實戰模板 👉
 ```
