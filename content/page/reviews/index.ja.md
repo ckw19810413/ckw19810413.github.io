@@ -17,7 +17,7 @@ Slashman Tools の製品一覧へようこそ。現在販売中のすべての�
 | [ETF Dashboard](https://slashmaster6.gumroad.com/l/etf-dashboard) | $29 | AI 分析・バックテスト・リバランス機能を備えた自動 ETF リサーチダッシュボード | [レビュー記事]({{< relref "/post/etf-ai-dashboard" >}}) |
 | [AI Prompt ライブラリ](https://slashmaster6.gumroad.com/l/diwoc) | $39 | コピーライティング・マーケティング・コーディング・日常業務向けの実戦 AI プロンプト 300 以上 | [レビュー記事]({{< relref "/post/ai-prompts-guide" >}}) |
 | [AI 実践コース](https://slashmaster6.gumroad.com/l/vzalgb) | $69 | プロンプトエンジニアリング・自動化ワークフロー・AI エージェントをゼロから学ぶ実践コース | [レビュー記事]({{< relref "/post/ai-course-learning-roadmap-2026" >}}) |
-| [Cowork Pro](https://slashmaster6.gumroad.com/l/cowork-pro) | $59 | Cowork MCP フレームワークで AI チームを構築するマルチエージェント統合コース | [レビュー記事]({{< relref "/post/build-ai-agent-team" >}}) |
+| [Cowork Pro](https://slashmaster6.gumroad.com/l/cqruyc) | $19/月 | Cowork MCP フレームワークで AI チームを構築するマルチエージェント統合コース | [レビュー記事]({{< relref "/post/build-ai-agent-team" >}}) |
 | [Ship With AI](https://slashmaster6.gumroad.com/l/ship-with-ai) | $39 | AI でデジタル製品を迅速にローンチする実践コース | — |
 | [DGX Spark デプロイキット](https://slashmaster6.gumroad.com/l/bppdqp) | $79 | vLLM・ComfyUI・GPU 最適化によるローカル AI インフラ構築ガイド | — |
 

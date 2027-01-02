@@ -6,12 +6,8 @@ urls = [
     "https://slashmaster6.gumroad.com/l/etf-dashboard",
     "https://slashmaster6.gumroad.com/l/diwoc",
     "https://slashmaster6.gumroad.com/l/vzalgb",
-    "https://slashmaster6.gumroad.com/l/feishu-templates",
-    "https://slashmaster6.gumroad.com/l/cowork-pro",
     "https://slashmaster6.gumroad.com/l/ship-with-ai",
     "https://slashmaster6.gumroad.com/l/bppdqp",
-    "https://slashmaster6.gumroad.com/l/xohjh",
-    "https://slashmaster6.gumroad.com/l/xfhfps",
     "https://slashmaster6.gumroad.com/l/mgtpcn"
 ]
 
