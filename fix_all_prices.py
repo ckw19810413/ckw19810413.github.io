@@ -13,7 +13,6 @@ products = {
     "xfhfps": "59",
     "ship-with-ai": "39",
     "mgtpcn": "39",
-    "kuvajr": "99.99",
     "bppdqp": "49",
 }
 
